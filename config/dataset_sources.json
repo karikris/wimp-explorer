@@ -1,0 +1,12 @@
+{
+  "bez": {
+    "source_root": "HANDOFF_M-vs-BS_expression_2026-10-29",
+    "file": "Datasets/Bezrytczyk et al 2021/Bezrutczyk_2021_re-analysis.xlsx",
+    "sheet": "Data_BS_vs_M",
+    "gene_column": "Gene_ID_B73v4",
+    "effect_column": "log2_BS_over_M",
+    "significance_filter": false,
+    "retain_detection_only_genes": true,
+    "sha256": "3e104f9ad60c9f2c2591785097b13e8cb44cf17396c50a0a2704e7abb5788a1d"
+  }
+}

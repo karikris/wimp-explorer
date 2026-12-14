@@ -1,0 +1,20 @@
+[
+  {
+    "symbol": "rbcL",
+    "aliases": ["RBCL", "RbcL", "Rubisco large subunit"],
+    "genes": ["ZemaCp032"],
+    "features": [
+      {"dataset_id": "majeran08", "feature_id": "NP_043033"},
+      {"dataset_id": "majeran05", "feature_id": "TC233714"},
+      {"dataset_id": "friso", "feature_id": "8.0"}
+    ],
+    "provenance": "Maize plastid model ZemaCp032 is annotated rbcL in supplied Zm_genes.tsv. All three supplied proteomics cache rows explicitly identify Rubisco large subunit/RBCL and Arabidopsis reference ATCG00490. Friso is a protein-group observation; retain the complete source group. Do not equate nuclear rbcL RNA-binding proteins with the plastid rbcL gene."
+  },
+  {
+    "symbol": "PEPC1",
+    "aliases": [],
+    "genes": ["Zm00001d046170"],
+    "features": [],
+    "provenance": "Supplied maize genome annotation explicitly names this locus Phosphoenolpyruvate carboxylase 1. Generic PEPC remains a family search term with multiple candidates; do not silently assign all PEPC paralogs to this locus."
+  }
+]

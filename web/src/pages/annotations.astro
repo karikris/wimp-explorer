@@ -1,0 +1,79 @@
+---
+import '../styles/global.css';
+import SiteHead from '../components/SiteHead.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import catalogue from '../../../docs/evidence/refgen-v5/annotation-catalogue.json';
+import evidenceMetadata from '../../../config/evidence-metadata.json';
+const sourceFields = [
+ ...Object.entries(catalogue.priority),
+ ...Object.entries(catalogue.evidence_only).map(([field, source]) => [field, source + ' (supporting evidence)']),
+];
+const flags={
+ v4_v5_symbol_disagreement:'Different accepted v4 and v5 symbols',
+ v4_v5_mapping_ambiguous:'Split or merged maize mapping',
+ mapping_sources_disagree:'Pan-genes and MaizeMine disagree',
+ protein_sequence_changed:'Changed representative protein',
+ species_name_disagreement:'Different species-specific names',
+ isoform_annotation_disagreement:'Different isoform assignments',
+ orthology_donors_disagree:'Direct ortholog donors disagree',
+};
+---
+<!doctype html>
+<html lang="en-AU"><head><SiteHead title="Gene annotations · WIMP" description="Browse and filter canonical gene annotations, source priorities and orthology review flags across maize, sorghum and Setaria viridis." /></head>
+<body><SiteHeader /><main id="main" class="wrap"><h1>Gene annotations</h1>
+<form id="filters"><label>Gene ID <input name="gene" type="search" /></label>
+<label>Species <select name="species"><option value="">All species</option>{Object.entries(evidenceMetadata.species).map(([code,name])=><option value={code}>{name}</option>)}</select></label>
+<label>Label source <select name="annotation_source"><option value="">All sources</option>{catalogue.display_priority.map(s=><option>{s}</option>)}</select></label>
+<label>Review <select name="flag"><option value="">All loci</option><option value="review">Any flagged difference</option><option value="clear">Comparisons passed</option><option value="untested">No comparable records</option><option value="missing">Missing display label</option>{Object.entries(flags).map(([k,v])=><option value={k}>{v}</option>)}</select></label><button>Apply</button></form>
+<details><summary>Download annotations and source records</summary><ul>
+{[
+ ['gene-annotations.tsv.gz','All loci, ranked annotation sources and review flags'],
+ ['annotation-evidence.tsv.gz','Source assignments, transcript hits and ortholog donors'],
+ ['wimp_maize_v5_models.tsv.gz','Official v5 models, names and aliases'],
+ ['wimp_maize_v4_v5.tsv.gz','Candidate v4–v5 pairs and protein comparisons'],
+ ['protein-annotations.tsv.gz','Mercator4 protein assignments and Swiss-Prot descriptions'],
+ ['orthologue-label-differences.tsv.gz','Differing labels on directly inferred orthologs'],
+ ['unmatched.tsv','Unmatched Mercator4 identifiers'],
+ ['catalogue.json','Source versions, checksums and release totals'],
+].map(([file,label])=><li><a href={'/annotation-data/'+file} download>{label}</a></li>)}
+</ul></details>
+<div class="scroll"><table><thead><tr>{['Gene ID','Species','Display label','Label source','Review','Source columns'].map(x=><th>{x}</th>)}</tr></thead><tbody id="rows" data-fields={JSON.stringify(sourceFields)} data-species={JSON.stringify(evidenceMetadata.species)}></tbody></table></div>
+<p id="range" role="status"></p><button id="prev">Previous</button> <button id="next">Next</button></main></body></html>
+<style>form{display:flex;flex-wrap:wrap;gap:1rem;align-items:end;margin:1rem 0}label{display:grid;gap:.25rem}.scroll{overflow:auto}th,td{padding:.45rem;text-align:left;vertical-align:top;border-bottom:1px solid #ddd}td{max-width:25rem}summary{cursor:pointer}main{padding-bottom:3rem}table{width:100%}</style>
+<script>
+ const form=document.querySelector('form')!;
+ const rows=document.querySelector('tbody')!;
+ const status=document.querySelector<HTMLElement>('#range')!;
+ const prev=document.querySelector<HTMLButtonElement>('#prev')!,next=document.querySelector<HTMLButtonElement>('#next')!;
+ const flagNames=new Map([...form.querySelectorAll<HTMLOptionElement>('[name="flag"] option')].map(o=>[o.value,o.text]));
+ const sourceFields: [string,string][] = JSON.parse(rows.dataset.fields!);
+ const speciesNames: Record<string,string> = JSON.parse(rows.dataset.species!);
+ let offset=0,version=0;
+ const initial=new URLSearchParams(location.search);
+ for(const el of form.querySelectorAll<HTMLInputElement|HTMLSelectElement>('input,select'))el.value=initial.get(el.name)||'';
+ async function load(){
+  const serial=++version;
+  const params=new URLSearchParams(new FormData(form) as unknown as Record<string,string>);params.set('offset',String(offset));
+  prev.disabled=next.disabled=true;
+  try{
+   const res=await fetch('/api/v2/annotation-review?'+params);if(!res.ok)throw Error();
+   const data=await res.json();if(serial!==version)return;
+   rows.replaceChildren();
+   for(const r of data.rows){
+    const tr=rows.insertRow();
+    const review=r.annotation_review_flags?.map((f:string)=>flagNames.get(f)||f).join(' · ') || (r.annotation_review_flags?'Comparisons passed':'No comparable records');
+    for(const v of [r.gene_id,speciesNames[r.species],r.display_label||r.gene_id,r.display_label_source,review])tr.insertCell().textContent=v||'—';
+    const cell=tr.insertCell(),details=document.createElement('details'),head=document.createElement('summary'),list=document.createElement('dl');
+    head.textContent='Inspect';details.append(head,list);cell.append(details);
+    for(const [field,source] of sourceFields){
+     const k=document.createElement('dt'),v=document.createElement('dd');k.textContent=source;v.textContent=r[field]||'—';list.append(k,v);
+    }
+    if(r.comparisons_evaluated?.length){const p=document.createElement('p');p.textContent='Compared · '+r.comparisons_evaluated.map((f:string)=>flagNames.get(f)).join(' · ');details.append(p);}
+   }
+   status.textContent=data.rows.length?'Loci '+(offset+1)+'–'+(offset+data.rows.length):'No matching loci';
+   prev.disabled=!offset;next.disabled=!data.more;
+  }catch{if(serial===version){rows.replaceChildren();status.textContent='The annotation index is unavailable.';}}
+ }
+ form.onsubmit=e=>{e.preventDefault();offset=0;void load();};prev.onclick=()=>{offset-=50;void load();};next.onclick=()=>{offset+=50;void load();};void load();
+</script>
+

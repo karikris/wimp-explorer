@@ -1,0 +1,42 @@
+{
+  "science.tar.gz": {
+    "sha256": "edf26ae556536dc3b5ecd94e972bfa8c9eecaf8be772e1b0ccfe0e66c4d0275e",
+    "bytes": 138607723
+  },
+  "native-delivery.tar.gz": {
+    "sha256": "a2f2b9e756bcd5ea83e5967e809773b13ec2a4492c671fbf25a30dd25320739f",
+    "bytes": 289360205
+  },
+  "delivery/serving.tar.gz": {
+    "sha256": "fbdc6b172d10cefaf9a45a97c223ed267d69c487cbb8e753a1faeb0909033b32",
+    "bytes": 29618690
+  },
+  "delivery/support.sql.gz": {
+    "sha256": "878b9c772d79d921e7267cce03cf78aadf2b0755cf3b5f559d1ff8412678a356",
+    "bytes": 91121540
+  },
+  "sql-inputs/parent-sql.sql.gz": {
+    "sha256": "0a173d9c3a977b42960d852e671a4cf2cc9aa6889713b4a62a255a0e5ac6adcb",
+    "bytes": 352051899
+  },
+  "sql-inputs/annotation-sql.sql.gz": {
+    "sha256": "ad6534124bdba030ebbfacf7339260bdd325fe8f26814434bb28da888e59c4b6",
+    "bytes": 27919711
+  },
+  "dist/wimp-0.1.0-py3-none-any.whl": {
+    "sha256": "83b8dd8765f0376e88ea928df73b12fe36680435ccacc8678399350021b4c8a6",
+    "bytes": 186797
+  },
+  "reconstruction-inputs/weissmann-parent.tar.gz": {
+    "sha256": "c7c01d94b2fd1e746619efe224f19b3f0d6f8b2ae7910f5ea2bd2fc591b68577",
+    "bytes": 131093823
+  },
+  "reconstruction-inputs/cleanup-donor.tar.gz": {
+    "sha256": "2dfccb34567e002fcbaaacca504fe194b4f11db344becdfbffff78e4d703da63",
+    "bytes": 276374079
+  },
+  "reconstruction-inputs/evolution.sqlite": {
+    "sha256": "75e9bdcb2113645855096f6587a3a3488476a3830593f67e61d37a8893a1ab31",
+    "bytes": 79691776
+  }
+}

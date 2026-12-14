@@ -1,0 +1,186 @@
+{
+  "commit": "9b5e5805f2fd92b4a495605683314b81bb9cfe23",
+  "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+  "science_manifest_sha256": "be91dd3f679153eb061797ac4ac653b41ef461a792afe3dde6ac7cb010f90e0c",
+  "commands": {
+    "native-panels": {
+      "exit_code": 0
+    },
+    "native-figures": {
+      "exit_code": 0
+    },
+    "native-gene-set": {
+      "exit_code": 1
+    },
+    "native-subsets": {
+      "exit_code": 0
+    },
+    "php-panels": {
+      "exit_code": 0
+    },
+    "php-figures": {
+      "exit_code": 0
+    },
+    "php-gene-set": {
+      "exit_code": 1
+    },
+    "php-subsets": {
+      "exit_code": 0
+    },
+    "native-manuscript-figures": {
+      "exit_code": 0
+    },
+    "php-manuscript-figures": {
+      "exit_code": 0
+    },
+    "pytest": {
+      "exit_code": 0
+    },
+    "pytest-optimized": {
+      "exit_code": 0
+    }
+  },
+  "canonical_relationship_tables": {
+    "passed": true,
+    "members": 111776,
+    "families": 39353,
+    "all_family_payload_bytes_match_scientific_parquet": true
+  },
+  "dependencies": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0"
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0"
+    },
+    {
+      "name": "click",
+      "version": "8.5.1"
+    },
+    {
+      "name": "duckdb",
+      "version": "2.0.1"
+    },
+    {
+      "name": "et-xmlfile",
+      "version": "2.0.0"
+    },
+    {
+      "name": "fastapi",
+      "version": "0.166.0"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0"
+    },
+    {
+      "name": "idna",
+      "version": "3.21"
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5"
+    },
+    {
+      "name": "openpyxl",
+      "version": "3.1.5"
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.46.1"
+    },
+    {
+      "name": "pandas",
+      "version": "3.1.2"
+    },
+    {
+      "name": "pyarrow",
+      "version": "26.0.1"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4"
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.50.5"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "4.0.0"
+    },
+    {
+      "name": "starlette",
+      "version": "1.10.0"
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.56.0"
+    },
+    {
+      "name": "wimp",
+      "version": "0.1.0"
+    },
+    {
+      "name": "xlrd",
+      "version": "2.0.2"
+    }
+  ],
+  "origins": {
+    "native": "http://127.0.0.1:51735",
+    "php": "http://127.0.0.1:47351"
+  },
+  "all_manuscript_api_results_match": true,
+  "restore": {
+    "science_manifest_sha256": "be91dd3f679153eb061797ac4ac653b41ef461a792afe3dde6ac7cb010f90e0c",
+    "scientific_files": 56,
+    "runtime_sha256": {
+      "index.php": "ce2b808901db745b2e6e9059f51a2ff8b6524e9d2bcdb0f74c922fb32c286f1f",
+      "alias-index.php": "c889bff85f7b970a95863661234403e6b1c66b8d457ed1ecf6c040e2e49c8f38",
+      "annotation-search.php": "ee6d0455669a35405f7eb7600e8ae288af242a475f2bf0831db4fd7ef8f992ef",
+      "assembly.php": "c8f5e8984c6cb0849720afd425d87e044516132a78ccf9ab01fadcd0ca35bdad",
+      "backend.php": "4f20aea5dac0d8d991375874dc0d4bcb04057fc826307caad17932ecbda4203b",
+      "bezrutczyk.php": "a4be0454ddf80901500065a7a427cc33402744acc0b7796be89e504c1f92eb7b",
+      "config.example.php": "7aacf1586e56c50a03a5eaa632e2e58f28384ea7cf8c9fbaefc304221e7e2d75",
+      "december-evidence.php": "b04c1d9fcd2756baca20555449743477b3fe670499eb68e259613b7302a62c22",
+      "homology.php": "f06ca89c9a636c413175c0798ef10c7ed3bc14e3626835e3370c65462ab844c2",
+      "plot-labels.php": "014d06044c231d390868a0ac5b2251d37552321d0943249dca7508089cb3cda2",
+      "relationships.php": "c20c814afa188ecf56b1bd7b92696b4e8573593c9db9df471d606e3eecff9a5f",
+      "views.php": "f3defbb363b6f7cbdd0e133f84d4a5cffaa7ee417965e0d78279baf39c6fb94d"
+    },
+    "php_version": "8.5.4",
+    "database_version": "11.8.6-MariaDB-5ubuntu0.1 from Ubuntu",
+    "reconciliation": {
+      "observations": 344746,
+      "blocks": 1379,
+      "links": 329121,
+      "prepared_loci": 118932,
+      "prepared_locations": 918729
+    },
+    "readiness": {
+      "ok": true,
+      "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+    }
+  },
+  "php_receipt_commit": "9b5e5805f2fd92b4a495605683314b81bb9cfe23",
+  "qualification_passed": true,
+  "manuscript_claims_match": false
+}

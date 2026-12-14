@@ -1,0 +1,19 @@
+Options -Indexes
+DirectoryIndex index.html
+RewriteEngine On
+RewriteRule ^\.well-known/acme-challenge/ - [L]
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} !^wimp\.plantenergy\.com\.au$ [NC]
+RewriteRule ^ https://wimp.plantenergy.com.au%{REQUEST_URI} [R=308,L]
+RewriteRule ^(?:api/v[12](?:/.*)?|healthz|readyz)/?$ api/index.php [L]
+<IfModule mod_headers.c>
+Header always unset X-Powered-By
+<If "%{REQUEST_URI} !~ m#^/(?:release-[^/]+/)?(?:api(?:/|$)|healthz/?$|readyz/?$)#">
+Header always set Strict-Transport-Security "max-age=31536000" "expr=%{HTTPS} == 'on'"
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; worker-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'"
+</If>
+</IfModule>

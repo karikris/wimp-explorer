@@ -1,0 +1,237 @@
+{
+  "baked_landing": {
+    "native_bundle": "landing-d061c6599a8da205.json.gz",
+    "php_bundle": "landing-16c8bf0bba876dad.json.gz",
+    "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+    "same_metadata_and_query": true
+  },
+  "commit": "9b5e5805f2fd92b4a495605683314b81bb9cfe23",
+  "contributor_ids": {
+    "contributors": [
+      "bez:Zm00001d046170",
+      "borba_10h:13872",
+      "chote_ribo:37117",
+      "chote_rna:37117",
+      "denton:13873",
+      "tausta_p9cm:13873"
+    ],
+    "identifier": "PEPC1",
+    "mean": -3.197922622659378
+  },
+  "csv_explicit_selection_replay": {
+    "data_rows": 1,
+    "header_columns": 40,
+    "replayed": true,
+    "selection": {
+      "datasets": [
+        "bez"
+      ],
+      "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+      "selection_mode": "explicit",
+      "selection_revision": "2026-12-05-all-public"
+    },
+    "source_datasets": [
+      "bez"
+    ]
+  },
+  "csv_selection_replay": {
+    "data_rows": 6,
+    "header_columns": 40,
+    "replayed": true,
+    "selection": {
+      "datasets": [
+        "bez",
+        "borba_10h",
+        "calace",
+        "chote_ribo",
+        "chote_rna",
+        "denton",
+        "doring",
+        "emms",
+        "friso",
+        "john",
+        "majeran08",
+        "nix2026_ribaq_hl",
+        "nix2026_ribaq_ml",
+        "tausta_p9cm"
+      ],
+      "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+      "selection_mode": "default",
+      "selection_revision": "2026-12-05-all-public"
+    },
+    "source_datasets": [
+      "bez",
+      "borba_10h",
+      "chote_ribo",
+      "chote_rna",
+      "denton",
+      "tausta_p9cm"
+    ]
+  },
+  "database_version": "11.8.6-MariaDB-5ubuntu0.1 from Ubuntu",
+  "dependencies": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0"
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0"
+    },
+    {
+      "name": "click",
+      "version": "8.5.1"
+    },
+    {
+      "name": "duckdb",
+      "version": "2.0.1"
+    },
+    {
+      "name": "et-xmlfile",
+      "version": "2.0.0"
+    },
+    {
+      "name": "fastapi",
+      "version": "0.166.0"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0"
+    },
+    {
+      "name": "idna",
+      "version": "3.21"
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5"
+    },
+    {
+      "name": "openpyxl",
+      "version": "3.1.5"
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.46.1"
+    },
+    {
+      "name": "pandas",
+      "version": "3.1.2"
+    },
+    {
+      "name": "pyarrow",
+      "version": "26.0.1"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4"
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.50.5"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "4.0.0"
+    },
+    {
+      "name": "starlette",
+      "version": "1.10.0"
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.56.0"
+    },
+    {
+      "name": "wimp",
+      "version": "0.1.0"
+    },
+    {
+      "name": "xlrd",
+      "version": "2.0.2"
+    }
+  ],
+  "five_documented_wimp_q_value_rescalings": {
+    "checked_count": 5,
+    "rows": [
+      {
+        "accession": "A0A4U6W5Q6",
+        "feature_id": "Sevir.1G068400",
+        "observation_id": "calace:763",
+        "raw_q": 2,
+        "rescaled_q": 0.002
+      },
+      {
+        "accession": "A0A4U6WDF7",
+        "feature_id": "Sevir.1G202400",
+        "observation_id": "calace:934",
+        "raw_q": 8,
+        "rescaled_q": 0.008
+      },
+      {
+        "accession": "A0A4V6DAU8",
+        "feature_id": "Sevir.2G059700",
+        "observation_id": "calace:782",
+        "raw_q": 952,
+        "rescaled_q": 0.952
+      },
+      {
+        "accession": "A0A4U6W1W4",
+        "feature_id": "Sevir.2G375800",
+        "observation_id": "calace:1159",
+        "raw_q": 105,
+        "rescaled_q": 0.105
+      },
+      {
+        "accession": "A0A4U6U0I2",
+        "feature_id": "Sevir.7G312801",
+        "observation_id": "calace:340",
+        "raw_q": 76,
+        "rescaled_q": 0.076
+      }
+    ]
+  },
+  "native_receipt_sha256": "c5c821eda886ee18e91654e036da1fcd3eb7805293f917ac81974f846f36966c",
+  "nix_exclusions": {
+    "dataset_id": "nix2026_ribaq_ml",
+    "gene_id": "SEVIR.2G003900",
+    "observations_checked": 1
+  },
+  "one_sided_abundance": {
+    "bs": 0.04010386,
+    "m": 0.0,
+    "observation_id": "borba_10h:10001",
+    "status": "BS_only"
+  },
+  "passed": true,
+  "php_version": "8.5.4",
+  "prepared_receipt_sha256": "8f7dde831c09c8cf8f3e7f8a5da1d4a128395ff4a650e4963ba44acf54dc34e2",
+  "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+  "restore_receipt_sha256": "720789ba6d645f51c2a9871e5a94455e3e7aa849e9675e93804631208f374ffd",
+  "reversed_friso_locus_order": {
+    "feature_id": "97",
+    "gene_ids": [
+      "Zm00001d031850",
+      "Zm00001d049883"
+    ],
+    "observation_id": "friso:456"
+  },
+  "science_manifest_sha256": "be91dd3f679153eb061797ac4ac653b41ef461a792afe3dde6ac7cb010f90e0c",
+  "wheel_sha256": "83b8dd8765f0376e88ea928df73b12fe36680435ccacc8678399350021b4c8a6"
+}

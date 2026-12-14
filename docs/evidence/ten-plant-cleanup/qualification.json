@@ -1,0 +1,650 @@
+{
+  "baseline_commit": "dd4befe328223492203d0fb1e7fa52b67439ba80",
+  "requested_start_commit": "47bbaf78c6b6fdf388dafee0595e4080b50f0a37",
+  "code_qualification_commit": "1b9cc10a4deec0fc8693139fa30bbdc6605eb2d5",
+  "source_manifest_sha256": "d9a40f412f6ce4152d426a3d9850bf9bf5b8cc18d7161dad1e1d7d0608712df4",
+  "candidate_manifest_sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3",
+  "candidate_release": "2026-12-07-ten-plant-cleanup",
+  "protected_files": 75,
+  "protected_files_sha256": {
+    "james/current-10-plants/Results_cohort/Citation.txt": "22170d34b75427d0c643a15d4f2dda6f7dcee31fd51c5392cfc7cf821dff97eb",
+    "james/current-10-plants/Results_cohort/Log.txt": "1f5814c08a00ef6a8ced73fb37c1b58a5e8de483b80e578759d183ba38ed9b37",
+    "james/current-10-plants/Results_cohort/WorkingDirectory/SequenceIDs.txt": "223c557479114edbdb8fa1c766170dc3fc06bdada25f70998d5c020ce4847c93",
+    "james/current-10-plants/Results_cohort/WorkingDirectory/SpeciesIDs.txt": "ad258920133eedbd70569f5981de510f13cdb554cfa9cb4063e5bcf90d783d06",
+    "web/astro.config.mjs": "62e81d82a36ec20d8a15b74c32e10abbd3f9c7acacdbefe0525cb82e8fc68c92",
+    "web/package-lock.json": "165ce83f2103130beb5d17356ad5b260cd7695ae99800e7449dc1757438087f4",
+    "web/package.json": "c03af42be8abe6681fcc43a49f5541f7cb7ebaa9c18969caea6403df6d638da7",
+    "web/playwright.config.ts": "e71d23ab65bd9273859b875f9b9f4b9361f2a699992959838aeefde72083c4f2",
+    "web/public/images/monash-university-logo.svg": "91960dbbc442eb2941ba553020b7796fbf2526637b0874eaab26a72e6b4b29e8",
+    "web/public/images/og-landing-dot-plot.png": "ba61280ea0e747a43402babb4041f058a643854791cde318772adf8869a372a1",
+    "web/scripts/bake-landing.mjs": "9b7a8d81bd8dd4d276037c5b57d4b3930c9052bcef3af5e2726f1aa0c832a718",
+    "web/scripts/browser-preflight.mjs": "ca83c5fbabfe1002ef777092730a3b5e4238b27036e7d77bbf8aa40ac16589aa",
+    "web/scripts/capture-release-parity.mjs": "01fba566528ceb298e3405d92d67b4a7382b4afd1d8310c206a164a53b7fe686",
+    "web/scripts/compare-release-parity.mjs": "4ac6f068d240b23fd9dc782f5e98b4d3f931759ca4b1efaaef34b332e15654d0",
+    "web/scripts/plot-controls.mjs": "384ad3266db5549cb08fce5486eec1347c40323e3d452bd42ccf2990d2e6e34c",
+    "web/src/assets/favicon.svg": "3efbed9d585c950ec30d73b2489aedeaa9879d3692602bcb86288cf447d4d7c1",
+    "web/src/components/PlotTabs.astro": "ac8a29d56b496736b099203014e1c207bf83b2dce46139730a196b361c240138",
+    "web/src/components/SiteHead.astro": "6fc3520c25cde37812fb023376788a5f2f1d83482c0488d46b9ab2aa985b1715",
+    "web/src/components/SiteHeader.astro": "aac3e670df85e7e8d9182251f5ddfae3dcde0ed80e5d58c13f7eff759d90b1dd",
+    "web/src/pages/annotations.astro": "9d880d0b4421d441ef61871411e7decf0dc2295ff3c9d191d3b74d5888061cd7",
+    "web/src/pages/index.astro": "37730248e357bbbef1cc816d382ef5f3adfcb08b159259c547abcf0376e43989",
+    "web/src/scripts/abundance-units.ts": "da9a8990d2cbecb49a9386e4adbd8d826e1ffbbac8210b5acd14e9e877a9a001",
+    "web/src/scripts/alignment-data.ts": "577449c728726e5f8707dd2baea64b5aa17170e27749fc69d10284b130d04b0d",
+    "web/src/scripts/alignment-export.ts": "d8b2301a5903957b4913dba50b2e7931abe4851791bf0de5cfa776154062467c",
+    "web/src/scripts/alignment-overview.ts": "631ba843a0f97123f3214e50ad63686702c409bf8c3c2afe5f02d62fd92c7ef8",
+    "web/src/scripts/alignment-tools.ts": "cd98e41a1658d50087abd322c86bcbbf3bb4bbd2ab6db08a0ced511a6230bce6",
+    "web/src/scripts/alignment-viewer.ts": "ad3719e0120af9c32b7de2e615ed32451047549fac43080f80e4cc5d4a2ccc03",
+    "web/src/scripts/annotation-comparison.ts": "15d70db928b3cf803579024bf96613915ae1cc553fefc34da4a2e45f93a5a7bf",
+    "web/src/scripts/catalogue.ts": "075dc0ab9da71470124d7579c71eac013a04af31e066f3297c5bcad182a7f905",
+    "web/src/scripts/comparison-controls.ts": "9bab2d28d06373357b1231935185b7be39fb39b670f1e4db973c4bf1527ebc9c",
+    "web/src/scripts/dataset-statistics.ts": "293985e6b6df3cd23888937b5edd8cb74a0f5451cb66414b6f3da72111c057a3",
+    "web/src/scripts/dot-row-label.ts": "36bca2e5f82b5a07067f261af4e8a5a41113d5e0c58a8a3a836c705b5b0a7118",
+    "web/src/scripts/evidence-display.ts": "eeb3b3b7aa5341900840a9ed4bd646f78ac5b50a9c393bfd97f76db084dafeeb",
+    "web/src/scripts/evidence-views.ts": "3aa4e2f7a4cf3282a649c1125ab474b2dbb4c484542ef61673e8b9b284fb4b0f",
+    "web/src/scripts/explorer.ts": "05282dc512ab491ddae2e15e07b5bdf0c447655cfbe9f92bb00dd64b5332cfa2",
+    "web/src/scripts/family-observations.ts": "453c61a660c10ca7332efc6c7382dd449f634f7a3944177f464fb3011f1fa4b4",
+    "web/src/scripts/filter-controls.ts": "2e8e7017a4d3cb522c951b47076013593c9903d682818596112558736b432109",
+    "web/src/scripts/gene-id-upload.ts": "37ec74f78c9a56ae3bd285a5e3250c385ce32eb28557ee36707e56d74f58c6da",
+    "web/src/scripts/gene-labels.ts": "862d104e77a0f1aa9fb78d9325e01166a4b134184c30572c67226ea5aa012755",
+    "web/src/scripts/homolog-relationships.ts": "92149af2fd7f56bed06e08a17384f52eed56e7edb7441030273395c4fa6810a9",
+    "web/src/scripts/homologs.ts": "de9d396b31737213a061002513ed5d638203103bb822939d85f8207583123b59",
+    "web/src/scripts/mark-availability.ts": "1e285a48080a4db32664a5bdc67aa185f73e220122eeda402d7d7fcc6fb16533",
+    "web/src/scripts/markers.ts": "721751fb2d22819518124579fe4a11315c493617db4ab6f02baa1e99f549e8bd",
+    "web/src/scripts/plot-tabs.ts": "2a182691941b75f26b157c0cac9ead9cbbd211a68b3eaf55fdbd25ec77c2e7f8",
+    "web/src/scripts/plot.ts": "9060955354601a8efa27ddc7939223ca9c4d0d1c761cbf3ae4f57fe5da808fcb",
+    "web/src/scripts/probability-format.ts": "61edc0bf3eed8922cf4d3946a90c16e3c498645ee58b7c0638ad962248dcd256",
+    "web/src/scripts/query.worker.ts": "3f084df795edd8dc8fce607510e1ca830be274908b0d5f498c5e4ff30a4d978d",
+    "web/src/scripts/scientific-names.ts": "37f89cf0c86b1c209c903f4804afff233ebec173c36e1ac46a3fbc7643366137",
+    "web/src/scripts/selection.ts": "22e3d775109abd5ae7ee8f557fd493c6d6fed4e4a5a14dbb657d7deb8b05c131",
+    "web/src/scripts/svg-kit.ts": "eb42e32d92c46c2f7ec24c893939f6d81469588d18850d1d01961c6ce1145923",
+    "web/src/scripts/tooltip.ts": "bcabd60d053697943ade43cc64b604de776588f1dc27b3d8b1591a0b68573ba8",
+    "web/src/scripts/tree-labels.ts": "6317fd90e67186e1b0f82ddef347d47f01a25dee24c0abf3775e63150a43d046",
+    "web/src/scripts/viewer-dialogs.ts": "b55a69a0db6156d3f954dbdb46e7c461546a71b29218aaa1924f758a3b9e7f6f",
+    "web/src/scripts/visible-csv.ts": "b07db7c3eccad5ec81af46806e75f725b306da2807ff6ce5e77916894b5a7c32",
+    "web/src/styles/global.css": "26d890692c834458a0623d74ee0176347ca3236223cfe9cdb483e915e2cba82e",
+    "web/tests/annotation-search.spec.ts": "bd3ec91209224bd1116cb2316caba1f7f5b4ccd66f42ff7312098d60dd4db881",
+    "web/tests/assembly-preview.spec.ts": "4f70e996507c75f42406c619a21841072af5957bbaa6ef637409ff038362ae5a",
+    "web/tests/baked-data.spec.ts": "3ddc7a9112af0a623c7c8b241b8d45481e00a39eaa9598096d11a9d113718e41",
+    "web/tests/csv-rows.ts": "87d65ceba24c6268215870fdb1b0bf0bc8139686c3a630a471ef820c6328829a",
+    "web/tests/dataset-statistics.spec.ts": "2e2e306eb44fef624f5ec3d74516abf91bfc566968bd20c26ab5228daef7e1f2",
+    "web/tests/documentation.spec.ts": "5762968e16bc8c2eaad12bc13a0ce225b0f6b43c85fe8cef045d77176c123a0d",
+    "web/tests/dot-row-labels.spec.ts": "3f18142131a604695735b6e9fdd77517106635e19d0f882c62d9a71bc2120c55",
+    "web/tests/explorer.spec.ts": "1757ab69a485088471b2ffaedb79b594694e3a97958b52bc47166bef434a55d9",
+    "web/tests/firefox-replay.spec.ts": "b0296581ab77d68ddd23c1d39b770312463fa27f424c2aacea9d8a47f6997f27",
+    "web/tests/fixtures/dataset-t-scipy.json": "bfd9ceb88f92f7c2501bbf2cf0567a981348ea2a09d6496a6b65a77e5e927e69",
+    "web/tests/fixtures/wimp-visualisation-edge-cases.csv": "c450d6c9a90a10410b660bee0a209372e61054ec4c9b40025066a5e178102ca2",
+    "web/tests/gene-id-upload.spec.ts": "0670518f8ebf67b292c4e1b23b4f7a1db770bfba6fd5d7288e07d0c27984ac21",
+    "web/tests/homologs.spec.ts": "3afeef9d58932aed9e185c4bf3cd93f7ab41b02daf617d4c4903fb8710f120ef",
+    "web/tests/mark-availability.spec.ts": "28101f6d5b9bf4a8468cc16e263fba886059475b4cb6ee7540865443c16c967e",
+    "web/tests/prepared.spec.ts": "2ab8802959ddf5be7ebc3b701f7625b914406e0f61f2de3c287226621f0c6030",
+    "web/tests/recovery.spec.ts": "84be8e78f901d90531f4e1df98092ebeae3a71f329f81d64738564eadc25cbbb",
+    "web/tests/selection-replay.spec.ts": "55871cd032eac0f3a619dab96435ff31a96a58df48a0bed954d24b17f7ed9412",
+    "web/tests/selection-statistics.spec.ts": "7362ec4029ffbf40a8d08de6d88d2dab2d9aef867cc39debc9ddb29883a6131d",
+    "web/tests/similar-genes.spec.ts": "887777aa9e359fff4e829da676ac756fa36295893acecfd6b7fadfe24e3f51a3",
+    "web/tsconfig.json": "b677fd24759db810c0f97bfa38a43566bfe7fde0fba051a2a600180d236e0453"
+  },
+  "changed_source_artifacts": [],
+  "preserved_source_artifacts": 49,
+  "input_digests": {
+    "thylakoid_scan/work/Sb_genes.tsv": "6de48c5edf42b7bff85885d2c5d70474418a5a1f5f8562958abd5af971d5952b",
+    "thylakoid_scan/work/Zm_genes.tsv": "2fa4299bba26d35972748ff625dff4ff5dd8d7922dc34d69b89a97a06fd141d9",
+    "thylakoid_scan/work/Sv_genes.tsv": "01c1a1e1df219e6f8c7bc9ea62a8a4b2511124e7612327c7a196793c00cfe586",
+    "scripts/cache/B73v3_to_B73v4.tsv": "c23305f0860e25f63c60bb4417507d6c9000f8a97c81fc0d3ca14d44607869ca",
+    "scripts/cache/B73v4_to_B73v3.tsv": "348b4af20de19f97bb19e3d0291873a16112b742bee1530caa35ec0abc7b4d1e",
+    "Datasets/Bezrytczyk et al 2021/Bezrutczyk_2021_re-analysis.xlsx": "3e104f9ad60c9f2c2591785097b13e8cb44cf17396c50a0a2704e7abb5788a1d",
+    "Chowtewutmontri 2023.xlsx": "0f1988ed72921d841e28c08d24c64348e208c260f4d32a39566af09c5cae30a3",
+    "Denton 2017.xls": "350d47b47dec6f0517387cc6e11a8dee4ca618fc09cdba3a36590b2cc18232f0",
+    "Datasets/Borba et al 2023/Borba et al 2023.xlsx": "2b9f53eb649ce48cde78c35a07ddb4d9f69091b77f1c5667d66a6937c525c650",
+    "Majeran et al 2008/SupplementalTables1-2-3-4-5-6-7-8-revised.xls": "3f88a5d117bdfe0027c234f136011b677da02afe18908ae44a264bddbffd524b",
+    "Frisio et al 2010/152694supplemental_tables-submit.xls": "4f4f08dd9fba09b302c50691d68636a5994318e69b7519eef984a33373f219e5",
+    "Calace et al 2021.xlsx": "1e145e801e753a62a7d050aaec46c776868bf747db59a659ef5f8b74f17172d1",
+    "Doring et al 2016 Sorghum supplemental.xlsx": "0b355fd7911657ccc0a56785573a8281354bc2d7aca551fc4f4996dd186d5223",
+    "Datasets/Emms et al 2016/Emms et al 2016 .tpmss.tsv": "e7d384520d884f9a781d4d2f00694b55606e744774b2df6cb5370000e7b7faa3"
+  },
+  "run_id": "deed24c3046dd8c8",
+  "index_sha256": "d9af2897984d213ac0a5238276674d39d35486678db8b20e4a374ac6df6c9cae",
+  "before_tests": {
+    "passed": 433,
+    "skipped": 83,
+    "failed": 0
+  },
+  "after_tests": {
+    "passed": 438,
+    "skipped": 83,
+    "failed": 0
+  },
+  "after_optimized_tests": {
+    "passed": 438,
+    "skipped": 83,
+    "failed": 0
+  },
+  "removed_test_ids": [],
+  "added_test_ids": [
+    "tests/test_candidate_qualification.py::test_stage_prepared_site_keeps_unbaked_dist_and_exports_annotation_downloads",
+    "tests/test_manuscript_evidence.py::test_other_displayed_manuscript_examples",
+    "tests/test_manuscript_evidence.py::test_petc_replay_from_public_response",
+    "tests/test_orthology_import.py::test_publication_preparation_excludes_injected_legacy_tables_and_preserves_core_projection",
+    "tests/test_publication_repo_inventory.py::test_exclusion_boundary_is_not_confused_with_an_active_legacy_sql_reader"
+  ],
+  "skips": [
+    {
+      "module": "tests.test_bezrutczyk",
+      "test": "test_all_workbook_features_are_linked_and_the_missing_tested_ids_resolve",
+      "reason": "Local reanalysis release unavailable"
+    },
+    {
+      "module": "tests.test_bezrutczyk",
+      "test": "test_complete_workbook_includes_nonsignificant_and_detection_only_genes",
+      "reason": "Local workbook unavailable"
+    },
+    {
+      "module": "tests.test_december_contributors",
+      "test": "test_python_api_matches_original_ndhh_observations",
+      "reason": "Requires the Weissmann 07 scientific release"
+    },
+    {
+      "module": "tests.test_historical_policies",
+      "test": "test_frozen_historical_manifests_bound_externally_without_mutation",
+      "reason": "Local December 2 frozen release not present"
+    },
+    {
+      "module": "tests.test_observation_integrity",
+      "test": "test_archived_friso_across_query_orders[php]",
+      "reason": "Requires the Weissmann 07 scientific release"
+    },
+    {
+      "module": "tests.test_observation_integrity",
+      "test": "test_archived_friso_across_query_orders[python]",
+      "reason": "Requires the Weissmann 07 scientific release"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_archived_datasets_are_absent_from_public_counts_evidence_and_exports",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_comparison_family_coverage_matches_independent_source_observations",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_comparison_label_candidates_match_full_release_membership",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_exports_retain_quantities_and_references",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_maize_presentation_matches_php_and_python_without_changing_measurements",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_nir1_shared_reference_is_separate_from_native_families",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_nix_600_retains_nir1_mesophyll_abundance_with_no_paired_effect",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_nix_is_counted_once_and_uses_source_model_in_average",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_observation_download_matches_selected_view_and_exclusions",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_overview_retains_source_loci_and_preserves_the_dataset_average",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_php_bundle_and_availability_match_release[selection0]",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_php_bundle_and_availability_match_release[selection10]",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_php_bundle_and_availability_match_release[selection1]",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_php_bundle_and_availability_match_release[selection2]",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_php_bundle_and_availability_match_release[selection3]",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_php_bundle_and_availability_match_release[selection4]",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_php_bundle_and_availability_match_release[selection5]",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_php_bundle_and_availability_match_release[selection6]",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_php_bundle_and_availability_match_release[selection7]",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_php_bundle_and_availability_match_release[selection8]",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_php_bundle_and_availability_match_release[selection9]",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_php_predicates_match_python_edge_cases",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_prepared_query_respects_explicit_dataset_filters",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_python_and_php_downloads_expose_the_same_selected_sources",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_search_ranking_and_literal_wildcards",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_production_views",
+      "test": "test_upload_gene_ids_match_between_php_and_python",
+      "reason": "Isolated production adapter unavailable"
+    },
+    {
+      "module": "tests.test_reader_profiles",
+      "test": "test_observation_partition_readers",
+      "reason": "Requires restored Parquet inventory"
+    },
+    {
+      "module": "tests.test_reader_profiles",
+      "test": "test_profile_routes[prepared-php]",
+      "reason": "Requires restored annotation release"
+    },
+    {
+      "module": "tests.test_reader_profiles",
+      "test": "test_profile_routes[release-python]",
+      "reason": "Requires restored annotation release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_diagnostic_isolation[fastapi]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_diagnostic_isolation[php]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_download_and_query_envelopes_and_legacy_replay[fastapi]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_download_and_query_envelopes_and_legacy_replay[php]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_search_resolve_and_deduplicate[fastapi]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_search_resolve_and_deduplicate[php]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[fastapi-2026-12-03-nix-600-opt-in]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[fastapi-2026-12-03-nix-600]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[fastapi-2026-12-05-all-public]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[fastapi-canonical]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[fastapi-empty]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[fastapi-explicit-defaults]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[fastapi-mixed]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[fastapi-one-dataset]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[fastapi-quiet]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[fastapi-subset]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[fastapi-symbol]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[fastapi-unrelated]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[php-2026-12-03-nix-600-opt-in]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[php-2026-12-03-nix-600]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[php-2026-12-05-all-public]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[php-canonical]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[php-empty]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[php-explicit-defaults]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[php-mixed]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[php-one-dataset]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[php-quiet]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[php-subset]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[php-symbol]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_source_backed_selection_and_export[php-unrelated]",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_selection_replay",
+      "test": "test_worker_references_match_release_rows",
+      "reason": "Requires extracted Weissmann 07 science release"
+    },
+    {
+      "module": "tests.test_shared",
+      "test": "test_full_shared_observation_roundtrip",
+      "reason": "Live PHP/MySQL parity server unavailable"
+    },
+    {
+      "module": "tests.test_shared",
+      "test": "test_shared_evidence_matches_duckdb[selection0]",
+      "reason": "Live PHP/MySQL parity server unavailable"
+    },
+    {
+      "module": "tests.test_shared",
+      "test": "test_shared_evidence_matches_duckdb[selection1]",
+      "reason": "Live PHP/MySQL parity server unavailable"
+    },
+    {
+      "module": "tests.test_shared",
+      "test": "test_shared_evidence_matches_duckdb[selection2]",
+      "reason": "Live PHP/MySQL parity server unavailable"
+    },
+    {
+      "module": "tests.test_shared",
+      "test": "test_shared_evidence_matches_duckdb[selection3]",
+      "reason": "Live PHP/MySQL parity server unavailable"
+    },
+    {
+      "module": "tests.test_shared",
+      "test": "test_shared_evidence_matches_duckdb[selection4]",
+      "reason": "Live PHP/MySQL parity server unavailable"
+    },
+    {
+      "module": "tests.test_shared",
+      "test": "test_shared_evidence_matches_duckdb[selection5]",
+      "reason": "Live PHP/MySQL parity server unavailable"
+    },
+    {
+      "module": "tests.test_shared",
+      "test": "test_shared_evidence_matches_duckdb[selection6]",
+      "reason": "Live PHP/MySQL parity server unavailable"
+    },
+    {
+      "module": "tests.test_shared",
+      "test": "test_shared_evidence_matches_duckdb[selection7]",
+      "reason": "Live PHP/MySQL parity server unavailable"
+    },
+    {
+      "module": "tests.test_shared",
+      "test": "test_shared_evidence_matches_duckdb[selection8]",
+      "reason": "Live PHP/MySQL parity server unavailable"
+    },
+    {
+      "module": "tests.test_shared",
+      "test": "test_shared_evidence_matches_duckdb[selection9]",
+      "reason": "Live PHP/MySQL parity server unavailable"
+    },
+    {
+      "module": "tests.test_shared",
+      "test": "test_shared_validation_and_exports",
+      "reason": "Live PHP/MySQL parity server unavailable"
+    },
+    {
+      "module": "tests.test_source",
+      "test": "test_calace_two_replicates_in_either_cell_type_report_abundance",
+      "reason": "Local scientific inputs unavailable"
+    },
+    {
+      "module": "tests.test_source",
+      "test": "test_curated_rbcl_and_pepc_names_preserve_protein_identity",
+      "reason": "Local scientific inputs unavailable"
+    },
+    {
+      "module": "tests.test_source",
+      "test": "test_known_paralog_separation",
+      "reason": "Authoritative 10-plant homology release required"
+    },
+    {
+      "module": "tests.test_source",
+      "test": "test_published_workbook_effects",
+      "reason": "Local scientific inputs unavailable"
+    },
+    {
+      "module": "tests.test_source",
+      "test": "test_release_integrity_and_marker_grain",
+      "reason": "Local scientific inputs unavailable"
+    }
+  ],
+  "archive_additions": {
+    "total": 107,
+    "public": 39,
+    "archived": 68,
+    "outside_scope": 0,
+    "expected_total": 107,
+    "expected_public": 39,
+    "expected_archived": 68,
+    "six_dataset_expected_total": 78,
+    "six_dataset_expected_public": 39,
+    "six_dataset_expected_archived": 39,
+    "archived_recovered_over_six_dataset_scope": 29,
+    "added_by_dataset": {
+      "borba_10h": 13,
+      "borba_6h": 13,
+      "chang_d": 13,
+      "chang_j": 3,
+      "denton": 13,
+      "li": 13,
+      "tausta_m1cm": 13,
+      "tausta_p4cm": 13,
+      "tausta_p9cm": 13
+    },
+    "expected_by_dataset": {
+      "borba_10h": 13,
+      "borba_6h": 13,
+      "chang_d": 13,
+      "chang_j": 3,
+      "denton": 13,
+      "li": 13,
+      "tausta_m1cm": 13,
+      "tausta_p4cm": 13,
+      "tausta_p9cm": 13
+    }
+  },
+  "tausta_rows": 23,
+  "archive_ledgers_identical": true,
+  "petc_before_after_identical": true,
+  "petc_datasets": {
+    "n": 13,
+    "mean": -0.4387965274940654,
+    "se": 0.29673562041277995,
+    "p": 0.16497244565636396,
+    "means": {
+      "bez": -0.5230780864921186,
+      "borba_10h": -2.46856587865758,
+      "calace": 0.46778678894043,
+      "chote_ribo": -0.060000000000000005,
+      "chote_rna": -2.545,
+      "denton": -0.2,
+      "doring": 0.96,
+      "emms": -1.22,
+      "friso": 0.07024927463400871,
+      "john": -0.593627307179015,
+      "nix2026_ribaq_hl": 0.3549614215780992,
+      "nix2026_ribaq_ml": 0.3711069059597278,
+      "tausta_p9cm": -0.3181879762064025
+    }
+  },
+  "petc_study_groups": {
+    "n": 11,
+    "mean": -0.43317172919925123,
+    "se": 0.290127079173572,
+    "p": 0.16628934111400054,
+    "means": {
+      "bez": -0.5230780864921186,
+      "borba_10h": -2.46856587865758,
+      "calace": 0.46778678894043,
+      "Chotewutmontri and Barkan": -1.3025,
+      "denton": -0.2,
+      "doring": 0.96,
+      "emms": -1.22,
+      "friso": 0.07024927463400871,
+      "john": -0.593627307179015,
+      "Nix": 0.3630341637689135,
+      "tausta_p9cm": -0.3181879762064025
+    }
+  },
+  "source_archive_host_modified": false,
+  "web_diff_empty": true,
+  "baseline_prepared_browser": {
+    "startTime": "2026-12-07T12:35:53.181Z",
+    "duration": 296835.94,
+    "expected": 140,
+    "skipped": 0,
+    "unexpected": 10,
+    "flaky": 0
+  },
+  "qualified_prepared_browser": {
+    "startTime": "2026-12-07T12:52:14.061Z",
+    "duration": 143643.395,
+    "expected": 150,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "synthetic_browser": {
+    "startTime": "2026-12-07T12:52:30.347Z",
+    "duration": 7605.112999999999,
+    "expected": 33,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

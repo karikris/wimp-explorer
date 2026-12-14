@@ -1,0 +1,795 @@
+{
+  "release_id": "2026-12-04-annotation-weissmann-07",
+  "datasets": [
+    "bez",
+    "borba_10h",
+    "calace",
+    "chote_ribo",
+    "chote_rna",
+    "denton",
+    "doring",
+    "emms",
+    "friso",
+    "john",
+    "majeran08",
+    "nix2026_ribaq_hl",
+    "nix2026_ribaq_ml",
+    "tausta_p9cm"
+  ],
+  "cases": [
+    {
+      "name": "symbol",
+      "identifiers": [
+        "ndhH"
+      ],
+      "targets": [
+        "ZemaCp092"
+      ],
+      "selection": {}
+    },
+    {
+      "name": "canonical",
+      "identifiers": [
+        "ZemaCp092"
+      ],
+      "targets": [
+        "ZemaCp092"
+      ],
+      "selection": {}
+    },
+    {
+      "name": "explicit-defaults",
+      "identifiers": [
+        "ndhH"
+      ],
+      "targets": [
+        "ZemaCp092"
+      ],
+      "selection": {
+        "datasets": [
+          "bez",
+          "borba_10h",
+          "calace",
+          "chote_ribo",
+          "chote_rna",
+          "denton",
+          "doring",
+          "emms",
+          "friso",
+          "john",
+          "majeran08",
+          "nix2026_ribaq_hl",
+          "nix2026_ribaq_ml",
+          "tausta_p9cm"
+        ]
+      }
+    },
+    {
+      "name": "subset",
+      "identifiers": [
+        "ndhH"
+      ],
+      "targets": [
+        "ZemaCp092"
+      ],
+      "selection": {
+        "datasets": [
+          "majeran08",
+          "denton"
+        ]
+      }
+    },
+    {
+      "name": "empty",
+      "identifiers": [
+        "ndhH"
+      ],
+      "targets": [
+        "ZemaCp092"
+      ],
+      "selection": {
+        "datasets": []
+      }
+    },
+    {
+      "name": "quiet",
+      "identifiers": [
+        "ndhH"
+      ],
+      "targets": [
+        "ZemaCp092"
+      ],
+      "selection": {
+        "datasets": [
+          "john"
+        ]
+      }
+    },
+    {
+      "name": "one-dataset",
+      "identifiers": [
+        "ndhH"
+      ],
+      "targets": [
+        "ZemaCp092"
+      ],
+      "selection": {
+        "datasets": [
+          "majeran08"
+        ]
+      }
+    },
+    {
+      "name": "unrelated",
+      "identifiers": [
+        "ZemaCp090"
+      ],
+      "targets": [
+        "ZemaCp090"
+      ],
+      "selection": {}
+    },
+    {
+      "name": "mixed",
+      "identifiers": [
+        "ndhH",
+        "SEVIR.1G000100"
+      ],
+      "targets": [
+        "ZemaCp092",
+        "SEVIR.1G000100"
+      ],
+      "selection": {}
+    },
+    {
+      "name": "2026-12-03-nix-600-opt-in",
+      "identifiers": [
+        "SEVIR.1G000100"
+      ],
+      "targets": [
+        "SEVIR.1G000100"
+      ],
+      "selection": {
+        "selection_revision": "2026-12-03-nix-600-opt-in"
+      }
+    },
+    {
+      "name": "2026-12-03-nix-600",
+      "identifiers": [
+        "SEVIR.1G000100"
+      ],
+      "targets": [
+        "SEVIR.1G000100"
+      ],
+      "selection": {
+        "selection_revision": "2026-12-03-nix-600"
+      }
+    },
+    {
+      "name": "2026-12-05-all-public",
+      "identifiers": [
+        "SEVIR.1G000100"
+      ],
+      "targets": [
+        "SEVIR.1G000100"
+      ],
+      "selection": {
+        "selection_revision": "2026-12-05-all-public"
+      }
+    }
+  ],
+  "normalization": [
+    {
+      "inputs": [
+        "PGRL1α",
+        "PGRL1Α",
+        " pGrL1_Alpha ",
+        "PGRL1alpha",
+        "PGRL1 alpha"
+      ],
+      "symbol": "PGRL1alpha",
+      "status": "resolved",
+      "targets": [
+        "SEVIR.2G115600",
+        "Sobic.002G112400",
+        "Zm00001d019454"
+      ]
+    },
+    {
+      "inputs": [
+        "PGRL1β",
+        "PGRL1Β",
+        " pGrL1_Beta ",
+        "PGRL1beta",
+        "PGRL1 beta"
+      ],
+      "symbol": "PGRL1beta",
+      "status": "resolved",
+      "targets": [
+        "SEVIR.9G004600",
+        "Sobic.001G005200",
+        "Zm00001d034900"
+      ]
+    },
+    {
+      "inputs": [
+        "PGRL1",
+        " pgrl1 "
+      ],
+      "symbol": "PGRL1",
+      "status": "ambiguous",
+      "targets": [
+        "SEVIR.2G115600",
+        "SEVIR.6G259600",
+        "SEVIR.9G004600",
+        "Sobic.001G005200",
+        "Sobic.002G112400",
+        "Sobic.007G161500",
+        "Zm00001d019454",
+        "Zm00001d031850",
+        "Zm00001d034900",
+        "Zm00001d034904",
+        "Zm00001d049883"
+      ]
+    }
+  ],
+  "worker_populations": {
+    "ZemaCp092": {
+      "direct": {
+        "targets": [
+          "ZemaCp092"
+        ],
+        "observation_ids": [
+          "bez:ZemaCp092",
+          "denton:37673",
+          "majeran08:114"
+        ],
+        "dataset_ids": [
+          "bez",
+          "denton",
+          "majeran08"
+        ],
+        "n": 3,
+        "mean": 0.6059529075518707,
+        "se": 0.535241178673576,
+        "rows": [
+          [
+            "bez:ZemaCp092",
+            "bez",
+            0.7378587226556121
+          ],
+          [
+            "denton:37673",
+            "denton",
+            -0.38
+          ],
+          [
+            "majeran08:114",
+            "majeran08",
+            1.46
+          ]
+        ]
+      },
+      "expanded": {
+        "targets": [
+          "ZemaCp092"
+        ],
+        "observation_ids": [
+          "bez:ZemaCp092",
+          "denton:37673",
+          "majeran08:114"
+        ],
+        "dataset_ids": [
+          "bez",
+          "denton",
+          "majeran08"
+        ],
+        "n": 3,
+        "mean": 0.6059529075518707,
+        "se": 0.535241178673576,
+        "rows": [
+          [
+            "bez:ZemaCp092",
+            "bez",
+            0.7378587226556121
+          ],
+          [
+            "denton:37673",
+            "denton",
+            -0.38
+          ],
+          [
+            "majeran08:114",
+            "majeran08",
+            1.46
+          ]
+        ]
+      }
+    },
+    "ZemaCp090": {
+      "direct": {
+        "targets": [
+          "ZemaCp090"
+        ],
+        "observation_ids": [
+          "bez:ZemaCp090"
+        ],
+        "dataset_ids": [
+          "bez"
+        ],
+        "n": 1,
+        "mean": 1.764738863408746,
+        "se": null,
+        "rows": [
+          [
+            "bez:ZemaCp090",
+            "bez",
+            1.764738863408746
+          ]
+        ]
+      },
+      "expanded": {
+        "targets": [
+          "ZemaCp090"
+        ],
+        "observation_ids": [
+          "bez:ZemaCp090"
+        ],
+        "dataset_ids": [
+          "bez"
+        ],
+        "n": 1,
+        "mean": 1.764738863408746,
+        "se": null,
+        "rows": [
+          [
+            "bez:ZemaCp090",
+            "bez",
+            1.764738863408746
+          ]
+        ]
+      }
+    },
+    "SEVIR.1G000100": {
+      "direct": {
+        "targets": [
+          "SEVIR.1G000100",
+          "Sobic.003G328100",
+          "Zm00001d043168"
+        ],
+        "observation_ids": [
+          "bez:Zm00001d043168",
+          "borba_10h:30841",
+          "chote_ribo:16220",
+          "chote_rna:16220",
+          "denton:30845",
+          "doring:13600",
+          "emms:9389",
+          "friso:369",
+          "john:6688",
+          "nix2026_ribaq_hl:82710dc97858707817153e85",
+          "nix2026_ribaq_ml:82710dc97858707817153e85",
+          "tausta_p9cm:30845"
+        ],
+        "dataset_ids": [
+          "bez",
+          "borba_10h",
+          "chote_ribo",
+          "chote_rna",
+          "denton",
+          "doring",
+          "emms",
+          "friso",
+          "john",
+          "nix2026_ribaq_hl",
+          "nix2026_ribaq_ml",
+          "tausta_p9cm"
+        ],
+        "n": 12,
+        "mean": -0.745498761899893,
+        "se": 0.1785344552810171,
+        "rows": [
+          [
+            "bez:Zm00001d043168",
+            "bez",
+            -0.6094802769388131
+          ],
+          [
+            "borba_10h:30841",
+            "borba_10h",
+            -1.79103737472713
+          ],
+          [
+            "chote_ribo:16220",
+            "chote_ribo",
+            -0.79
+          ],
+          [
+            "chote_rna:16220",
+            "chote_rna",
+            -0.83
+          ],
+          [
+            "denton:30845",
+            "denton",
+            -0.27
+          ],
+          [
+            "doring:13600",
+            "doring",
+            -0.9
+          ],
+          [
+            "emms:9389",
+            "emms",
+            -1.21
+          ],
+          [
+            "friso:369",
+            "friso",
+            -1.7270689283235716
+          ],
+          [
+            "john:6688",
+            "john",
+            -0.8007311431557991
+          ],
+          [
+            "nix2026_ribaq_hl:82710dc97858707817153e85",
+            "nix2026_ribaq_hl",
+            -0.027002851825516
+          ],
+          [
+            "nix2026_ribaq_ml:82710dc97858707817153e85",
+            "nix2026_ribaq_ml",
+            0.084261728734862
+          ],
+          [
+            "tausta_p9cm:30845",
+            "tausta_p9cm",
+            -0.074926296562747
+          ]
+        ]
+      },
+      "expanded": {
+        "targets": [
+          "SEVIR.1G000100",
+          "Sobic.003G328100",
+          "Zm00001d043168"
+        ],
+        "observation_ids": [
+          "bez:Zm00001d043168",
+          "borba_10h:30841",
+          "chote_ribo:16220",
+          "chote_rna:16220",
+          "denton:30845",
+          "doring:13600",
+          "emms:9389",
+          "friso:369",
+          "john:6688",
+          "nix2026_ribaq_hl:82710dc97858707817153e85",
+          "nix2026_ribaq_ml:82710dc97858707817153e85",
+          "tausta_p9cm:30845"
+        ],
+        "dataset_ids": [
+          "bez",
+          "borba_10h",
+          "chote_ribo",
+          "chote_rna",
+          "denton",
+          "doring",
+          "emms",
+          "friso",
+          "john",
+          "nix2026_ribaq_hl",
+          "nix2026_ribaq_ml",
+          "tausta_p9cm"
+        ],
+        "n": 12,
+        "mean": -0.745498761899893,
+        "se": 0.1785344552810171,
+        "rows": [
+          [
+            "bez:Zm00001d043168",
+            "bez",
+            -0.6094802769388131
+          ],
+          [
+            "borba_10h:30841",
+            "borba_10h",
+            -1.79103737472713
+          ],
+          [
+            "chote_ribo:16220",
+            "chote_ribo",
+            -0.79
+          ],
+          [
+            "chote_rna:16220",
+            "chote_rna",
+            -0.83
+          ],
+          [
+            "denton:30845",
+            "denton",
+            -0.27
+          ],
+          [
+            "doring:13600",
+            "doring",
+            -0.9
+          ],
+          [
+            "emms:9389",
+            "emms",
+            -1.21
+          ],
+          [
+            "friso:369",
+            "friso",
+            -1.7270689283235716
+          ],
+          [
+            "john:6688",
+            "john",
+            -0.8007311431557991
+          ],
+          [
+            "nix2026_ribaq_hl:82710dc97858707817153e85",
+            "nix2026_ribaq_hl",
+            -0.027002851825516
+          ],
+          [
+            "nix2026_ribaq_ml:82710dc97858707817153e85",
+            "nix2026_ribaq_ml",
+            0.084261728734862
+          ],
+          [
+            "tausta_p9cm:30845",
+            "tausta_p9cm",
+            -0.074926296562747
+          ]
+        ]
+      }
+    },
+    "Zm00001d031850": {
+      "direct": {
+        "targets": [
+          "SEVIR.6G259600",
+          "Sobic.007G161500",
+          "Zm00001d031850"
+        ],
+        "observation_ids": [
+          "bez:Zm00001d031850",
+          "borba_10h:5256",
+          "chote_ribo:3453",
+          "chote_rna:3453",
+          "denton:5256",
+          "doring:25694",
+          "emms:17102",
+          "friso:456",
+          "john:11928",
+          "nix2026_ribaq_hl:84007c3b4568ea62dafdb72c",
+          "nix2026_ribaq_ml:84007c3b4568ea62dafdb72c",
+          "tausta_p9cm:5256"
+        ],
+        "dataset_ids": [
+          "bez",
+          "borba_10h",
+          "chote_ribo",
+          "chote_rna",
+          "denton",
+          "doring",
+          "emms",
+          "friso",
+          "john",
+          "nix2026_ribaq_hl",
+          "nix2026_ribaq_ml",
+          "tausta_p9cm"
+        ],
+        "n": 12,
+        "mean": -0.3434735319330523,
+        "se": 0.2548583263010266,
+        "rows": [
+          [
+            "bez:Zm00001d031850",
+            "bez",
+            -0.2395506343875353
+          ],
+          [
+            "borba_10h:5256",
+            "borba_10h",
+            -1.98951792280472
+          ],
+          [
+            "chote_ribo:3453",
+            "chote_ribo",
+            -0.5
+          ],
+          [
+            "chote_rna:3453",
+            "chote_rna",
+            -1.79
+          ],
+          [
+            "denton:5256",
+            "denton",
+            -0.1
+          ],
+          [
+            "doring:25694",
+            "doring",
+            1.05
+          ],
+          [
+            "emms:17102",
+            "emms",
+            -0.64
+          ],
+          [
+            "friso:456",
+            "friso",
+            -0.15115156720542186
+          ],
+          [
+            "john:11928",
+            "john",
+            -0.129202182265093
+          ],
+          [
+            "nix2026_ribaq_hl:84007c3b4568ea62dafdb72c",
+            "nix2026_ribaq_hl",
+            0.6331742304712241
+          ],
+          [
+            "nix2026_ribaq_ml:84007c3b4568ea62dafdb72c",
+            "nix2026_ribaq_ml",
+            0.3781696334227635
+          ],
+          [
+            "tausta_p9cm:5256",
+            "tausta_p9cm",
+            -0.6436039404278451
+          ]
+        ]
+      },
+      "expanded": {
+        "targets": [
+          "SEVIR.6G259600",
+          "Sobic.007G161500",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "observation_ids": [
+          "bez:Zm00001d031850",
+          "bez:Zm00001d049883",
+          "borba_10h:18669",
+          "borba_10h:5256",
+          "chote_ribo:18505",
+          "chote_ribo:3453",
+          "chote_rna:18505",
+          "chote_rna:3453",
+          "denton:18670",
+          "denton:5256",
+          "doring:25694",
+          "emms:17102",
+          "friso:456",
+          "john:11928",
+          "nix2026_ribaq_hl:84007c3b4568ea62dafdb72c",
+          "nix2026_ribaq_ml:84007c3b4568ea62dafdb72c",
+          "tausta_p9cm:18670",
+          "tausta_p9cm:5256"
+        ],
+        "dataset_ids": [
+          "bez",
+          "borba_10h",
+          "chote_ribo",
+          "chote_rna",
+          "denton",
+          "doring",
+          "emms",
+          "friso",
+          "john",
+          "nix2026_ribaq_hl",
+          "nix2026_ribaq_ml",
+          "tausta_p9cm"
+        ],
+        "n": 12,
+        "mean": -0.2488782069435581,
+        "se": 0.23913404580987752,
+        "rows": [
+          [
+            "bez:Zm00001d031850",
+            "bez",
+            -0.2395506343875353
+          ],
+          [
+            "bez:Zm00001d049883",
+            "bez",
+            0.1208684438374435
+          ],
+          [
+            "borba_10h:18669",
+            "borba_10h",
+            -2.01796786394518
+          ],
+          [
+            "borba_10h:5256",
+            "borba_10h",
+            -1.98951792280472
+          ],
+          [
+            "chote_ribo:18505",
+            "chote_ribo",
+            -0.14
+          ],
+          [
+            "chote_ribo:3453",
+            "chote_ribo",
+            -0.5
+          ],
+          [
+            "chote_rna:18505",
+            "chote_rna",
+            -1.01
+          ],
+          [
+            "chote_rna:3453",
+            "chote_rna",
+            -1.79
+          ],
+          [
+            "denton:18670",
+            "denton",
+            0.09
+          ],
+          [
+            "denton:5256",
+            "denton",
+            -0.1
+          ],
+          [
+            "doring:25694",
+            "doring",
+            1.05
+          ],
+          [
+            "emms:17102",
+            "emms",
+            -0.64
+          ],
+          [
+            "friso:456",
+            "friso",
+            -0.15115156720542186
+          ],
+          [
+            "john:11928",
+            "john",
+            -0.129202182265093
+          ],
+          [
+            "nix2026_ribaq_hl:84007c3b4568ea62dafdb72c",
+            "nix2026_ribaq_hl",
+            0.6331742304712241
+          ],
+          [
+            "nix2026_ribaq_ml:84007c3b4568ea62dafdb72c",
+            "nix2026_ribaq_ml",
+            0.3781696334227635
+          ],
+          [
+            "tausta_p9cm:18670",
+            "tausta_p9cm",
+            -0.0352852777645039
+          ],
+          [
+            "tausta_p9cm:5256",
+            "tausta_p9cm",
+            -0.6436039404278451
+          ]
+        ]
+      }
+    }
+  }
+}

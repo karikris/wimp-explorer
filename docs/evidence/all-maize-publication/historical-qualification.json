@@ -1,0 +1,637 @@
+{
+  "schema_version": 1,
+  "qualified_utc": "2026-12-07T13:14:39.201335+00:00",
+  "passed": true,
+  "qualified_commit": "a9cdf4d719ea813c746239c3d5f881a0c2ddf344",
+  "release_id": "2026-12-07-all-maize-pub-v1",
+  "science_manifest_sha256": "0e29d0e3b8bbfdd16b1977aba27c2be8f525e07efec8bd4452c5fd28d8411969",
+  "science_policy": {
+    "policy_id": "publication-2026-12-07",
+    "policy_sha256": "9c32e927187d8279ef631d7d5f2a3a59bdc1b34b180e2d93c59bcab967448180"
+  },
+  "authoritative_homology": {
+    "orthology_run": "deed24c3046dd8c8",
+    "orthofinder_version": "3.2",
+    "species_count": 10,
+    "served_families": 39353,
+    "core_members": 111776,
+    "materials_methods_edge": {
+      "gene_id": "SEVIR.1G000100",
+      "related_gene_id": "Sobic.003G328100",
+      "relation": "1:1",
+      "group_id": "deed24c3046dd8c8:OG0017354"
+    },
+    "retired_11_plant_artifacts_present": false,
+    "retired_11_plant_tables_present": [],
+    "provenance_checks_passed": 22,
+    "provenance_checks_total": 22,
+    "provenance_passed": true
+  },
+  "all_maize_phase5_audit": {
+    "receipt_path": "docs/evidence/all-maize-phase5-audit-2026-12-07.json",
+    "receipt_sha256": "ea6756b78bdb2b8f8fc4ec5a8c57e37812595b352be4310bd06cfebed6da1f98",
+    "passed": true,
+    "checks_passed": 14,
+    "checks_total": 14,
+    "policy_id": "publication-2026-12-07",
+    "maize_dataset_scope": "all_maize",
+    "maize_datasets_count": 9,
+    "total_new_links": 107,
+    "public_new_links": 39,
+    "archived_new_links": 68,
+    "archived_recovered_over_six_dataset_scope": 29,
+    "public_additions_equal_six_dataset_scope": true,
+    "tausta_s14_excluded_count": 23,
+    "borba_orientation_matches_policy": true
+  },
+  "analytical_environment": {
+    "dependency_policy": "Open-ended >= dependency ranges retained in pyproject.toml and web/package.json; exact resolved versions recorded below.",
+    "frontend_source_unchanged": true,
+    "python_version": "3.14.5 (main, Jun  2 2026, 22:25:17) [Clang 22.1.3 ]",
+    "uv_version": "uv 0.11.19 (x86_64-unknown-linux-gnu)",
+    "php_version": "8.5.4",
+    "mariadb_version": "11.8.6-MariaDB-5ubuntu0.1 from Ubuntu",
+    "node_version": "v24.11.1",
+    "pyproject_sha256": "4cff164d42e7e49e3c4dc7299f0e798b076849f7166fcde1ad8254d0c5970fde",
+    "web_package_json_sha256": "c03af42be8abe6681fcc43a49f5541f7cb7ebaa9c18969caea6403df6d638da7",
+    "web_package_lock_sha256": "165ce83f2103130beb5d17356ad5b260cd7695ae99800e7449dc1757438087f4",
+    "web_resolved_direct_dependencies": {
+      "@astrojs/check": "0.9.12",
+      "@axe-core/playwright": "4.14.0",
+      "@emotion/react": "11.14.0",
+      "@emotion/styled": "11.14.1",
+      "@jbrowse/core": "5.0.0-beta.23",
+      "@playwright/test": "1.63.0",
+      "@types/node": "22.20.4",
+      "astro": "7.4.14",
+      "mobx": "7.1.8",
+      "react-msaview": "11.2.0",
+      "typescript": "6.0.3"
+    },
+    "python_wheel_dependencies_sha256": "357789fe898fdaadb58268ce4055f7bebfeb59f81093f349ba487a00afd4ea9d",
+    "python_wheel_dependencies": [
+      {
+        "name": "annotated-doc",
+        "version": "0.0.7"
+      },
+      {
+        "name": "annotated-types",
+        "version": "0.8.0"
+      },
+      {
+        "name": "anyio",
+        "version": "4.16.0"
+      },
+      {
+        "name": "click",
+        "version": "8.5.1"
+      },
+      {
+        "name": "duckdb",
+        "version": "2.0.1"
+      },
+      {
+        "name": "et-xmlfile",
+        "version": "2.0.0"
+      },
+      {
+        "name": "fastapi",
+        "version": "0.165.2"
+      },
+      {
+        "name": "h11",
+        "version": "0.16.0"
+      },
+      {
+        "name": "idna",
+        "version": "3.21"
+      },
+      {
+        "name": "numpy",
+        "version": "2.5.5"
+      },
+      {
+        "name": "openpyxl",
+        "version": "3.1.5"
+      },
+      {
+        "name": "opentelemetry-api",
+        "version": "1.46.1"
+      },
+      {
+        "name": "pandas",
+        "version": "3.1.2"
+      },
+      {
+        "name": "pyarrow",
+        "version": "26.0.1"
+      },
+      {
+        "name": "pydantic",
+        "version": "2.14.4"
+      },
+      {
+        "name": "pydantic-core",
+        "version": "2.50.5"
+      },
+      {
+        "name": "python-dateutil",
+        "version": "4.0.0"
+      },
+      {
+        "name": "starlette",
+        "version": "1.10.0"
+      },
+      {
+        "name": "typing-extensions",
+        "version": "4.16.0"
+      },
+      {
+        "name": "typing-inspection",
+        "version": "0.4.5"
+      },
+      {
+        "name": "tzdata",
+        "version": "2026.6"
+      },
+      {
+        "name": "uvicorn",
+        "version": "0.55.0"
+      },
+      {
+        "name": "wimp",
+        "version": "0.1.0"
+      },
+      {
+        "name": "xlrd",
+        "version": "2.0.2"
+      }
+    ]
+  },
+  "wheel": {
+    "wheel_file": "wimp-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "8b3fbc205d5278c3521796d58c3a76cbf436ae451fc44c6ec4da8550d0bf78f5",
+    "rebuilt_wheel_sha256": "8b3fbc205d5278c3521796d58c3a76cbf436ae451fc44c6ec4da8550d0bf78f5",
+    "clean_source_commit": "a9cdf4d719ea813c746239c3d5f881a0c2ddf344",
+    "member_count": 93,
+    "clean_source_build_members_matched": true
+  },
+  "native_wheel_qualification": {
+    "passed": true,
+    "verified_via_cli": true,
+    "clean_checkout": true,
+    "backend": "native_wheel_prepared",
+    "database_engine": "duckdb+sqlite",
+    "database_validation_note": "Native qualification exercises installed-wheel DuckDB+SQLite prepared mode; prepared PHP restore uses MariaDB, and MySQL 8.4 parity is tested separately in CI.",
+    "scientific_file_count": 52,
+    "serving_assets_sha256": {
+      "manifest.json": "0e29d0e3b8bbfdd16b1977aba27c2be8f525e07efec8bd4452c5fd28d8411969",
+      "annotations.sqlite": "7f86e824b71740913a4698c4b8e206a26308e5406922c3bc70b2b25a345210c8",
+      "plot-labels.pack": "c7e8215badafcfe0aadf4d1d3e7ff240627b305cf4010add750849d6c3d2d7b2",
+      "alias-index.pack": "38f68772a425d72852f75690d6bca7493284d83f7e4e98b9674d21f79a8f0eb6",
+      "homology/cohort.json": "1d311b810aff64d8a4da7744907c8b4891e0a1c0d883edae89957b18f93a3bdb",
+      "homology/BUILD.json": "26e58058f1c3f30991c56989e33a7d33f9290f46fcb0ee4ac28e2edab07b63b5",
+      "homology/packs/00.json": "bfaf245f92ebca1b927fbfc7348a9fa89eee4fd05f91bf048d533a82729be29b",
+      "homology/packs/01.json": "499d311e22f4f31cbf6074d86334729d4bdf7c67c61dd5323fea19f8693324fb",
+      "homology/packs/02.json": "3a96c4544d87f7973dbe0564aaa25caf09646c43f4c510e57fae1848dbff8c39",
+      "homology/packs/03.json": "14936e3b2e9218ca47a45842492495e40118625679b0df953da65085bdc022a2",
+      "homology/packs/04.json": "019537f5d6cde0382128cd2909802788df10d81707189e7d1b06b516fed76486",
+      "homology/packs/05.json": "76be26ee19906e50a5352fd7522f0b1d9ebaa701d2dc2915794975eef7632ee8",
+      "homology/packs/06.json": "06926c8f48ee8a70fa4cf08f8c377de701a31d29d16884d009056e837463b813",
+      "homology/packs/07.json": "953ba324a77925311fe5947bf6976c13d4cab35d1905e677e3ce9b0f54366eaf",
+      "homology/packs/08.json": "4c118be4fb5c043b51a2924f7cc2e3601d32c7d728d4c1d120ba9b082acd55bc",
+      "homology/packs/09.json": "e53cf06e097b934e6c23111643dbb210fe0c75bd62884a255cd8abc0315d271e",
+      "homology/packs/10.json": "6f2917b02f540ba77f210f7982157107286ebd09226ba6560229be1e3bf4ea1f",
+      "homology/packs/11.json": "56bbca40ba337846584aca37d0da60840d09e0ed00d3c2732fa026f07bb223eb",
+      "homology/packs/12.json": "ae3cdb9291877276b967b05e087f395f09b9fb7438e083514088672e5ba6cb87",
+      "homology/packs/13.json": "8ffc74fb34301b9bf7f85a5815b1e7f1aab8363919e7d5231fb6fc2e0445b47e",
+      "homology/packs/14.json": "a0e52609e526fbf7acf55ebe34882fd74dc67d4eacfdfe9ead673fc96913dc1f",
+      "homology/packs/15.json": "ed20e6e0865d0a1f12bc4231a1d847b574079127a30ba280ae835296b012bc87",
+      "homology/packs/16.json": "79910402add7a7ae0926556d7e35c0c196084a5ff4e5bedf1f0f8d76ac103fe3",
+      "homology/packs/17.json": "b1924d43ed5b50aa1d21e14e23af7a2d3d2ed9c59c329f6ed5319bc057170270",
+      "homology/packs/18.json": "3178ca603aedce9a0e6ec54402fc8a6761600bdd5871e940efc97f93f9ca32e3",
+      "homology/packs/19.json": "e77191e3d9781c3f3370aaca97aadef66ce42ddd1572ec51b79395bd1bcc8e0d",
+      "homology/packs/20.json": "a7aa3fa8ea3d77edc8f463b99b73e28724cabb3d82a60eae84699b106aea1b15",
+      "homology/packs/21.json": "d6d55083881f9536ac3d91402a8f5611374eed34c787b6f226ecdccb6868820e",
+      "homology/packs/22.json": "abb53197711233962a232c7db7a8a07b31e86a3f880a498d741c263057bb43ea",
+      "homology/packs/23.json": "625f4714bf4963ab7f23cec795a6deecb8ec8edfc3029752c44708b64273c5cd",
+      "homology/packs/24.json": "ff7615a8a00fa03a99cd5a90bcd28f98b7e1330b8f550f5a2f8a9c0825ca136a",
+      "homology/packs/25.json": "6977d31151595edea841c87f7d99d330a6f065c41cfa93c68f3fbe8346c391ca",
+      "homology/packs/26.json": "ece1567688dd16b7ab0f6e3f189d9251d89bd1fd87ddf224888f840d6cb6b49c",
+      "homology/packs/27.json": "37f621f2d49b123a7ce1c8b9d228cd60f9d4c38ad507e2306615d3b1dc131cea",
+      "homology/packs/28.json": "bce732fd5b79ccc0a8fb41b89032fae83ae71a3f00b1ce62cca06385cff6f9a5",
+      "homology/packs/29.json": "39d4449dba71481785d6c7823aa13972eecebe0fdd3eca7b64849054fc4b3cb4",
+      "homology/packs/30.json": "ddb7e51eb624619f617ccea9f99830da0b2d02713731d227fbe79a0be6c71239",
+      "homology/packs/31.json": "ae82cad183796474e8929eaf4fb45bae39909cf6aacce05a49071e6464130629",
+      "homology/packs/32.json": "7e591a27077d7a3faf171393e62abece1f1b712cc625c8a5c80a8f580bc96098",
+      "homology/packs/33.json": "5b93fd5fa94e7ee1572c5fc8311270ad03dbbdbed0d7a45405939f873c159242",
+      "homology/packs/34.json": "6eaa6e1f66063a39556a0be0a2edb70284001fd20c3d8f77a80751b3c1ea73e5",
+      "homology/packs/35.json": "40374165d3db776b5b5d0911c790e6ed0eed1547e279d17a41aecd9a75c829dd",
+      "homology/packs/36.json": "ed52433d8608f899442732ad7f998a2345c274ff40159621db32884d56cabac7",
+      "homology/packs/37.json": "4a357188bc7b63d062d23dc9aaff2119da46f55e7902bce0b1a6cab55856c4c0",
+      "homology/packs/38.json": "99219ad5b15b2a45fab2f135133a22f137eb505e484e70023a6c81ba52fccf6e",
+      "homology/packs/39.json": "c520de6c3d2afa69d82b30116a80faab3884664ed104e1bb0e557dfef6f2ff6c",
+      "homology/packs/40.json": "27411442f13005f942be8b9acf28f88cea47c95f7c783cefe7fcb3fde60effdb",
+      "homology/packs/41.json": "5cf1dade89704745f88e16ac05eb7ec0b94cf4089fd09ce83e9dd381fa83a17e",
+      "homology/packs/42.json": "1094bd921772171756c60fa51c4264dd576f78bf16aae4eadb77cf340b5f58df",
+      "homology/packs/43.json": "48c091a68ec79baac7aa7eaaee323e46c95229b2b1bce61eecb67be69b117fd0",
+      "homology/packs/44.json": "0b0e2bf5691973c79e85edfdc51f11642236edee581fd2b737d2fcb9d8ef8b9a",
+      "homology/packs/45.json": "d5a727ce24e43cbaf27c425e88320de55090b620b291f4cb5c4defcaaca9874a",
+      "homology/packs/46.json": "1da5e4e112958bc815fed57031f79cc2fa94837cc687d9d2918daec489ab4cde",
+      "homology/packs/47.json": "4481592505f9a34e2bff1d3cca392cafe20c446b87f014c12722df73d709ddb3",
+      "homology/packs/48.json": "5088d4226388d01d101935a74e6176206fc958d367a733439f81c054a12fd97d",
+      "homology/packs/49.json": "cc24cc96e9f3284a156f5a3f7928c01ac7999f1ee8fc33a8c04c73b5757bf46a",
+      "homology/packs/50.json": "d366e3dda2694d2b6ca3c80a9a29d77f072360365cfad392a3804fd8d1d8ddf7",
+      "homology/packs/51.json": "0888833a4ff917732eb184d425de7e0335b56f90628caeda36c93c46b5301fc7",
+      "homology/packs/52.json": "2ba6185439ec826666f9ea3d7ae731e3bf1d1bb525aa3d5e71b1e4a42ed752b2",
+      "homology/packs/53.json": "f85cc4f8832284bbabf2c3390a38f05d75d98dccd4f0aaa0a32c1488f413b1e8",
+      "homology/packs/54.json": "bfc9a058e58f5f16a697ddd2d8f64ce07aa2d4bded03e39a8ed426b208d52567",
+      "homology/packs/55.json": "b6c445f6d786d982e2ddbda4d72e976d3ff6bf386e06c3cead3a1d2be32c79f7",
+      "homology/packs/56.json": "c81598cb9a6773d40972021b9efe1b86f99807f6868230fb44b14f092265491f",
+      "homology/packs/57.json": "4fbc1a7392ed9637ac8cfc91f92bceab89d6f54c72ae291917d2f597c4cbc502",
+      "homology/packs/58.json": "71f93b68b4932acfbd3515472caff6430803c4d8eeb75fa9fd1e4399a2fa8429",
+      "homology/packs/59.json": "fd54fa78f0a043f356de632965694ae7dc97ca7a084cb5753efa59236170b1d4",
+      "homology/packs/60.json": "fb07b1b18814f17fde7d62dc38aae0bb3f8307028c25321739cd74eaa5aa0526",
+      "homology/packs/61.json": "5b9c86d9415dd1ac91ecb32023f40d02faa5f412370dfdd122686cce58ef262d",
+      "homology/packs/62.json": "8c4c93dff512365c39100495be66da635676549efcf5a365f8fb7784b9e34119",
+      "homology/packs/63.json": "a777682f8a840133f487247a9c8fd1433a7ad6bf556fb84054b4a471196ecf84",
+      "homology/packs/64.json": "08a2f9cb9952db25811365e482c123a4e517d42401cdd71a1fae3c6848d32f9e",
+      "homology/packs/65.json": "83ab05d2fe55af72f5df0e008fa1949d243a499fe197843a0d5724684ca57b85",
+      "homology/packs/66.json": "40c3e03fd7b797f751117493e035e804a11a3d401748c17a5e65970a2bb028b0",
+      "homology/packs/67.json": "bd1f3f78c2f88cc4ddd0656f8daf9155b0218d5d4b6804746d57749d1d43bbf3",
+      "homology/packs/68.json": "cff938be1fc6a5803ef5712d21cca46cf504169633386fcab13ee1bd5aff9ca5",
+      "homology/packs/69.json": "4ad8a7d375b039675eb8e6516e41f8c274173b679161cad8ff1c9180651d1f7c",
+      "homology/packs/70.json": "9e5883877115f027c5decbf5ab4522a40fef973d671490d0533fced55b515018",
+      "homology/packs/71.json": "34adbda097c5b3f2c8b3d959d8d5738f8f949e1e74f7ae4a6ba95be45166d851",
+      "homology/packs/72.json": "9cee097acc0a84270da19342c89493b2350d6d02cfd88129ce793a523e68ffd0",
+      "homology/packs/73.json": "d21bb15d8d952b2256aaf4c575bbc70058924c0ed86b87d459d60fef4ceba684",
+      "homology/packs/74.json": "81fd92232e0509e2519f87f18c2a2956b49fb39698a0779b3ee30e24df39b968",
+      "homology/packs/75.json": "24e8cccdb460979dbe1c8be4794180e868df5c216ef66baacd1c7eb88bc0d680",
+      "homology/packs/76.json": "eb52d957c88f0c8d5ce3abf420b4df787097ed8eadb79597ac3c4e11127b8ab8",
+      "homology/packs/77.json": "7c9ce07bf9d06c289bf30ecd56eeb35b3fcf57e5f4fe5b29985b21ea5f4988ba",
+      "homology/packs/78.json": "25ec655641a315f86027915c6641235fbecc0ce33cc1116c3361515f4d887a50",
+      "homology/packs/79.json": "56ca713b7f1fac46a6ce4ea559faa888fa3d5de5360b04dd71218721dd9b2df0",
+      "homology/packs/80.json": "8ee334acae15b58dec1cad6747e3dd6791845fe5150435c82c7511d54f07dd7b",
+      "homology/packs/81.json": "27dc67f76300b2bc8a36c59e39b8f6c3709fe1efade866bc42f13e5c60211571",
+      "homology/packs/82.json": "e571be1bd45e8be0bf861f8aee700b6d841377eaecf4e5f01b42808500eb0733",
+      "homology/packs/83.json": "dc8a7b767854f6d646545a9d95a0b3041777d5693d7394d79411c5da240773f6",
+      "homology/packs/84.json": "81409ac2245b01e700f0cf504fac74ca87d972795405462d1606130d91ef9ccc",
+      "homology/packs/85.json": "d1e66dbe6c49d7101094b19d31b642b0e2c135c8a4fc4feaf47917093765ced5",
+      "homology/packs/86.json": "ab16bc37dbc6490a092cf782bee59c77b7d2c77b5c2c565e9b369cf1625efd01",
+      "homology/packs/87.json": "1a2df7cafce1b63fd58c2936a406fb814ee56da75fbc195f6330ea7b7b69a913",
+      "homology/packs/88.json": "56b3a2692c44b6ee3fe170f6543acf16917b39434b4cd9b73f3615285f9fb6ec",
+      "homology/packs/89.json": "509a9b285cdae69df3c33ec11315a0a72ec895a701dadb814f16c5fa66eef4d2",
+      "homology/packs/90.json": "fb7e66747e345968ff3f0b509d92558cd6534ba5ad9ade5aa3920280effd07c2",
+      "homology/packs/91.json": "ceb32997d9cde63db88d08db1e40df9bcb59ba97ae1b15469aec0383000c960f",
+      "homology/packs/92.json": "0afec98c1d6f0c82d2b8a1b58619bf18ab6170e4888a23079f328c0ce79c910c",
+      "homology/packs/93.json": "495a70461332f1064adeb223c9d16909a0940cef6b7a8715496bf9cc4a0f0fa4",
+      "homology/packs/94.json": "72de8e0c8982678961e3b9c2b24e4b1f6d0ab2633994b3c0926b64bb7b6aa16c",
+      "homology/packs/95.json": "3410909ff99b34a85d08da9656df60b2aac4ab7b485a63d43eef1ddf56d07ccc",
+      "homology/packs/96.json": "85d559d1f72a23879f62d90baff7199012508eccd11c824e0823b80b6e39a80f",
+      "homology/packs/97.json": "b950317456ebabff8481b29fda831f16b981dcd8f7aa9226752f27ad2dc39905",
+      "homology/packs/98.json": "d9f0206ba710f8ae3c7e66889f92aa1df07ec62d69b80abc447fd3e0005166a0",
+      "homology/packs/99.json": "72559ca89daed8e4f9b236f366c9fc3aa9cd6bab9b03895b3771c5eb142a8b9f",
+      "homology/packs/00.bin": "eb58878dba9d2fd7c35c2259ba34cb45f84ec7a4e5a1ed88b5296b8f54f13274",
+      "homology/packs/01.bin": "13704f60c02685578502a55261b1a93f1ef1e2dc9e1dba2fcea8b43a03fd4688",
+      "homology/packs/02.bin": "6a4e96e0015cbb1fe315fef1944d86d1d49085477ce78a380b87b71a4d976cad",
+      "homology/packs/03.bin": "d7cb6e8f780a0f823032da76fa3c934be6cc286f9c1430dd29644c2652d0df33",
+      "homology/packs/04.bin": "2fadac0fc6ed2d53dce6558256a69eb03b97e3e5c337263d91d63ffb2f921c1d",
+      "homology/packs/05.bin": "1f810f360bb8c1ce79708d3f9ca922d9dfa3ed3f91762a47dda00014afe519d9",
+      "homology/packs/06.bin": "32ab1be8be6a5745bcda06a96039726e3525d0778d25c158190ea7606aa7aa44",
+      "homology/packs/07.bin": "4d6d9bb5b368373f4219ce97690fe253e85a4b3ce006e87b90aaf852d90595db",
+      "homology/packs/08.bin": "58e216a2d109a8c49fa102d68a08d14cdd7783ea343b3ea9b65d0662a3f3a987",
+      "homology/packs/09.bin": "fe8b1cfc9e4ed694c192de721fddc475d85facd7374db59a03ba6a959dcd2611",
+      "homology/packs/10.bin": "04347ac15943d29dbf608920c7c76eb5d8afa46c1e356c810d3908e7a6190ba5",
+      "homology/packs/11.bin": "8d488a6fa0474e0e68c50016a9de0b0a38a22ccca47ddef6b45096c2e856c5f4",
+      "homology/packs/12.bin": "d0f6cedba038328837a5d675e15eb257992f8f268d02fd6cb37db9e23aebf4a5",
+      "homology/packs/13.bin": "fa2eba58bbc5eb6385d98fa831e8c76d2447da049866330979c4579a18240220",
+      "homology/packs/14.bin": "232d83c14382d5ca1cb3ec7464050904d0058a9e54b786c3a1118f03cd7d3f46",
+      "homology/packs/15.bin": "bba25459b866e6a03e84ff6d6437451f68cdb3e879c7980d3479d89e8711d85d",
+      "homology/packs/16.bin": "d102a532fe244ffc649accb767e31a73a8612e354808bf1d3635c3d9672e8bb5",
+      "homology/packs/17.bin": "5ba3fcc4d9c9aaa25068f51e7cc9bb3b6ab9c4b8bfc3c678dc928218b34663f4",
+      "homology/packs/18.bin": "2dfafc3c26bbed02ca326a25e356f8435dc6dd73ebe27fd3b5a4dc3e6608974a",
+      "homology/packs/19.bin": "2a254d74e03dacda8d30b4f2afbb9695dfb49a6049a45eebf378a7944a7cf91c",
+      "homology/packs/20.bin": "6bf34986f6cfc32aa1298c4bb8cc051a53926a54dc68cd7f6c1a962d788011ad",
+      "homology/packs/21.bin": "abf83ab5abaa5bdb5020c58a717eab985042cca6a3aadbb4a844f96df7bd5908",
+      "homology/packs/22.bin": "355db6e6a54beeb2104897a3754ee49d6c20851c3d25c8392916228f0b3e5b3e",
+      "homology/packs/23.bin": "6751efdf0f8e1eca4e65e75bd622d9f0072091a670c17eb9df4fdec2cf3ec34c",
+      "homology/packs/24.bin": "67fdc89b8fce1662e1d1c66b32576593104008d13ce6a27581a31cb243afe3c3",
+      "homology/packs/25.bin": "d02021f0f6469901427b1e69393ad804b7fdafe948dfa59d36f9e816c6d38d0d",
+      "homology/packs/26.bin": "d4a8d665f5e0785634b96d943fff0a6c61bdcc030ffe4bd37880e530b50dbe32",
+      "homology/packs/27.bin": "4fdd84e541e4a667b7a619e7617fb7a565e8c2e33c11c9607aaceddfa0d5c439",
+      "homology/packs/28.bin": "2879d5a8eaaf37c18fe87d2da8de524f660630f72f4ec5d083ce95466e7bd4bc",
+      "homology/packs/29.bin": "347ca0d9ee6ed8933076d2ff03e361bbfb1d7887dcbc789ead18c1bc8d66a5d0",
+      "homology/packs/30.bin": "def2df3cd1df23d6cbc876ea475c7c64d649e2ac5d3473ff151c372756a186bf",
+      "homology/packs/31.bin": "07596921174eade758a9a7d0088ebc26e4e3356e5fd4be09aeeec833ea060639",
+      "homology/packs/32.bin": "a862ddd98798850dce510fc1a32ae5c2768ef5b7718f60c48ec78aa4eff0241c",
+      "homology/packs/33.bin": "27e8556541f592df6278c41f32441cc3153e468ae8bf33d1ac98eddca11bf3ba",
+      "homology/packs/34.bin": "42b57b7b123b96b85b0831b4236985cd0f2e00e273c196bcedcf2a474f7af1cc",
+      "homology/packs/35.bin": "70b3175424d33042967194f36c9ea286cf07bca417c69127ffda0a7fb1e8a03a",
+      "homology/packs/36.bin": "f2fcd6612f03e3d33465d1e7dbeb7290f897efb8a187e3f9c71903ead328b218",
+      "homology/packs/37.bin": "b4083c6599bee48ddffb8f653732f660e266d40286d5fdda46a15827d2d560ce",
+      "homology/packs/38.bin": "337600a56095683c6cffb437e7d45553e601c65f9395be2d81f52cf34f9914ce",
+      "homology/packs/39.bin": "ccae4465b5798b450f15d2fa8f3a996b5d4a0e503251cd5694c67583f4e9897e",
+      "homology/packs/40.bin": "dfd7bdbb35fb1434ffb77b8af55ff6d1a662d02fc94572144f175395accda8ee",
+      "homology/packs/41.bin": "4063eeaf2771e4bdbfa5f221845fdde097706a59d6736e483999ffd01189b3f4",
+      "homology/packs/42.bin": "c9720e0134745cd811e726343d64e16765be3957e11b1fb74c684c0f4eee810e",
+      "homology/packs/43.bin": "a251f14d5a918f78f0701eb87e6d89b04ccc79699cb709e0eebd37158bd85872",
+      "homology/packs/44.bin": "216e8c329aaf6d2c94a822da35153a9f8cf586d2a150c71535432cbb2b618d3a",
+      "homology/packs/45.bin": "0547c39c88089236fbeda0dc1213225eed13fb7cc0c1450c75419f682242fd3e",
+      "homology/packs/46.bin": "c4ff158f46ad822d9282c44eb76271320fa59fcfb29516facadd2f3e706e6a6f",
+      "homology/packs/47.bin": "c73c12aa8d5b13309bc893281dcc40e2e3d4688079e80177a57a2ba02c4e2982",
+      "homology/packs/48.bin": "4433999c00f3c27fb6ceb3229a6430ec8208e890870d1dea7115212b451f01ee",
+      "homology/packs/49.bin": "cefb21ac62b9182b2bc45c4ea9619cfefc34a47e579cee51fcda8e73637a45f7",
+      "homology/packs/50.bin": "01ef9cc658f3c4a530ea823828661f713bfa467a40f2caa2f2fc66e404f78f6c",
+      "homology/packs/51.bin": "60d04f88a1ac733f0d2f7d04696af470c43ed9d507296fc00702dd84389326e5",
+      "homology/packs/52.bin": "314cb177ccecce1c5a58a7924298d231ac2d92ae08693d27cc4504cc59b43186",
+      "homology/packs/53.bin": "bd4ec595603069841cee9f18343dac4ede6ad2bb609374ddcb4ef36da360005e",
+      "homology/packs/54.bin": "3939550bd4a8ee83d786665e22a8fa08f3edbf5dd4658c94a13605ff7da7ab95",
+      "homology/packs/55.bin": "58ba9ac8e605b6a5858dd521bea9e78e227f35dc9e656d9af52373ec1030b7dc",
+      "homology/packs/56.bin": "d428568f74a517149863c9f3e3480032e10d27e23ae8353330c58c57513636a9",
+      "homology/packs/57.bin": "57116c57247baf598963a8444042e597b620697cb58a4fbbf892cd938145d3b1",
+      "homology/packs/58.bin": "e006fa938a7483e87df0459390b39d3d256a896bbcd67e8ab84403c6f494a533",
+      "homology/packs/59.bin": "8e8f99a0953e726a99f125e368a5292032111f3f6fd148201bbda37de894824d",
+      "homology/packs/60.bin": "33d5d9288560f523829fbda42776a8b4239020cc25b9e97ca3767ea5a6f4be20",
+      "homology/packs/61.bin": "0e211c54d5a99ff10feb715d3224601910c18e37bbcdfed55e3627e2c3fb6d30",
+      "homology/packs/62.bin": "b86ee57a3b8a00bb06352cb06187afd75d39c9565bf02a98bef5baec14f7c91b",
+      "homology/packs/63.bin": "a7f1131cf328a35d1f8617061a3ef9dd15ead9178ca263768dfa890372259b0f",
+      "homology/packs/64.bin": "245ed31c0a02e06199f588320817617fefef12a72e668b060e85cf289825737f",
+      "homology/packs/65.bin": "83804b215c112798bc67754a7f1fbcecdb5cc39bd5371e87a57fd4b2d259b0d3",
+      "homology/packs/66.bin": "5c62956c307284571cd35c2ff965e3177b5f41bef3ec8f463efd5dffe6bfd43d",
+      "homology/packs/67.bin": "a69b7819b4822548636f5ca807192a3b6a37cb1ffca93ed928f459ec5890ef74",
+      "homology/packs/68.bin": "bbf32f1f83cf25083e46da08b503a258f0ce717d00718b3797c4bb4b7dcd8aa9",
+      "homology/packs/69.bin": "e9d85ae1d2cd95bab63fcb329a9eb394636c8682690438c55e98b97e979e73f9",
+      "homology/packs/70.bin": "ad1d41d11d7ae9bd7bd7e5a392bef3954aac5bd6c79a4a83c6d118221143eb37",
+      "homology/packs/71.bin": "e4d33206b660866f64fe074f74899d2ca57cec2705c7984b02ab129c229531db",
+      "homology/packs/72.bin": "ae40c59d2865261a29983662cd54a8dc77177798e744d577c1a7fc025d830750",
+      "homology/packs/73.bin": "6fa79d85344f7febf5ab17eb5a37f482b27b5311975a011e4586de4a490e2e96",
+      "homology/packs/74.bin": "9e571fba356a223a931c31316fb8d7fdee42994c03522ae1e3d1f2cf474a5d9f",
+      "homology/packs/75.bin": "4bdf570abaa371d3778c7d2b2c82ebc2170939f241c9999a2433596a77a82fcc",
+      "homology/packs/76.bin": "5f2fb112abc069eb46802bfe9f989afe7439a71c1ea0134cf542f0c6a0bc35e2",
+      "homology/packs/77.bin": "08be1ef5aaec923ebe6c6b95d345fbfd5164666f57c6c48da8c87bf34ff4fa00",
+      "homology/packs/78.bin": "2ebea60fb895c15117f1ff5753ead2f443fe3c9e67f7c4c5bef0c619e5d9f150",
+      "homology/packs/79.bin": "64db0b5da43ec0b360df16e8d8286db77d728418fc00f0115a3812ff9b5b536e",
+      "homology/packs/80.bin": "1ef76415b83bb86a0366e9234c3295da74d620d81e687157e77cd80508069e5f",
+      "homology/packs/81.bin": "722970c421c9fc2141ca279b929dc4235626aa35e2cdbf72f81d68cfb99010ee",
+      "homology/packs/82.bin": "db30cd1f53a3ef9b393a4a0bb362e30210825f3de02bdbef9ec95a55f424d3b8",
+      "homology/packs/83.bin": "ab70d95dcc1815ef1ca2060062a5a2ce5e48652d161402b7a54d75bd2bc56229",
+      "homology/packs/84.bin": "ff746ce73ed6975a7c4ba00879de057e64e5fb491cb3c36eb1a253072eec79e2",
+      "homology/packs/85.bin": "6e6c58a76fcae0bd4033814eed73088227b956089cfb1ff44a82922c1fb420c0",
+      "homology/packs/86.bin": "df371be83389f5f40f62777cc860f86f74c5cac9e86b7290a201c38e34c352e2",
+      "homology/packs/87.bin": "6a3497fab3e6e27abf45bfe76fdf8d70dce01d86b1f1a66f4900b561c3367e05",
+      "homology/packs/88.bin": "e606058b817a5cab18fe96533afdbb10f9edf31b5a23c8f459fb162c6a6c51d7",
+      "homology/packs/89.bin": "7969e8e7b27277c356a93426b68260ca2610c9c50d7323cfa0a2aec8a69e81cc",
+      "homology/packs/90.bin": "ed90b0440f9f188c12038f35a48089a6060f3437979c370602045f28cb2e1586",
+      "homology/packs/91.bin": "2a4852f2ba86dc883e01ebc16d5ccac4dffc43d5c7bc1828f6a9cfd2342a25db",
+      "homology/packs/92.bin": "9555221b33e8e66940ba1b81f189d3508dc33e81fe22603d9104a2d2bbaf0531",
+      "homology/packs/93.bin": "e857f2cd462a0bd9c557542cd8986fee4398eff0531741270a547d93da346982",
+      "homology/packs/94.bin": "90b26ea60088a0a82a5163dfe69579b7bbcedb5f45dbde0fcba4aebb76158d9b",
+      "homology/packs/95.bin": "ed892aebd33456e7cdda371d2349cfdb65faaff5d8bad3564f3f5bfb8d82b005",
+      "homology/packs/96.bin": "7679248f2d3766880a75fcee78446eb56aa87b72035d691928c1e3b128ddd5b8",
+      "homology/packs/97.bin": "07d299b50d46ef87eb4550e663b31fb0fafe75f4f1860334435e540a50ace529",
+      "homology/packs/98.bin": "9eaeac8f52ca00c5c04e0630addf335bbfd6c11fd6e5ff52b97dbe84940ec207",
+      "homology/packs/99.bin": "ef139cb41a69fb510c262ef69aad8d9b1cd32174b35186991a79be68f0039e78"
+    },
+    "baked_landing_sha256": {
+      "index.html": "3bc4f1a0567cc7c8f5073a0ca42e04ca32eee3c8b2b7b0ba00d700f007ea101d",
+      "landing-a8baca7dda2c5ed5.json.gz": "a8baca7dda2c5ed5d273f45f6c16904d9f23dcf14f8355e97d4a94f7d5859162"
+    },
+    "metadata_sha256": "5ced137744a1a2aa2da9eca6237c8086c8371b0665e3d46b80adac42312d015d",
+    "evidence_sha256": {
+      "inventory.json": "214bf04a27cdd6c8254d3fb4a08c009d522b85ce6ed82f3a423adf5bdbcb570c",
+      "playwright.json": "f37cabc2f7ef7caeadc47e7580bcb412fcbd8475de32cda836e3fdf0eab1a7d8",
+      "identity.json": "a51d7eaa3846185d2c8abc6d20b2d22b012f7e45f419115cccbb2a97fbf33dd6"
+    },
+    "browser": {
+      "commit": "a9cdf4d719ea813c746239c3d5f881a0c2ddf344",
+      "target": "prepared",
+      "selected": 148,
+      "expected_matrix_executions": 149,
+      "passed": 149,
+      "skipped": 0,
+      "failed": 0,
+      "flaky": 0,
+      "release_id": "2026-12-07-all-maize-pub-v1"
+    },
+    "negative_controls": {
+      "unrelated_annotation_db_blocked_startup": {
+        "detected": true,
+        "exit_code": 3
+      },
+      "runtime_swap_and_recovery": {
+        "detected": true,
+        "swapped_status": {
+          "readyz": 503,
+          "search": 503
+        },
+        "recovered_status": {
+          "readyz": 200,
+          "search": 200
+        }
+      },
+      "discovery_matrix_firefox_drop": {
+        "detected": true
+      }
+    },
+    "release_criteria": {
+      "serving_inventory_100_percent": true,
+      "scientific_decision_register_present": true,
+      "scientific_decision_register_sha256": "ab0ac5598f26431feaf833875f18cc2f80ec70332138ef9049adcf81d5cdb959",
+      "negative_controls_all_detected": true
+    }
+  },
+  "php_mariadb_qualification": {
+    "passed": true,
+    "php_version": "8.5.4",
+    "database_engine": "mariadb",
+    "mariadb_version": "11.8.6-MariaDB-5ubuntu0.1 from Ubuntu",
+    "database_validation_note": "Prepared PHP restore uses isolated local MariaDB; MySQL 8.4 compatibility is verified separately in CI.",
+    "retired_tables_present": [],
+    "table_counts": {
+      "wimp_datasets": 14,
+      "wimp_genes": 118932,
+      "wimp_aliases": 986611,
+      "wimp_evidence_observations": 344746,
+      "wimp_observation_blocks": 1379,
+      "wimp_evidence_links": 329121,
+      "wimp_gene_search": 118932,
+      "wimp_evolution_members": 111776,
+      "wimp_evolution_groups": 39353,
+      "wimp_family_frames": 39353,
+      "wimp_reachable": 118932,
+      "ann_gene": 118932,
+      "ann_term": 894951,
+      "wimp_maize_v4_v5": 38844,
+      "wimp_release": 1
+    },
+    "cross_backend_parity": {
+      "release_id": "2026-12-07-all-maize-pub-v1",
+      "science_manifest_sha256": "0e29d0e3b8bbfdd16b1977aba27c2be8f525e07efec8bd4452c5fd28d8411969",
+      "contributor_ids": {
+        "identifier": "PEPC1",
+        "contributors": [
+          "bez:Zm00001d046170",
+          "borba_10h:13872",
+          "chote_ribo:37117",
+          "chote_rna:37117",
+          "denton:13873",
+          "tausta_p9cm:13873"
+        ],
+        "mean": -3.197922622659378
+      },
+      "reversed_friso_locus_order": {
+        "observation_id": "friso:501",
+        "feature_id": "8",
+        "gene_ids": [
+          "ZemaCp032",
+          "Zm00001d000279",
+          "Zm00001d006401",
+          "Zm00001d006402",
+          "Zm00001d006403",
+          "Zm00001d037514",
+          "Zm00001d045698",
+          "Zm00001d051485"
+        ]
+      },
+      "five_documented_wimp_q_value_rescalings": {
+        "checked_count": 5,
+        "rows": [
+          {
+            "observation_id": "calace:763",
+            "feature_id": "Sevir.1G068400",
+            "accession": "A0A4U6W5Q6",
+            "raw_q": 2,
+            "rescaled_q": 0.002
+          },
+          {
+            "observation_id": "calace:934",
+            "feature_id": "Sevir.1G202400",
+            "accession": "A0A4U6WDF7",
+            "raw_q": 8,
+            "rescaled_q": 0.008
+          },
+          {
+            "observation_id": "calace:782",
+            "feature_id": "Sevir.2G059700",
+            "accession": "A0A4V6DAU8",
+            "raw_q": 952,
+            "rescaled_q": 0.952
+          },
+          {
+            "observation_id": "calace:1159",
+            "feature_id": "Sevir.2G375800",
+            "accession": "A0A4U6W1W4",
+            "raw_q": 105,
+            "rescaled_q": 0.105
+          },
+          {
+            "observation_id": "calace:340",
+            "feature_id": "Sevir.7G312801",
+            "accession": "A0A4U6U0I2",
+            "raw_q": 76,
+            "rescaled_q": 0.076
+          }
+        ]
+      },
+      "csv_selection_replay": {
+        "header_columns": 40,
+        "data_rows": 6,
+        "replayed": true,
+        "selection": {
+          "release_id": "2026-12-07-all-maize-pub-v1",
+          "selection_revision": "2026-12-05-all-public",
+          "selection_mode": "default",
+          "datasets": [
+            "bez",
+            "borba_10h",
+            "calace",
+            "chote_ribo",
+            "chote_rna",
+            "denton",
+            "doring",
+            "emms",
+            "friso",
+            "john",
+            "majeran08",
+            "nix2026_ribaq_hl",
+            "nix2026_ribaq_ml",
+            "tausta_p9cm"
+          ]
+        }
+      },
+      "one_sided_abundance": {
+        "observation_id": "borba_10h:72",
+        "status": "M_only",
+        "m": 0.03000906,
+        "bs": 0.0
+      },
+      "nix_exclusions": {
+        "gene_id": "SEVIR.1G057100",
+        "dataset_id": "nix2026_ribaq_ml",
+        "observations_checked": 1
+      },
+      "passed": true
+    },
+    "extra_scientific_parity": {
+      "ten_plant_homology_probe": {
+        "seed": "SEVIR.1G000100",
+        "related_genes": [
+          [
+            "Sobic.003G328100",
+            "1:1",
+            "deed24c3046dd8c8:OG0017354"
+          ],
+          [
+            "Zm00001d043168",
+            "1:1",
+            "deed24c3046dd8c8:OG0017354"
+          ]
+        ],
+        "backends_match": true
+      },
+      "ten_plant_alignment_probe": {
+        "gene": "Zm00001d021422",
+        "group_id": "OG0000079",
+        "row_count": 114,
+        "backends_match": true
+      },
+      "explorer_annotation_search_probe": {
+        "query": "PEPC1",
+        "gene_ids": [
+          "Zm00001d046170",
+          "SEVIR.1G031500",
+          "Sobic.003G279300",
+          "Zm00001d016301"
+        ],
+        "backends_match": true
+      },
+      "all_maize_assembly_crosswalk_probe": {
+        "gene_id": "Zm00001d026156",
+        "dataset_id": "borba_10h",
+        "observation_id": "borba_10h:3004",
+        "feature_id": "AF466202.2_FG010",
+        "mapping_methods": [
+          "assembly_crosswalk"
+        ],
+        "backends_match": true
+      }
+    },
+    "browser": {
+      "commit": "a9cdf4d719ea813c746239c3d5f881a0c2ddf344",
+      "target": "prepared",
+      "selected": 148,
+      "expected_matrix_executions": 149,
+      "passed": 149,
+      "skipped": 0,
+      "failed": 0,
+      "flaky": 0,
+      "release_id": "2026-12-07-all-maize-pub-v1"
+    }
+  },
+  "historical_evidence_limitations": {
+    "retired_11_plant_analysis": "Retired by scientific scope decision; not restored, rebuilt, reimported, or required for current publication qualification.",
+    "historical_archive_verification": "Separated from active publication qualification and intentionally omitted per user scope.",
+    "historical_policy_maintenance": "Omitted; historical policy manifests remain untouched.",
+    "mysql_8_4_compatibility": "Local prepared PHP restore runs against isolated MariaDB 11.8.6; MySQL 8.4 compatibility is validated separately in CI (tests/test_mysql84.py)."
+  }
+}

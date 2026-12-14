@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "manifest_sha256": "be91dd3f679153eb061797ac4ac653b41ef461a792afe3dde6ac7cb010f90e0c",
+  "all_scientific_files_validated": true,
+  "serving_assets_verified": 206,
+  "all_optional_native_assets_equal_qualified_receipt": true
+}

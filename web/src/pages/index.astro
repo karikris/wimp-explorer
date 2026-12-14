@@ -1,0 +1,94 @@
+---
+import '../styles/global.css';
+import SiteHead from '../components/SiteHead.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import PlotTabs from '../components/PlotTabs.astro';
+import landingGenes from '../../../config/landing-genes.json';
+import evidenceMetadata from '../../../config/evidence-metadata.json';
+const exampleGenes = landingGenes.map(gene => gene.label).join(', ');
+const legendSpecies = Object.values(evidenceMetadata.speciesCatalog);
+---
+<!doctype html>
+<html lang="en-AU">
+<head><SiteHead title="Where Is My Protein? | Ermakova Lab" description="Explore mesophyll and bundle sheath expression evidence across C₄ plants." /></head>
+<body>
+<SiteHeader />
+<main id="main" class="wrap">
+<section class="intro"><h1>Where Is My Protein?</h1><p class="lead">Explore how gene transcripts and proteins are distributed between mesophyll and bundle sheath cells in <i>Zea mays</i> (maize), <i>Sorghum bicolor</i> (sorghum) and <i>Setaria viridis</i>.</p></section>
+<section class="search-panel" aria-label="Gene search">
+<form id="search" novalidate><label for="identifiers">Gene/protein names or identifiers</label><textarea id="identifiers" rows="2" placeholder={exampleGenes} required maxlength="20100" aria-describedby="search-help search-limit">{exampleGenes}</textarea><p id="search-help">Type a gene ID, protein name or family term such as PEPC or phosphoenolpyruvate carboxylase. Choose a suggested locus when a name matches several genes.</p><p id="search-limit">Separate up to 100 genes with commas or new lines. <span id="upload-help">CSV and TXT uploads require one gene ID per line, for example SEVIR.6G259600.</span></p><div id="gene-suggestions" class="gene-suggestions" role="group" aria-label="Suggested gene identifiers" aria-live="polite"></div><div class="search-actions">
+<div class="search-status"><p id="status" role="status" aria-live="polite">Loading published datasets…</p>
+<label class="family-overlay-control" hidden><input id="family-overlay" type="checkbox"/> Show all homologs</label>
+<label class="family-overlay-control" hidden title="Compare OrthoFinder families linked by a shared Arabidopsis best hit"><input id="similar-genes" type="checkbox"/> Show similar genes</label>
+<label id="similar-group-label" hidden>Comparison orthogroup <select id="similar-group"></select></label></div>
+<label class="upload">Upload CSV / TXT<input id="upload" type="file" accept=".csv,.txt,text/plain,text/csv" aria-describedby="upload-help upload-error"/></label><button class="primary" type="submit">Explore</button></div><p id="upload-error" role="alert"></p></form>
+</section>
+<section id="results" hidden aria-label="Expression results">
+<PlotTabs>
+<div class="results-heading"><div><h2 id="view-heading">Cell-type enrichment</h2></div>
+<div class="legend" role="group" aria-label="Plot legend">{legendSpecies.map(sp => <span><i class={sp.cssClass} aria-hidden="true">{sp.legendGlyph}</i> {sp.legendItalic ? <i>{sp.legendLabel}</i> : sp.legendLabel}</span>)}<span class="mean-key"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M 10 4 L 16 10 L 10 16 L 4 10 Z" fill="currentColor" stroke="currentColor" stroke-width="1.5"></path></svg>Average</span><span><i aria-hidden="true">○</i> Single-cell RNA-seq</span></div>
+<p id="abundance-uncertainty-note" hidden>Intervals show source SE or SD; marks without intervals have no supplied uncertainty.</p></div>
+<div id="resolution"></div><div id="panels" class="panels"></div>
+</PlotTabs>
+<template id="alignment-tools">
+  <button type="button" data-tool="find" aria-expanded="false" aria-controls="msa-find" title="Find a locus or column">Find</button>
+  <button type="button" data-tool="conservation" aria-pressed="false" title="Toggle the conservation track">Conservation</button>
+  <button type="button" data-tool="svg" title="Export the alignment as SVG">Export SVG</button>
+  <button type="button" data-tool="newick" title="Download the selected tree in Newick format">Download Newick</button>
+  <button type="button" data-tool="fasta">Download FASTA</button>
+  <form class="msa-find" id="msa-find" hidden>
+    <label for="msa-find-input">Find locus or column</label>
+    <div><input id="msa-find-input" type="search" list="msa-find-options" autocomplete="off" placeholder="Locus ID or column number" required/><button type="submit">Go</button></div>
+    <datalist id="msa-find-options"></datalist>
+    <small role="status" hidden></small>
+  </form>
+</template>
+<div id="controls" class="controls">
+<details id="details-menu"><summary>Plants/Genes <small class="selection-count" id="plant-selection-count"></small><small class="selection-count" id="homolog-selection-count" hidden></small></summary>
+<div id="species-options" class="options"></div><div id="homolog-options" class="options" hidden></div></details>
+<details id="datasets-menu"><summary>Datasets <small class="selection-count" id="dataset-selection-count"></small></summary><div class="bulk"><button id="all-datasets">Select all</button><button id="no-datasets">Clear</button></div><div id="dataset-options" class="options"></div></details>
+<button id="download-csv" class="download">Download CSV ↓</button>
+<div class="figure-download"><button id="download-figure" class="download" aria-expanded="false" aria-controls="figure-formats">Download figure ↓</button><div id="figure-formats" hidden><button data-format="svg">SVG · vector</button><button data-format="png">PNG · image</button></div></div>
+</div>
+<details class="evidence-table"><summary>Show log₂ (BS/M) values</summary><div class="table-scroll" role="region" aria-label="log₂ (BS/M) values" tabindex="0"><table><thead><tr><th scope="col">Query</th><th scope="col">Locus</th><th scope="col">Species</th><th scope="col">Value</th><th scope="col">Dataset</th></tr></thead><tbody id="evidence-body"></tbody></table></div></details>
+
+</section>
+<section class="methods"><h2>About the data</h2><div><p>WIMP combines published studies with the supplementary proteomics tables supplied by Nix and colleagues. A missing point means that for that dataset the gene was not detected, not quantified, not reported or not matched to the query. It does not show that the transcript or protein is absent from either cell type. Homologs were inferred with <a href="https://github.com/OrthoFinder/OrthoFinder">OrthoFinder</a>.</p><p id="release-summary"></p>
+    <details class="data-sources">
+      <summary>Data Sources</summary>
+      <ul class="data-source-list">
+        <li>Bezrutczyk M, Zollner NR, Kruse CPS, Hartwig T, Lautwein T, Kohrer K, Frommer WB, Kim JY. 2021. Evidence for phloem loading via the abaxial bundle sheath cells in maize leaves. Plant Cell 33(3): 531-547. <a href="https://doi.org/10.1093/plcell/koaa055" aria-label="DOI for Bezrutczyk et al. (2021)">DOI</a></li>
+        <li>Borba AR, Reyna-Llorens I, Dickinson PJ, Steed G, Gouveia P, Górska AM, Gomes C, Kromdijk J, Webb AAR, Saibo NJM, et al. 2023. Compartmentation of photosynthesis gene expression in C₄ maize depends on time of day. Plant Physiology 193(4): 2306-2320. <a href="https://doi.org/10.1093/plphys/kiad447" aria-label="DOI for Borba et al. (2023)">DOI</a></li>
+        <li>Calace P, Tonetti T, Margarit E, Figueroa CM, Lobertti C, Andreo CS, Gerrard Wheeler MC, Saigo M. 2021. The C₄ cycle and beyond: diverse metabolic adaptations accompany dual-cell photosynthetic functions in <i>Setaria</i>. Journal of Experimental Botany 72(22): 7876-7890. <a href="https://doi.org/10.1093/jxb/erab381" aria-label="DOI for Calace et al. (2021)">DOI</a></li>
+        <li>Chotewutmontri P, Barkan A. 2021. Ribosome profiling elucidates differential gene expression in bundle sheath and mesophyll cells in maize. Plant Physiology 187(1): 59–72. <a href="https://doi.org/10.1093/plphys/kiab272" aria-label="DOI for Chotewutmontri and Barkan (2021)">DOI</a></li>
+        <li>Denton AK, Maß J, Külahoglu C, Lercher MJ, Bräutigam A, Weber APM. 2017. Freeze-quenched maize mesophyll and bundle sheath separation uncovers bias in previous tissue-specific RNA-Seq data. Journal of Experimental Botany 68(2): 147-160. <a href="https://doi.org/10.1093/jxb/erw463" aria-label="DOI for Denton et al. (2017)">DOI</a></li>
+        <li>Döring F, Streubel M, Bräutigam A, Gowik U. 2016. Most photorespiratory genes are preferentially expressed in the bundle sheath cells of the C₄ grass <i>Sorghum bicolor</i>. Journal of Experimental Botany 67(10): 3053-3064. <a href="https://doi.org/10.1093/jxb/erw041" aria-label="DOI for Döring et al. (2016)">DOI</a></li>
+        <li>Emms DM, Covshoff S, Hibberd JM, Kelly S. 2016. Independent and Parallel Evolution of New Genes by Gene Duplication in Two Origins of C₄ Photosynthesis Provides New Insight into the Mechanism of Phloem Loading in C₄ Species. Molecular Biology and Evolution 33(7): 1796-1806. <a href="https://doi.org/10.1093/molbev/msw057" aria-label="DOI for Emms et al. (2016)">DOI</a></li>
+        <li>Friso G, Majeran W, Huang M, Sun Q, van Wijk KJ. 2010. Reconstruction of Metabolic Pathways, Protein Expression, and Homeostasis Machineries across Maize Bundle Sheath and Mesophyll Chloroplasts: Large-Scale Quantitative Proteomics Using the First Maize Genome Assembly. Plant Physiology 152(3): 1219-1250. <a href="https://doi.org/10.1104/pp.109.152694" aria-label="DOI for Friso et al. (2010)">DOI</a></li>
+        <li>John CR, Smith-Unna RD, Woodfield H, Covshoff S, Hibberd JM. 2014. Evolutionary Convergence of Cell-Specific Gene Expression in Independent Lineages of C₄ Grasses. Plant Physiology 165(1): 62-75. <a href="https://doi.org/10.1104/pp.114.238667" aria-label="DOI for John et al. (2014)">DOI</a></li>
+        <li>Majeran W, Zybailov B, Ytterberg AJ, Dunsmore J, Sun Q, van Wijk KJ. 2008. Consequences of C₄ Differentiation for Chloroplast Membrane Proteomes in Maize Mesophyll and Bundle Sheath Cells. Molecular &amp; Cellular Proteomics 7(9): 1609-1638. <a href="https://doi.org/10.1074/mcp.M800016-MCP200" aria-label="DOI for Majeran et al. (2008)">DOI</a></li>
+        <li>Nix, Ermakova &amp; Furbank. S-Trap-based proteomics of mesophyll and bundle sheath cells of <i>Setaria viridis</i> grown under moderate or high light. Supplied Supplementary Tables S1–S17.</li>
+        <li>Tausta SL, Li P, Si Y, Gandotra N, Liu P, Sun Q, Brutnell TP, Nelson T. 2014. Developmental dynamics of Kranz cell transcriptional specificity in maize leaf reveals early onset of C₄-related processes. Journal of Experimental Botany 65(13): 3543-3555. <a href="https://doi.org/10.1093/jxb/eru152" aria-label="DOI for Tausta et al. (2014)">DOI</a></li>
+        <li>Emms DM, Kelly S. 2019. OrthoFinder: phylogenetic orthology inference for comparative genomics. Genome Biology 20:238. <a href="https://doi.org/10.1186/s13059-019-1832-y" aria-label="DOI for Emms and Kelly (2019)">DOI</a></li>
+        <li>Emms DM, Liu Y, Belcher L, Holmes J, Kelly S. 2026. OrthoFinder: improved phylogenetic orthology inference with enhanced accuracy and scalability. Nature Methods 23: 1327–1333. <a href="https://doi.org/10.1038/s41592-026-03126-6" aria-label="DOI for Emms et al. (2026)">DOI</a></li>
+      </ul>
+      <template id="li-leaf-tip-reference"><span class="source-citation">Li P, Ponnala L, Gandotra N, Wang L, Si Y, Tausta SL, Kebrom TH, Provart N, Patel R, Myers CR, Reidel EJ, Turgeon R, Liu P, Sun Q, Nelson T, Brutnell TP. 2010. The developmental dynamics of the maize leaf transcriptome. <i>Nature Genetics</i> 42(12), 1060–1067. <a href="https://doi.org/10.1038/ng.703" aria-label="DOI 10.1038/ng.703 for Li et al. (2010)">DOI</a></span></template>
+      <div id="source-notes"></div>
+    </details>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-top">
+    <div><a class="footer-name" href="https://plantenergy.com.au/">Ermakova Lab</a><p>Plant Energy and Biotechnology Lab</p><p><a href="https://www.monash.edu/science/schools/biological-sciences">School of Biological Sciences</a></p></div>
+    <a class="university-link" href="https://www.monash.edu/"><img src="/images/monash-university-logo.svg" alt="Monash University" width="1024" height="312" loading="lazy" /></a>
+  </div>
+  <div class="container footer-bottom"><span>© {new Date().getFullYear()} Ermakova Lab</span><a href="https://wimp.plantenergy.com.au">WIMP · Where Is My Protein?</a><span>Plant energy. New possibilities.</span></div>
+</footer>
+<div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+<script>
+
+import '../scripts/explorer';
+
+</script>
+</body></html>

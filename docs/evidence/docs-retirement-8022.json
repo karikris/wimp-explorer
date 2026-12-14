@@ -1,0 +1,817 @@
+{
+  "schema_version": 1,
+  "branch": "dev8022",
+  "verification_utc": "2026-12-07T08:54:56.140785+00:00",
+  "base_commit": "4fbfcdca9b879e48698d9d1ad199d776de8e1f8b",
+  "prior_documentation_commit": "4abd56ec34100068c5b96280b4b589b5cc8e9608",
+  "staged_origin": "http://127.0.0.1:8022",
+  "release_id": "2026-12-04-annotation-weissmann-07",
+  "dataset_count": 14,
+  "metadata_matches_baseline": true,
+  "source_sha256": {
+    "MaterialsMethods.md": "12ede0bf5ea86499497767e04358bd6b481f147cd394acd3317b7ae8855aedcd",
+    "README.md": "ad32d76567597afce07195a342aa5ec1e208bbc9ec361860413f4a751fcbcca2",
+    "docs/DATA-CONTRACT.md": "0768b1384f478d2e87a1f511c40d15c89c9774954b8939d4e21c00760d1b46f3",
+    "docs/OPERATIONS.md": "c268bfde54741f093e08f1c5966949a6ca947bf3b67609364298e9531d479d69",
+    "docs/methods/gene-identifiers-and-orthology.md": "37475545d7b40fd7e98df55cfe0e23536d17e79bce32e5cb0a9d56cbb953c691",
+    "docs/remediation/CURRENT-DISPOSITIONS.md": "0ed46b029d50988796ec0722433a4664d357e39f6bb14d35625b2733493e3954",
+    "docs/remediation/checks/phase-3.json": "92c87bd72bd2ada11d0a11f94c34602a04084e83c1211ea4e28f46c6ef0b1e26",
+    "docs/remediation/codex/phase-3.md": "71de68c4c13d42591572c940ab23c2f9d7b3d572901f53025a63ca606ec76c85",
+    "hosting/shared/.htaccess": "d61f7389251f2c4a22b298c0fca886bff7db0dd787adade5ce0339c2ed7657e0",
+    "hosting/shared/router.php": "0ef75580798455344f92e3d9f0ce2825e41431e5669cd0fc80dd2f9d0a86584d",
+    "pyproject.toml": "9083d39d14bb2328dc4f33bd2a8c54e0973dc11a60c21d8316facde2a890d714",
+    "scripts/check_docs_excerpts.py": "7e2cca6021bf9b29a112daec7ac883a9aa24af715446aa157cc10851eefe6acd",
+    "scripts/docs_routes.py": "744bd8da318c1d8051ecc1a40f807980b1db4b3aa95f73cfadedca86e5812b2e",
+    "src/wimp/api.py": "f4e8b50ae953aa9d3d74a1e38a23c3b30bded82da63b8e40bd1fff0078c3d358",
+    "src/wimp/php_bundle.py": "33a2ffe8cb0999c6a2ee12f8d8caee21fd2c52fc0a0244e8f879dfc036c1d0ed",
+    "tests/test_docs_excerpts.py": "3daefb2aeacf5c94ec7f23f345a251b0195eedf1161a7f37c338742a0c37cb72",
+    "tests/test_p0_guards.py": "2d557a6dce3395f7bd7950fe7901b068ce1a7af498322185a6f75fe18d57c13f",
+    "tests/test_p3_guards.py": "a8a37e231236063e46eb5b58ac206b0b34acc427f62eb97fbefb4a530274ba4d",
+    "web/src/pages/index.astro": "bc7a7ccb8a30a78c9f23ba1837eea8861b581143ea0f27361d4b9ea60705106b",
+    "web/src/scripts/abundance-units.ts": "da9a8990d2cbecb49a9386e4adbd8d826e1ffbbac8210b5acd14e9e877a9a001",
+    "web/tests/documentation.spec.ts": "5762968e16bc8c2eaad12bc13a0ce225b0f6b43c85fe8cef045d77176c123a0d",
+    "web/tests/explorer.spec.ts": "f6f7ebd81a0f6094420b6347460a923cfee7959a5f71ab53610d096ea702e9f0",
+    "web/tests/prepared.spec.ts": "d862a488f03bee42b42adf3c536d32f27f637c8a29e1181c15d1b768acacb2d8"
+  },
+  "retained_documents": {
+    "MaterialsMethods.md": "Content retained, website links rewritten to repository or canonical catalogue destinations",
+    "docs/DATA-CONTRACT.md": "Content retained, website links rewritten to repository or canonical catalogue destinations",
+    "docs/methods/gene-identifiers-and-orthology.md": "Content retained, website links rewritten to repository or canonical catalogue destinations"
+  },
+  "repository_excerpts": {
+    "topics": 3,
+    "source_excerpts": 40,
+    "glossary_units": 9
+  },
+  "website_build": {
+    "pages": [
+      "/",
+      "/annotations/"
+    ],
+    "astro_errors": 0,
+    "astro_warnings": 0
+  },
+  "retired_url_probes": [
+    {
+      "method": "GET",
+      "path": "/data-contract",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/data-contract",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/data-contract/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/data-contract/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/data-contract/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/data-contract/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/data-sources",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/data-sources",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/data-sources/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/data-sources/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/data-sources/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/data-sources/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/bezrutczyk",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/bezrutczyk",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/bezrutczyk/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/bezrutczyk/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/bezrutczyk/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/bezrutczyk/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/data-quality",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/data-quality",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/data-quality/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/data-quality/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/data-quality/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/data-quality/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/data-sources",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/data-sources",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/data-sources/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/data-sources/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/data-sources/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/data-sources/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/evidence/dataset-transformations.txt",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/evidence/dataset-transformations.txt",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/evidence/gene-identification.txt",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/evidence/gene-identification.txt",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/evidence/statistical-analysis.txt",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/evidence/statistical-analysis.txt",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/gene-identifiers-and-orthology",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/gene-identifiers-and-orthology",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/gene-identifiers-and-orthology/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/gene-identifiers-and-orthology/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/gene-identifiers-and-orthology/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/gene-identifiers-and-orthology/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/maize-assembly",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/maize-assembly",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/maize-assembly/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/maize-assembly/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/maize-assembly/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/maize-assembly/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/materials-and-methods",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/materials-and-methods",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/materials-and-methods/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/materials-and-methods/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/materials-and-methods/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/materials-and-methods/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/materials-and-methods/bezrutczyk",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/materials-and-methods/bezrutczyk",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/materials-and-methods/bezrutczyk/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/materials-and-methods/bezrutczyk/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/materials-and-methods/bezrutczyk/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/materials-and-methods/bezrutczyk/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/materials-and-methods/data-quality",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/materials-and-methods/data-quality",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/materials-and-methods/data-quality/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/materials-and-methods/data-quality/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/materials-and-methods/data-quality/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/materials-and-methods/data-quality/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/materials-and-methods/maize-assembly",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/materials-and-methods/maize-assembly",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/materials-and-methods/maize-assembly/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/materials-and-methods/maize-assembly/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/materials-and-methods/maize-assembly/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/materials-and-methods/maize-assembly/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/materials-and-methods/orthofinder",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/materials-and-methods/orthofinder",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/materials-and-methods/orthofinder/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/materials-and-methods/orthofinder/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/materials-and-methods/orthofinder/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/materials-and-methods/orthofinder/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/materials-and-methods/proteomes-and-isoforms",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/materials-and-methods/proteomes-and-isoforms",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/materials-and-methods/proteomes-and-isoforms/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/materials-and-methods/proteomes-and-isoforms/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/materials-and-methods/proteomes-and-isoforms/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/materials-and-methods/proteomes-and-isoforms/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/orthofinder",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/orthofinder",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/orthofinder/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/orthofinder/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/orthofinder/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/orthofinder/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/proteomes-and-isoforms",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/proteomes-and-isoforms",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/proteomes-and-isoforms/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/proteomes-and-isoforms/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/docs/proteomes-and-isoforms/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/docs/proteomes-and-isoforms/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/materials-and-methods",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/materials-and-methods",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/materials-and-methods/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/materials-and-methods/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/materials-and-methods/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/materials-and-methods/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/materials-and-methods/bezrutczyk",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/materials-and-methods/bezrutczyk",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/materials-and-methods/bezrutczyk/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/materials-and-methods/bezrutczyk/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/materials-and-methods/bezrutczyk/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/materials-and-methods/bezrutczyk/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/materials-and-methods/data-quality",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/materials-and-methods/data-quality",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/materials-and-methods/data-quality/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/materials-and-methods/data-quality/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/materials-and-methods/data-quality/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/materials-and-methods/data-quality/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/materials-and-methods/maize-assembly",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/materials-and-methods/maize-assembly",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/materials-and-methods/maize-assembly/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/materials-and-methods/maize-assembly/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/materials-and-methods/maize-assembly/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/materials-and-methods/maize-assembly/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/materials-and-methods/orthofinder",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/materials-and-methods/orthofinder",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/materials-and-methods/orthofinder/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/materials-and-methods/orthofinder/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/materials-and-methods/orthofinder/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/materials-and-methods/orthofinder/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/materials-and-methods/proteomes-and-isoforms",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/materials-and-methods/proteomes-and-isoforms",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/materials-and-methods/proteomes-and-isoforms/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/materials-and-methods/proteomes-and-isoforms/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/materials-and-methods/proteomes-and-isoforms/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/materials-and-methods/proteomes-and-isoforms/index.html",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/release-annotation-a07/docs/data-sources",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/release-annotation-a07/docs/data-sources",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/release-annotation-a07/docs/data-sources/",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/release-annotation-a07/docs/data-sources/",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/release-annotation-a07/docs/data-sources/index.html",
+      "status": 404
+    },
+    {
+      "method": "HEAD",
+      "path": "/release-annotation-a07/docs/data-sources/index.html",
+      "status": 404
+    }
+  ],
+  "tests": {
+    "backend_passed": 124,
+    "backend_skipped": 0,
+    "browser_passed": 41,
+    "browser_skipped": 0,
+    "browser_retries": 0,
+    "final_staging_guard_recheck_passed": 2
+  },
+  "capture_comparison": {
+    "artifacts": 38,
+    "identical": 36,
+    "changed": [
+      "1280/dots/screen.png",
+      "1280/homologs/screen.png"
+    ],
+    "interpretation": "Only whole-page desktop screenshots differ. Plot geometry, SVG/PNG figures, CSV downloads, FASTA and Newick are equal. SVG clipping IDs are normalised for the homology export."
+  },
+  "serving_bundle": {
+    "members": 66,
+    "sha256": "6ba5ccf0c42037f8daee192ea1acdaa6a34d7891408b858a0a1dc37a01ef5216",
+    "retired_pages": 0,
+    "manifest_source": "/home/toffe/wimp-data/previews/2026-12-04-annotation-weissmann-07/releases/2026-12-04-annotation-weissmann-07/manifest.json"
+  },
+  "wheel": {
+    "sha256": "4dd35d6565aa52cf94301c5af60ebe1144d6acbba152d2440a171f51a6badfde",
+    "imported_outside_repository": true,
+    "api_documentation_available": true,
+    "retired_policy_included": true
+  },
+  "commands": [
+    "uv run --frozen python scripts/check_docs_excerpts.py",
+    "uv run --frozen python scripts/docs_routes.py",
+    "uv run --frozen ruff check src scripts tests",
+    "npm --prefix web run check",
+    "npm --prefix web run build",
+    "PHP_BIN=<PHP 8.5 executable> LD_LIBRARY_PATH=<PHP libraries> uv run --frozen --extra dev pytest -q -ra tests/test_docs_excerpts.py tests/test_docs_retirement.py tests/test_p0_guards.py tests/test_p2_guards.py tests/test_p3_guards.py tests/test_api.py tests/test_release_validation.py tests/test_remediation_phase.py",
+    "WIMP_BASE_URL=http://127.0.0.1:8022 WIMP_BROWSER_TARGET=prepared npm --prefix web test -- tests/documentation.spec.ts tests/explorer.spec.ts tests/prepared.spec.ts --project=prepared --workers=3 --retries=0",
+    "uv build --wheel --out-dir .local/docs-retirement/wheel"
+  ],
+  "raw_verification_directory": ".local/docs-retirement",
+  "deployment": "Localhost 8022 only"
+}

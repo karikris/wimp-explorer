@@ -1,0 +1,241 @@
+{
+  "native": {
+    "original": {
+      "sha256": "5fbee98976640a0b709da4317f3cd798cc2dd0c250f86acc398bb30bcb2e0c7b",
+      "bytes": 42869
+    },
+    "commit": "36dfc2c15a301a877c1549a87ed31480c4220812",
+    "passed": true,
+    "release_id": "2026-12-07-ten-plant-cleanup",
+    "science_manifest_sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3",
+    "wheel_sha256": "6d11431fef6e759546d3e97d7bc57c0fc31ce8c435abcd42045de9ce3e28f67a",
+    "browser": {
+      "commit": "36dfc2c15a301a877c1549a87ed31480c4220812",
+      "target": "prepared",
+      "selected": 149,
+      "expected_matrix_executions": 150,
+      "passed": 150,
+      "skipped": 0,
+      "failed": 0,
+      "flaky": 0,
+      "release_id": "2026-12-07-ten-plant-cleanup"
+    },
+    "scientific_file_count": 56,
+    "metadata_sha256": "85111179da29e89ca95be87f4e4b7d2c9007028c438b1b07ea5952a04d2fe0a3",
+    "baked_landing_sha256": {
+      "index.html": "5e957a27cb18a0e562f2771032bf337c8d8bbdb3dfc88bec8fffc9c2498a6ab1",
+      "landing-332e1b1846561780.json.gz": "332e1b184656178039167a87a450052b3113429d343950739792fec2d21f406d"
+    },
+    "evidence_sha256": {
+      "inventory.json": "e0a905c9e40a8bf9f1f2fb3b14cc75424babe0b4705cadce1c05a2668ad27762",
+      "playwright.json": "767662aa83e00523685341cb569943f5feb9f651cbd6985e1cc5ddba4847baf5",
+      "identity.json": "23a965336e0119530335d3d45951c3bf51729e011879c97d551460cd729cd91d"
+    },
+    "negative_controls": {
+      "unrelated_annotation_db_blocked_startup": {
+        "detected": true,
+        "exit_code": 3
+      },
+      "runtime_swap_and_recovery": {
+        "detected": true,
+        "swapped_status": {
+          "readyz": 503,
+          "search": 503
+        },
+        "recovered_status": {
+          "readyz": 200,
+          "search": 200
+        }
+      },
+      "discovery_matrix_firefox_drop": {
+        "detected": true
+      }
+    },
+    "release_criteria": {
+      "serving_inventory_100_percent": true,
+      "scientific_decision_register_present": true,
+      "scientific_decision_register_sha256": "ab0ac5598f26431feaf833875f18cc2f80ec70332138ef9049adcf81d5cdb959",
+      "negative_controls_all_detected": true
+    },
+    "science_policy": {
+      "policy_id": "weissmann-2026-12-04",
+      "policy_sha256": "6e2ca24519dd0eaa9596ecec5cf72fb728ed75d10d0c9466b9450378af124b53"
+    }
+  },
+  "php": {
+    "original": {
+      "sha256": "86fb818989263fa23b68af8da2dbe84cbcf392d789f07063123d9653616aac81",
+      "bytes": 9295
+    },
+    "commit": "36dfc2c15a301a877c1549a87ed31480c4220812",
+    "passed": true,
+    "release_id": "2026-12-07-ten-plant-cleanup",
+    "science_manifest_sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3",
+    "artifacts": {
+      "science_archive": "b524e28f20d0deab6ec54c513636cc8195d856bc37ae26ae2f7009941f4f0822",
+      "serving_archive": "ff28ee9de9fa2fcf638f6fa692ce402732c79bce3e9ffdce82e18ca9e3fc4fc9",
+      "parent_sql": "0a173d9c3a977b42960d852e671a4cf2cc9aa6889713b4a62a255a0e5ac6adcb",
+      "annotation_sql": "ad6534124bdba030ebbfacf7339260bdd325fe8f26814434bb28da888e59c4b6",
+      "support_sql": "a10933a6e78836edee71c98588bec5dc3c5838d71359798fc90b0f43b0679b57"
+    },
+    "browser": {
+      "commit": "36dfc2c15a301a877c1549a87ed31480c4220812",
+      "target": "prepared",
+      "selected": 149,
+      "expected_matrix_executions": 150,
+      "passed": 150,
+      "skipped": 0,
+      "failed": 0,
+      "flaky": 0,
+      "release_id": "2026-12-07-ten-plant-cleanup"
+    },
+    "public_sha256": {
+      "landing-92695d50d2095800.json.gz": "92695d50d20958007a0bec5f4486cb21b4709d92112e85f8e20460c63492ee7f",
+      "index.html": "69b2f41ded8e4670e79e963a81c1bcde81f3a16d34a3bf226e0f1033beff963b",
+      "images/og-landing-dot-plot.png": "ba61280ea0e747a43402babb4041f058a643854791cde318772adf8869a372a1",
+      "images/monash-university-logo.svg": "91960dbbc442eb2941ba553020b7796fbf2526637b0874eaab26a72e6b4b29e8",
+      "api/index.php": "ce2b808901db745b2e6e9059f51a2ff8b6524e9d2bcdb0f74c922fb32c286f1f",
+      "annotations/index.html": "06f22057058db6c7c4caf614091568dc96d0b623e227e8eaba259c203aa44feb",
+      "annotation-data/wimp_maize_v5_models.tsv.gz": "4e19fcc77b08d51ac1604341b7c20c367b9891b37f58f821d551c099de2f898c",
+      "annotation-data/wimp_maize_v4_v5.tsv.gz": "be10fbfc1c1927f5881759f5a52977964079c34268e88f538351966418943106",
+      "annotation-data/unmatched.tsv": "10c901fffb3830204173b3adb6ac07319491f442a6384749177324b72e74dc30",
+      "annotation-data/protein-annotations.tsv.gz": "645285dd31a174c2adce3d420b37e71e54453d1792e613fb5532deaf98144c35",
+      "annotation-data/orthologue-label-differences.tsv.gz": "e30c34f4fb8162dfb5897c8c025661ca38d0c2002895f36991da2aa660e4559c",
+      "annotation-data/gene-annotations.tsv.gz": "38d427608aadb5795e176eb1095ba1a65615d0072d550f6068228f82e46acca8",
+      "annotation-data/catalogue.json": "a2620c772d9183f1b0b7b04177d2184737af36832fbc57cbbd24c45ff3229806",
+      "annotation-data/annotation-evidence.tsv.gz": "e107ddd64c10756dbb81e2c0c49641b9874c0f07c3a1399c5cd5560964284ce6",
+      "_astro/version.B8E1-ESE.js": "8574b5fbd8f3c66c81217d673dcabc3fa3107da68b475cd8af939afd0ecc12e8",
+      "_astro/renderToSvg.CwRziGlX.js": "39fb319b4e5e9f7a10649b40a3c4eb816063fdb0c5e3c7142d9e8a6108b18d67",
+      "_astro/query.worker-BfjTbmPL.js": "4166b3cc0c9fccc80fc3112cb5522107f0721c9d541a9cfa8611c97475bf6bc5",
+      "_astro/index.astro_astro_type_script_index_0_lang.l4K7UjST.js": "4811cf56a1f2867361fd849884b4b61ae36dc353fb06663d40c0a9877e45f69d",
+      "_astro/favicon.Bj_LYFCW.svg": "3efbed9d585c950ec30d73b2489aedeaa9879d3692602bcb86288cf447d4d7c1",
+      "_astro/evidence-metadata.P-FnrfAJ.css": "b58870e9437fa2f04b11467883552714998ab96a176dd4f93b4cb4389e711967",
+      "_astro/esm.BDsabMzE.js": "95ffd3eb39b60779b73f4844e133a841fea7156671376bfe63774371af9d2a78",
+      "_astro/dist.Dsils_Dp.js": "5133950b145db3e7c623b771e70920d0a05454c0a73e43bf781cfab60261428a",
+      "_astro/dist.CwRziGlX.js": "39fb319b4e5e9f7a10649b40a3c4eb816063fdb0c5e3c7142d9e8a6108b18d67",
+      "_astro/alignment-viewer.BZefOT42.js": "5cbb516a2cb2f88506b15131fe6cf7f43c5b72be83964784eaf835513436d0ab",
+      "_astro/TreeNodeInfoDialog.D1PlMrTR.js": "832a33aa5b32fb7e52e7029b286d113fb92e42e4a020d49d40cb3a7b1909ea79",
+      "_astro/TrackInfoDialog.dF4hUhbt.js": "1e704df3550fb949dd36c90b5e437f0efecb0234a833a18bfa252f30b4a2d983",
+      "_astro/TableRow.B5HH733c.js": "7bcab77c68a34a91257808285c175aacc10e9bb9a4182254af992483cccd5890",
+      "_astro/SequenceTextArea.buqbv4Ch.js": "d8c04d983fa60dd5c2f711f1e7f2529b50453fe03549230aa2c8805d425dbdcd",
+      "_astro/RadioGroup.Dle4jsAv.js": "b9d032e0e6696e5dde9d098fca55b9d59c41ba2f397fa639522a6515916c3307",
+      "_astro/MetadataDialog.BjXAeoAv.js": "f3346d41599ea121e4f0ac5b9a81ff541312941f32c797338bd150b1f8b4eaf5",
+      "_astro/HelpDialog.C8zjTwFT.js": "1f5426aacb7b81e08b3af41d6cb5feebd0737dfea3e5c5d4e32b0fd0278ce824",
+      "_astro/GoToDialog.CsUU30pf.js": "d421fd72c97f7b0e2abc21789985dd66485baa757329b240c210b041ea158406",
+      "_astro/GapThresholdDialog.8JDnwydr.js": "131c20f303bcfbf86042a1b2212e6366d07d1d0f177cf6a527e81e384afae376",
+      "_astro/FeatureDialog.PFj5kw_M.js": "27ef9ea21055227bb18af8a857b5d905dd1fe0458871aacfd024195604f6c423",
+      "_astro/ExportSVGDialog.BHqHW1dv.js": "b19a97ca0b3f9a178f96b5fd63541717f0d70ba4e6df704996ebcd6ab37a8a6a",
+      "_astro/ErrorMessageStackTraceDialog.Dgqrj6E-.js": "68b071e811770b243d304ee6563eccba6cfabf6f84f6c2cff94c1176421e5901",
+      "_astro/DOMPurifySanitizedHTML.DkR6OJod.js": "e3bd07e10935ec8aa7275f6c226e5c7eba17a8055be665f2db4450b1b40a1041",
+      "_astro/CopyButton.JU1kJBtH.js": "54025dd0d267c391f0be89110898b6719254b06c59caca5c9f6711fe454f4e4e",
+      "_astro/Checkbox2.D6O6vxZP.js": "9ddd919f8d7f91a19f57c2db1fd8279988e146211f668f81205522a6cf1cf6bd",
+      "_astro/AnnotationFileDialog.kJ2tq86Q.js": "c5b64b93981f9a049af250455e9d5c52463bc3f88b53e2b67bade2af9cba63b1",
+      "_astro/AboutDialog.DTsjuVhh.js": "bc735c443cb0c3351d83a80218cb558c976943368ea68dc63f77de7870c1a45b"
+    },
+    "private_sha256": {
+      "visualisations.json": "eb2e7d20100ebbbe8dcb4de7e1f6710194951cd558c43723a77a19e6be0feeb4",
+      "views.php": "f3defbb363b6f7cbdd0e133f84d4a5cffaa7ee417965e0d78279baf39c6fb94d",
+      "unicode-lower.json": "3e482d67f8b9efc56ae0ed6bac0bbed962babfa833250c384b24c193ad3fc0d4",
+      "ten_plant_reference.json": "4c10876121eb7566ee3639fabe78b8ed37a027cad224b1abb874cdeb2314e012",
+      "suggestion-fields.sql": "90ae9a4d5f216ceba617262036c6cc1a5a2c67d03ab0e9345a127a044989d755",
+      "similar-genes.sql": "59666cad784f38487028624320bda0cf50335d02537055fa0887330ac3cf1a8b",
+      "retired-docs.json": "7e890d0ce285a7203836aa37a5416d39f1e5272d88b8076f70acc4fb5550929c",
+      "relationships.php": "c20c814afa188ecf56b1bd7b92696b4e8573593c9db9df471d606e3eecff9a5f",
+      "plot-labels.php": "014d06044c231d390868a0ac5b2251d37552321d0943249dca7508089cb3cda2",
+      "plot-labels.pack": "4e13cafc16b41a74cb6e3755015bfb4e9c2bfcad0225fda2b3cfab5219356201",
+      "homology.php": "f06ca89c9a636c413175c0798ef10c7ed3bc14e3626835e3370c65462ab844c2",
+      "evidence-metadata.json": "bd2ede27bb02981d5d27468184fcebc4f93b507d951c3ddc38f5816d048ef912",
+      "december-evidence.php": "b04c1d9fcd2756baca20555449743477b3fe670499eb68e259613b7302a62c22",
+      "december-contributors.json": "b2e9be6a65228b865230041a5af6928bffe865a7620b375285c4676ac7750edf",
+      "config.example.php": "7aacf1586e56c50a03a5eaa632e2e58f28384ea7cf8c9fbaefc304221e7e2d75",
+      "bezrutczyk.php": "a4be0454ddf80901500065a7a427cc33402744acc0b7796be89e504c1f92eb7b",
+      "backend.php": "a67c5dedcd16b65d7e668cbccfaea256999b42ef5435cfdd6b77fa25f7eda35a",
+      "assembly.php": "c8f5e8984c6cb0849720afd425d87e044516132a78ccf9ab01fadcd0ca35bdad",
+      "annotation-search.sql": "35e2007958f0e9bb0ae2dfa38a5df7d1ad5b79f661b1af11bf30f26e646be73d",
+      "annotation-search.php": "ee6d0455669a35405f7eb7600e8ae288af242a475f2bf0831db4fd7ef8f992ef",
+      "annotation-id-prefix.sql": "1f3b14c6133f1a629d5524c3520e8057a98421c41e3cdc6cae85dcb4e8181a15",
+      "annotation-fields-search.sql": "ddf457dded14f8d623a31879f71f2a7128a0311be0eaf0a19d55806f25ffb50d",
+      "annotation-assembly-aliases.sql": "229a95cb786b27593947464b4a2c26cebc791c1621b1074f37e005544e50c7f3",
+      "alias-index.php": "c889bff85f7b970a95863661234403e6b1c66b8d457ed1ecf6c040e2e49c8f38",
+      "alias-index.pack": "1f6d4df4a714c4b5c770b2b00bd725fdf5434a40d0e0f76aa5a6dc65b92aaa14",
+      "homology-2026-12-07-ten-plant-cleanup/cohort.json": "1d311b810aff64d8a4da7744907c8b4891e0a1c0d883edae89957b18f93a3bdb"
+    },
+    "router_sha256": "22352465fa4d1550dd67e5e36cff3a0e77caa955c8769a99de2ae2fb7fe8ffd8",
+    "metadata_sha256": "8b065ae27aa1f24022daa50216ae1829e5b3d3d4fb75b54e3a5ff8856731685b",
+    "evidence_sha256": {
+      "inventory.json": "e0a905c9e40a8bf9f1f2fb3b14cc75424babe0b4705cadce1c05a2668ad27762",
+      "playwright.json": "ee300339e5878b19f40c72dfd24e190c68df012912ffbeef4b29a07f788ddaa3",
+      "identity.json": "23a965336e0119530335d3d45951c3bf51729e011879c97d551460cd729cd91d"
+    },
+    "missing_alignment_control": {
+      "group": "OG0000079",
+      "status": 404
+    },
+    "release_criteria": {
+      "serving_inventory_100_percent": true,
+      "scientific_decision_register_sha256": "ab0ac5598f26431feaf833875f18cc2f80ec70332138ef9049adcf81d5cdb959",
+      "negative_controls_detected": true
+    }
+  },
+  "restore": {
+    "original": {
+      "sha256": "dd662c0942899033adfd9ec65b6c3cc98e71f15558923054a638f609f453f62c",
+      "bytes": 138246
+    },
+    "passed": true,
+    "release_id": "2026-12-07-ten-plant-cleanup",
+    "science_manifest_sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3",
+    "artifacts": {
+      "science": {
+        "file": "science.tar.gz",
+        "sha256": "b524e28f20d0deab6ec54c513636cc8195d856bc37ae26ae2f7009941f4f0822"
+      },
+      "serving": {
+        "file": "serving.tar.gz",
+        "sha256": "ff28ee9de9fa2fcf638f6fa692ce402732c79bce3e9ffdce82e18ca9e3fc4fc9"
+      },
+      "parent_sql": {
+        "file": "pre-8022-and-december.sql.gz",
+        "sha256": "0a173d9c3a977b42960d852e671a4cf2cc9aa6889713b4a62a255a0e5ac6adcb"
+      },
+      "annotation_sql": {
+        "file": "weissmann-07.sql.gz",
+        "sha256": "ad6534124bdba030ebbfacf7339260bdd325fe8f26814434bb28da888e59c4b6"
+      },
+      "support_sql": {
+        "file": "cleanup-support.sql.gz",
+        "sha256": "a10933a6e78836edee71c98588bec5dc3c5838d71359798fc90b0f43b0679b57"
+      }
+    },
+    "runtime_sha256": {
+      "index.php": "ce2b808901db745b2e6e9059f51a2ff8b6524e9d2bcdb0f74c922fb32c286f1f",
+      "alias-index.php": "c889bff85f7b970a95863661234403e6b1c66b8d457ed1ecf6c040e2e49c8f38",
+      "annotation-search.php": "ee6d0455669a35405f7eb7600e8ae288af242a475f2bf0831db4fd7ef8f992ef",
+      "assembly.php": "c8f5e8984c6cb0849720afd425d87e044516132a78ccf9ab01fadcd0ca35bdad",
+      "backend.php": "a67c5dedcd16b65d7e668cbccfaea256999b42ef5435cfdd6b77fa25f7eda35a",
+      "bezrutczyk.php": "a4be0454ddf80901500065a7a427cc33402744acc0b7796be89e504c1f92eb7b",
+      "config.example.php": "7aacf1586e56c50a03a5eaa632e2e58f28384ea7cf8c9fbaefc304221e7e2d75",
+      "december-evidence.php": "b04c1d9fcd2756baca20555449743477b3fe670499eb68e259613b7302a62c22",
+      "homology.php": "f06ca89c9a636c413175c0798ef10c7ed3bc14e3626835e3370c65462ab844c2",
+      "plot-labels.php": "014d06044c231d390868a0ac5b2251d37552321d0943249dca7508089cb3cda2",
+      "relationships.php": "c20c814afa188ecf56b1bd7b92696b4e8573593c9db9df471d606e3eecff9a5f",
+      "views.php": "f3defbb363b6f7cbdd0e133f84d4a5cffaa7ee417965e0d78279baf39c6fb94d"
+    },
+    "scientific_files": 56,
+    "reconciliation": {
+      "observations": 344746,
+      "blocks": 1379,
+      "links": 329082,
+      "prepared_loci": 118932,
+      "prepared_locations": 918549
+    },
+    "readiness": {
+      "ok": true,
+      "release_id": "2026-12-07-ten-plant-cleanup"
+    },
+    "database_version": "11.8.6-MariaDB-5ubuntu0.1 from Ubuntu",
+    "php_version": "8.5.4",
+    "recovery_byte_identical_responses": 117,
+    "request_count": 258
+  }
+}

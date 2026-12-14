@@ -1,0 +1,1424 @@
+{
+  "passed": true,
+  "checks": {
+    "policy_metadata_matches": true,
+    "policy_declares_all_maize": true,
+    "all_parent_link_records_preserved": true,
+    "rebuilt_additions_match_crosswalk": true,
+    "rebuilt_public_additions_match_crosswalk": true,
+    "rebuilt_archived_additions_match_crosswalk": true,
+    "public_additions_equal_six_dataset_scope": true,
+    "all_additions_use_policy_method": true,
+    "rebuilt_tausta_matches_policy": true,
+    "rebuilt_borba_orientation_matches_policy": true,
+    "expected_public_additions_count": true,
+    "expected_archived_additions_count": true,
+    "expected_total_additions_count": true,
+    "expected_tausta_row_count": true
+  },
+  "policy": {
+    "policy_id": "publication-2026-12-07",
+    "policy_sha256": "9c32e927187d8279ef631d7d5f2a3a59bdc1b34b180e2d93c59bcab967448180",
+    "scope": "all_maize",
+    "datasets": [
+      "borba_10h",
+      "borba_6h",
+      "chang_d",
+      "chang_j",
+      "denton",
+      "li",
+      "tausta_m1cm",
+      "tausta_p4cm",
+      "tausta_p9cm"
+    ],
+    "link_method": "assembly_crosswalk",
+    "tausta_section14_unresolved": "exclude",
+    "borba_sign_flipped_flag": "explicit_true"
+  },
+  "source_sha256": {
+    "Denton 2017.xls": "350d47b47dec6f0517387cc6e11a8dee4ca618fc09cdba3a36590b2cc18232f0",
+    "scripts/cache/B73v3_to_B73v4.tsv": "c23305f0860e25f63c60bb4417507d6c9000f8a97c81fc0d3ca14d44607869ca",
+    "scripts/cache/B73v4_to_B73v3.tsv": "348b4af20de19f97bb19e3d0291873a16112b742bee1530caa35ec0abc7b4d1e"
+  },
+  "releases": {
+    "parent": {
+      "id": "2026-12-02-expression-deed24c3046dd8c8",
+      "manifest_sha256": "bd844309bc0473449cea080b59b7f905da0f9315fe9bddd84b63451037caa7ea"
+    },
+    "rebuilt": {
+      "id": "archive-candidate",
+      "manifest_sha256": "980d4be9f61baff645cbd6938d6aa233b36cb8dda0b9e5031c8df5ff680172f7"
+    }
+  },
+  "addition_counts": {
+    "total": 107,
+    "public": 39,
+    "archived": 68,
+    "outside_scope": 0,
+    "expected_total": 107,
+    "expected_public": 39,
+    "expected_archived": 68,
+    "six_dataset_expected_total": 78,
+    "six_dataset_expected_public": 39,
+    "six_dataset_expected_archived": 39,
+    "archived_recovered_over_six_dataset_scope": 29,
+    "added_by_dataset": {
+      "borba_10h": 13,
+      "borba_6h": 13,
+      "chang_d": 13,
+      "chang_j": 3,
+      "denton": 13,
+      "li": 13,
+      "tausta_m1cm": 13,
+      "tausta_p4cm": 13,
+      "tausta_p9cm": 13
+    },
+    "expected_by_dataset": {
+      "borba_10h": 13,
+      "borba_6h": 13,
+      "chang_d": 13,
+      "chang_j": 3,
+      "denton": 13,
+      "li": 13,
+      "tausta_m1cm": 13,
+      "tausta_p4cm": 13,
+      "tausta_p9cm": 13
+    }
+  },
+  "rebuilt_additions": [
+    {
+      "observation_id": "borba_10h:3004",
+      "gene_id": "Zm00001d026156",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_10h:3005",
+      "gene_id": "Zm00001d026157",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_10h:3007",
+      "gene_id": "Zm00001d030855",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_10h:3010",
+      "gene_id": "Zm00001d030856",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_10h:3011",
+      "gene_id": "Zm00001d030858",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_10h:3018",
+      "gene_id": "Zm00001d037120",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_10h:3019",
+      "gene_id": "Zm00001d033467",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_10h:3020",
+      "gene_id": "Zm00001d040252",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_10h:3022",
+      "gene_id": "Zm00001d040253",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_10h:3023",
+      "gene_id": "Zm00001d040254",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_10h:3027",
+      "gene_id": "Zm00001d040259",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_10h:3028",
+      "gene_id": "Zm00001d040260",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_10h:3031",
+      "gene_id": "Zm00001d040264",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_6h:3004",
+      "gene_id": "Zm00001d026156",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_6h:3005",
+      "gene_id": "Zm00001d026157",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_6h:3007",
+      "gene_id": "Zm00001d030855",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_6h:3010",
+      "gene_id": "Zm00001d030856",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_6h:3011",
+      "gene_id": "Zm00001d030858",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_6h:3018",
+      "gene_id": "Zm00001d037120",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_6h:3019",
+      "gene_id": "Zm00001d033467",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_6h:3020",
+      "gene_id": "Zm00001d040252",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_6h:3022",
+      "gene_id": "Zm00001d040253",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_6h:3023",
+      "gene_id": "Zm00001d040254",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_6h:3027",
+      "gene_id": "Zm00001d040259",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_6h:3028",
+      "gene_id": "Zm00001d040260",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "borba_6h:3031",
+      "gene_id": "Zm00001d040264",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "chang_d:3004",
+      "gene_id": "Zm00001d026156",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "chang_d:3005",
+      "gene_id": "Zm00001d026157",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "chang_d:3007",
+      "gene_id": "Zm00001d030855",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "chang_d:3010",
+      "gene_id": "Zm00001d030856",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "chang_d:3011",
+      "gene_id": "Zm00001d030858",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "chang_d:3018",
+      "gene_id": "Zm00001d037120",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "chang_d:3019",
+      "gene_id": "Zm00001d033467",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "chang_d:3020",
+      "gene_id": "Zm00001d040252",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "chang_d:3022",
+      "gene_id": "Zm00001d040253",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "chang_d:3023",
+      "gene_id": "Zm00001d040254",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "chang_d:3027",
+      "gene_id": "Zm00001d040259",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "chang_d:3028",
+      "gene_id": "Zm00001d040260",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "chang_d:3031",
+      "gene_id": "Zm00001d040264",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "chang_j:201",
+      "gene_id": "Zm00001d040254",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "chang_j:203",
+      "gene_id": "Zm00001d040259",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "chang_j:204",
+      "gene_id": "Zm00001d040264",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "denton:3004",
+      "gene_id": "Zm00001d026156",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "denton:3005",
+      "gene_id": "Zm00001d026157",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "denton:3007",
+      "gene_id": "Zm00001d030855",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "denton:3010",
+      "gene_id": "Zm00001d030856",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "denton:3011",
+      "gene_id": "Zm00001d030858",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "denton:3018",
+      "gene_id": "Zm00001d037120",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "denton:3019",
+      "gene_id": "Zm00001d033467",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "denton:3020",
+      "gene_id": "Zm00001d040252",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "denton:3022",
+      "gene_id": "Zm00001d040253",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "denton:3023",
+      "gene_id": "Zm00001d040254",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "denton:3027",
+      "gene_id": "Zm00001d040259",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "denton:3028",
+      "gene_id": "Zm00001d040260",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "denton:3031",
+      "gene_id": "Zm00001d040264",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "li:3004",
+      "gene_id": "Zm00001d026156",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "li:3005",
+      "gene_id": "Zm00001d026157",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "li:3007",
+      "gene_id": "Zm00001d030855",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "li:3010",
+      "gene_id": "Zm00001d030856",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "li:3011",
+      "gene_id": "Zm00001d030858",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "li:3018",
+      "gene_id": "Zm00001d037120",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "li:3019",
+      "gene_id": "Zm00001d033467",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "li:3020",
+      "gene_id": "Zm00001d040252",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "li:3022",
+      "gene_id": "Zm00001d040253",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "li:3023",
+      "gene_id": "Zm00001d040254",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "li:3027",
+      "gene_id": "Zm00001d040259",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "li:3028",
+      "gene_id": "Zm00001d040260",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "li:3031",
+      "gene_id": "Zm00001d040264",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_m1cm:3004",
+      "gene_id": "Zm00001d026156",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_m1cm:3005",
+      "gene_id": "Zm00001d026157",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_m1cm:3007",
+      "gene_id": "Zm00001d030855",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_m1cm:3010",
+      "gene_id": "Zm00001d030856",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_m1cm:3011",
+      "gene_id": "Zm00001d030858",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_m1cm:3018",
+      "gene_id": "Zm00001d037120",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_m1cm:3019",
+      "gene_id": "Zm00001d033467",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_m1cm:3020",
+      "gene_id": "Zm00001d040252",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_m1cm:3022",
+      "gene_id": "Zm00001d040253",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_m1cm:3023",
+      "gene_id": "Zm00001d040254",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_m1cm:3027",
+      "gene_id": "Zm00001d040259",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_m1cm:3028",
+      "gene_id": "Zm00001d040260",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_m1cm:3031",
+      "gene_id": "Zm00001d040264",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p4cm:3004",
+      "gene_id": "Zm00001d026156",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p4cm:3005",
+      "gene_id": "Zm00001d026157",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p4cm:3007",
+      "gene_id": "Zm00001d030855",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p4cm:3010",
+      "gene_id": "Zm00001d030856",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p4cm:3011",
+      "gene_id": "Zm00001d030858",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p4cm:3018",
+      "gene_id": "Zm00001d037120",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p4cm:3019",
+      "gene_id": "Zm00001d033467",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p4cm:3020",
+      "gene_id": "Zm00001d040252",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p4cm:3022",
+      "gene_id": "Zm00001d040253",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p4cm:3023",
+      "gene_id": "Zm00001d040254",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p4cm:3027",
+      "gene_id": "Zm00001d040259",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p4cm:3028",
+      "gene_id": "Zm00001d040260",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p4cm:3031",
+      "gene_id": "Zm00001d040264",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p9cm:3004",
+      "gene_id": "Zm00001d026156",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p9cm:3005",
+      "gene_id": "Zm00001d026157",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p9cm:3007",
+      "gene_id": "Zm00001d030855",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p9cm:3010",
+      "gene_id": "Zm00001d030856",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p9cm:3011",
+      "gene_id": "Zm00001d030858",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p9cm:3018",
+      "gene_id": "Zm00001d037120",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p9cm:3019",
+      "gene_id": "Zm00001d033467",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p9cm:3020",
+      "gene_id": "Zm00001d040252",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p9cm:3022",
+      "gene_id": "Zm00001d040253",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p9cm:3023",
+      "gene_id": "Zm00001d040254",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p9cm:3027",
+      "gene_id": "Zm00001d040259",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p9cm:3028",
+      "gene_id": "Zm00001d040260",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    },
+    {
+      "observation_id": "tausta_p9cm:3031",
+      "gene_id": "Zm00001d040264",
+      "method": "assembly_crosswalk",
+      "multiplicity": 1
+    }
+  ],
+  "removed_parent_links": [],
+  "unsupported_additions": [],
+  "missing_expected_additions": [],
+  "tausta": [
+    {
+      "source_row": 419,
+      "feature": "AC190496.1_FG002",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:419",
+        "source_row": 419,
+        "feature_id": "AC190496.1_FG002",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:419",
+        "source_row": 419,
+        "feature_id": "AC190496.1_FG002",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 8862,
+      "feature": "GRMZM2G045650",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:8862",
+        "source_row": 8862,
+        "feature_id": "GRMZM2G045650",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:8862",
+        "source_row": 8862,
+        "feature_id": "GRMZM2G045650",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 25762,
+      "feature": "GRMZM2G176750",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:25762",
+        "source_row": 25762,
+        "feature_id": "GRMZM2G176750",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:25762",
+        "source_row": 25762,
+        "feature_id": "GRMZM2G176750",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 28046,
+      "feature": "GRMZM2G337534",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:28046",
+        "source_row": 28046,
+        "feature_id": "GRMZM2G337534",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:28046",
+        "source_row": 28046,
+        "feature_id": "GRMZM2G337534",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 30189,
+      "feature": "GRMZM2G386417",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:30189",
+        "source_row": 30189,
+        "feature_id": "GRMZM2G386417",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:30189",
+        "source_row": 30189,
+        "feature_id": "GRMZM2G386417",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 30687,
+      "feature": "GRMZM2G398922",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:30687",
+        "source_row": 30687,
+        "feature_id": "GRMZM2G398922",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:30687",
+        "source_row": 30687,
+        "feature_id": "GRMZM2G398922",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 32264,
+      "feature": "GRMZM2G432753",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:32264",
+        "source_row": 32264,
+        "feature_id": "GRMZM2G432753",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:32264",
+        "source_row": 32264,
+        "feature_id": "GRMZM2G432753",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 32423,
+      "feature": "GRMZM2G436295",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:32423",
+        "source_row": 32423,
+        "feature_id": "GRMZM2G436295",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:32423",
+        "source_row": 32423,
+        "feature_id": "GRMZM2G436295",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 33330,
+      "feature": "GRMZM2G457262",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:33330",
+        "source_row": 33330,
+        "feature_id": "GRMZM2G457262",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:33330",
+        "source_row": 33330,
+        "feature_id": "GRMZM2G457262",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 33865,
+      "feature": "GRMZM2G469483",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:33865",
+        "source_row": 33865,
+        "feature_id": "GRMZM2G469483",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:33865",
+        "source_row": 33865,
+        "feature_id": "GRMZM2G469483",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 35112,
+      "feature": "GRMZM2G583640",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:35112",
+        "source_row": 35112,
+        "feature_id": "GRMZM2G583640",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:35112",
+        "source_row": 35112,
+        "feature_id": "GRMZM2G583640",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 36397,
+      "feature": "GRMZM5G814596",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:36397",
+        "source_row": 36397,
+        "feature_id": "GRMZM5G814596",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:36397",
+        "source_row": 36397,
+        "feature_id": "GRMZM5G814596",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 36615,
+      "feature": "GRMZM5G821437",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:36615",
+        "source_row": 36615,
+        "feature_id": "GRMZM5G821437",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:36615",
+        "source_row": 36615,
+        "feature_id": "GRMZM5G821437",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 36794,
+      "feature": "GRMZM5G827218",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:36794",
+        "source_row": 36794,
+        "feature_id": "GRMZM5G827218",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:36794",
+        "source_row": 36794,
+        "feature_id": "GRMZM5G827218",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 36912,
+      "feature": "GRMZM5G831135",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:36912",
+        "source_row": 36912,
+        "feature_id": "GRMZM5G831135",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:36912",
+        "source_row": 36912,
+        "feature_id": "GRMZM5G831135",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 36954,
+      "feature": "GRMZM5G832375",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:36954",
+        "source_row": 36954,
+        "feature_id": "GRMZM5G832375",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:36954",
+        "source_row": 36954,
+        "feature_id": "GRMZM5G832375",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 37230,
+      "feature": "GRMZM5G840225",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:37230",
+        "source_row": 37230,
+        "feature_id": "GRMZM5G840225",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:37230",
+        "source_row": 37230,
+        "feature_id": "GRMZM5G840225",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 37540,
+      "feature": "GRMZM5G849473",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:37540",
+        "source_row": 37540,
+        "feature_id": "GRMZM5G849473",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:37540",
+        "source_row": 37540,
+        "feature_id": "GRMZM5G849473",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 37766,
+      "feature": "GRMZM5G856095",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:37766",
+        "source_row": 37766,
+        "feature_id": "GRMZM5G856095",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:37766",
+        "source_row": 37766,
+        "feature_id": "GRMZM5G856095",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 38560,
+      "feature": "GRMZM5G879417",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:38560",
+        "source_row": 38560,
+        "feature_id": "GRMZM5G879417",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:38560",
+        "source_row": 38560,
+        "feature_id": "GRMZM5G879417",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 38808,
+      "feature": "GRMZM5G887594",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:38808",
+        "source_row": 38808,
+        "feature_id": "GRMZM5G887594",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:38808",
+        "source_row": 38808,
+        "feature_id": "GRMZM5G887594",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 39023,
+      "feature": "GRMZM5G893936",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:39023",
+        "source_row": 39023,
+        "feature_id": "GRMZM5G893936",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:39023",
+        "source_row": 39023,
+        "feature_id": "GRMZM5G893936",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    },
+    {
+      "source_row": 39233,
+      "feature": "GRMZM6G025093",
+      "source_coefficient": 0.0,
+      "source_fdr": 1.0,
+      "parent": {
+        "observation_id": "tausta_p9cm:39233",
+        "source_row": 39233,
+        "feature_id": "GRMZM6G025093",
+        "m": null,
+        "bs": null,
+        "effect": 0.0,
+        "q": 1.0,
+        "status": "observed",
+        "summary_eligible": true
+      },
+      "rebuilt": {
+        "observation_id": "tausta_p9cm:39233",
+        "source_row": 39233,
+        "feature_id": "GRMZM6G025093",
+        "m": null,
+        "bs": null,
+        "effect": null,
+        "q": 1.0,
+        "status": "unavailable",
+        "summary_eligible": false
+      },
+      "matched": true
+    }
+  ],
+  "borba_orientation": {
+    "borba_10h": {
+      "expected_study_model_sign_flipped": true,
+      "counts": {
+        "non_model_flipped_False": 27120,
+        "study_model_flipped_True": 12175
+      },
+      "mismatched_rows": 0,
+      "sample_mismatched_observation_ids": []
+    },
+    "borba_6h": {
+      "expected_study_model_sign_flipped": true,
+      "counts": {
+        "non_model_flipped_False": 26723,
+        "study_model_flipped_True": 12572
+      },
+      "mismatched_rows": 0,
+      "sample_mismatched_observation_ids": []
+    }
+  }
+}

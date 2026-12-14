@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "spec_id": "wimp-manuscript-2026-12-08",
+  "source_document": {
+    "filename": "WIMP v2.docx",
+    "bytes": 384022,
+    "saved_utc": "2026-12-08T08:41:23Z",
+    "sha256": "d4fd90f57691bc161d103f6b2a1c44732ba50b1f3a0fe52e4ecee608719fb888",
+    "identity_note": "Exact saved manuscript bytes authenticated on 9 December 2026. Figure 1 locus IDs and all-data p labels were read from its embedded image. Figure 2 locus IDs agree between its embedded image and caption on page 13. Both figures label averages as query plus direct orthologues."
+  },
+  "selection": {
+    "species": ["Zm", "Sb", "Sv"],
+    "datasets": ["bez", "borba_10h", "calace", "chote_ribo", "chote_rna", "denton", "doring", "emms", "friso", "john", "majeran08", "nix2026_ribaq_hl", "nix2026_ribaq_ml", "tausta_p9cm"],
+    "related": true,
+    "relationship_scope": "direct_orthologs",
+    "effect_orientation": "log2(BS/M)",
+    "evidence_policy": "december-8020",
+    "selection_mode": "explicit"
+  },
+  "genes": [
+    {"figure": "1", "label": "PEPC", "locus": "SEVIR.4G143500", "identity_status": "confirmed_from_embedded_figure", "printed_claim": {"scope": "all-public-direct-orthologues", "p": {"operator": "lt", "value": "0.001"}}},
+    {"figure": "1", "label": "RBCS", "locus": "SEVIR.3G276100", "identity_status": "confirmed_from_embedded_figure", "printed_claim": {"scope": "all-public-direct-orthologues", "p": {"operator": "lt", "value": "0.001"}}},
+    {"figure": "1", "label": "PetC", "locus": "SEVIR.1G016600", "identity_status": "confirmed_from_embedded_figure", "printed_claim": {"scope": "all-public-direct-orthologues", "p": {"operator": "eq", "value": "0.165"}}},
+    {"figure": "2", "label": "RCA", "locus": "Sobic.005G231500", "identity_status": "explicit_in_manuscript", "printed_claim": {"scope": "all-public-direct-orthologues", "n": 12, "mean": "2.92", "p": {"operator": "eq", "value": "0.0065"}, "figure_p": {"operator": "eq", "value": "0.006"}}},
+    {"figure": "2", "label": "RER4", "locus": "SEVIR.3G264600", "identity_status": "explicit_in_manuscript", "printed_claim": {"scope": "all-public-direct-orthologues", "p": {"operator": "eq", "value": "0.713"}}, "unresolved": "The additional species-specific RER4 text selection must be recovered from the original saved figure; this replay does not infer filters to obtain its printed values."},
+    {"figure": "2", "label": "RER4", "locus": "SEVIR.5G464900", "identity_status": "explicit_in_manuscript", "printed_claim": {"scope": "all-public-direct-orthologues", "p": {"operator": "eq", "value": "0.009"}}, "unresolved": "The additional species-specific RER4 text selection must be recovered from the original saved figure; this replay does not infer filters to obtain its printed values."},
+    {"figure": "2", "label": "LCAA", "locus": "SEVIR.9G420000", "identity_status": "explicit_in_manuscript", "printed_claim": {"scope": "all-public-direct-orthologues", "p": {"operator": "eq", "value": "0.224"}}, "unresolved": "The additional species-specific LCAA text selection must be recovered from the original saved figure; this replay does not infer filters to obtain its printed values."},
+    {"figure": "2", "label": "CRD1", "locus": "SEVIR.5G037900", "identity_status": "explicit_in_manuscript", "printed_claim": {"scope": "all-public-direct-orthologues", "n": 13, "mean": "0.88", "p": {"operator": "eq", "value": "0.040"}}},
+    {"figure": "2", "label": "PHT2;1", "locus": "SEVIR.1G220000", "identity_status": "explicit_in_manuscript", "printed_claim": {"scope": "all-public-direct-orthologues", "n": 10, "mean": "3.26", "p": {"operator": "lt", "value": "0.001"}}},
+    {"figure": "2", "label": "VIH", "locus": "SEVIR.9G133900", "identity_status": "explicit_in_manuscript", "printed_claim": {"scope": "all-public-direct-orthologues", "n": 9, "mean": "4.07", "p": {"operator": "lt", "value": "0.001"}}},
+    {"figure": "2", "label": "SUT1", "locus": "Zm00001d027854", "identity_status": "explicit_in_manuscript", "printed_claim": {"scope": "all-public-direct-orthologues", "n": 10, "mean": "3.30", "p": {"operator": "lt", "value": "0.001"}}}
+  ],
+  "limitations": [
+    "This is an explicit all-public/direct-orthologue calculation. Agreement with a few printed summaries does not authenticate every original figure selection.",
+    "Printed-value checks establish numerical consistency only. They do not establish biological replication, independence of datasets or correctness of scientific interpretation.",
+    "The original saved selections and species-specific RER4/LCAA text selectors remain host tasks. No filters may be inferred solely to match the manuscript."
+  ]
+}

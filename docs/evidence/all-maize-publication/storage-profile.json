@@ -1,0 +1,99 @@
+{
+  "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+  "schema": "wimp_annotations_8022_weissmann_07",
+  "tables": [
+    {
+      "table": "ann_edge",
+      "data": 5013504,
+      "indexes": 0,
+      "free": 2621440,
+      "filesystem_bytes": 9437184,
+      "allocated_bytes": 9437184
+    },
+    {
+      "table": "ann_gene",
+      "data": 7610368,
+      "indexes": 1843200,
+      "free": 2097152,
+      "filesystem_bytes": 13631488,
+      "allocated_bytes": 13631488
+    },
+    {
+      "table": "ann_link",
+      "data": 28631040,
+      "indexes": 18128896,
+      "free": 5242880,
+      "filesystem_bytes": 54525952,
+      "allocated_bytes": 54525952
+    },
+    {
+      "table": "ann_term",
+      "data": 26148864,
+      "indexes": 12533760,
+      "free": 1572864,
+      "filesystem_bytes": 41943040,
+      "allocated_bytes": 41943040
+    },
+    {
+      "table": "ann_word",
+      "data": 9207808,
+      "indexes": 0,
+      "free": 2621440,
+      "filesystem_bytes": 13631488,
+      "allocated_bytes": 13631488
+    },
+    {
+      "table": "wimp_gene_search",
+      "data": 9072640,
+      "indexes": 2367488,
+      "free": 1310720,
+      "filesystem_bytes": 13631488,
+      "allocated_bytes": 13631488
+    },
+    {
+      "table": "wimp_maize_v4_v5",
+      "data": 1843200,
+      "indexes": 1843200,
+      "free": 2621440,
+      "filesystem_bytes": 8388608,
+      "allocated_bytes": 8388608
+    },
+    {
+      "table": "wimp_maize_v5_models",
+      "data": 1843200,
+      "indexes": 0,
+      "free": 2621440,
+      "filesystem_bytes": 6291456,
+      "allocated_bytes": 6291456
+    },
+    {
+      "table": "wimp_maize_v5_terms",
+      "data": 3432448,
+      "indexes": 0,
+      "free": 2097152,
+      "filesystem_bytes": 7340032,
+      "allocated_bytes": 7340032
+    },
+    {
+      "table": "wimp_observation_support",
+      "data": 507904,
+      "indexes": 0,
+      "free": 5242880,
+      "filesystem_bytes": 9437184,
+      "allocated_bytes": 9437184
+    },
+    {
+      "table": "wimp_release",
+      "data": 16384,
+      "indexes": 0,
+      "free": 0,
+      "filesystem_bytes": 163840,
+      "allocated_bytes": 163840
+    }
+  ],
+  "data_and_indexes_bytes": 130043904,
+  "data_indexes_free_bytes": 158093312,
+  "database_filesystem_allocated_bytes": 178421760,
+  "largest_table_filesystem_allocated_bytes": 54525952,
+  "within_documented_hosting_bounds": true
+}

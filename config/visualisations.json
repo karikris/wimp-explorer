@@ -1,0 +1,38 @@
+[
+  {
+    "id": "dots",
+    "label": "log₂(BS/M)",
+    "views": [
+      "direct_M_BS"
+    ],
+    "tab_title": "Dot plot",
+    "tab_hint": "log₂ (BS/M)"
+  },
+  {
+    "id": "heatmap",
+    "label": "log₂(BS/M) heatmap",
+    "views": [
+      "direct_M_BS"
+    ],
+    "tab_title": "Heatmap",
+    "tab_hint": "log₂ (BS/M)"
+  },
+  {
+    "id": "abundance_dots",
+    "label": "Cell-type abundances",
+    "views": [
+      "direct_M_BS"
+    ],
+    "tab_title": "Abundances",
+    "tab_hint": "M and BS"
+  },
+  {
+    "id": "homologs",
+    "label": "Homologs",
+    "views": [
+      "direct_M_BS"
+    ],
+    "tab_title": "Homologs",
+    "tab_hint": "Tree & alignment"
+  }
+]

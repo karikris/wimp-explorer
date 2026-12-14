@@ -1,0 +1,108 @@
+{
+  "species": {
+    "Zm": "Maize",
+    "Sb": "Sorghum",
+    "Sv": "Setaria viridis"
+  },
+  "speciesCatalog": {
+    "Zm": {
+      "scientificName": "Zea mays",
+      "assembly": "B73_v4",
+      "cssClass": "maize",
+      "legendGlyph": "●",
+      "legendLabel": "Maize",
+      "legendItalic": false
+    },
+    "Sb": {
+      "scientificName": "Sorghum bicolor",
+      "assembly": "NCBIv3",
+      "cssClass": "sorghum",
+      "legendGlyph": "■",
+      "legendLabel": "Sorghum",
+      "legendItalic": false
+    },
+    "Sv": {
+      "scientificName": "Setaria viridis",
+      "assembly": "v2.0",
+      "cssClass": "setaria",
+      "legendGlyph": "▲",
+      "legendLabel": "Setaria",
+      "legendItalic": true
+    }
+  },
+  "statistics": {
+    "borba_": {
+      "method": "DESeq2 adjusted p",
+      "field": "q",
+      "cutoff": 0.01,
+      "rule": "adjusted p < 0.01",
+      "missing": "Absent from the study’s significant-only list (DESeq2 adjusted p < 0.01)",
+      "detail": "DESeq2 adjusted p result not reported · absent from the study’s significant-only list (adjusted p < 0.01)"
+    },
+    "nix2026_ribaq_": {
+      "method": "Paired moderated t-test, Storey q",
+      "field": "q",
+      "cutoff": 0.05,
+      "rule": "q ≤ 0.05",
+      "inclusive": true,
+      "missing": "No paired significance test reported for this effect"
+    },
+    "calace": {
+      "method": "Perseus p",
+      "field": "p",
+      "cutoff": 0.05,
+      "rule": "p < 0.05 and |log₂ (BS/M)| ≥ 1"
+    },
+    "john": {
+      "method": "edgeR FDR",
+      "field": "q",
+      "cutoff": 0.05,
+      "rule": "FDR < 0.05"
+    },
+    "tausta_": {
+      "method": "edgeR FDR",
+      "field": "q",
+      "cutoff": 0.05,
+      "rule": "FDR < 0.05"
+    },
+    "manandhar": {
+      "method": "t-test p",
+      "field": "p",
+      "cutoff": 0.05,
+      "rule": "p < 0.05"
+    },
+    "doring": {
+      "method": "q",
+      "field": "q",
+      "cutoff": 0.01,
+      "rule": "q < 0.01"
+    },
+    "chote_": {
+      "method": "DESeq2 FDR",
+      "field": "q",
+      "cutoff": 0.05,
+      "rule": "FDR < 0.05"
+    },
+    "bez": {
+      "method": "Marker FDR",
+      "field": "q",
+      "cutoff": 0.05,
+      "rule": "FDR < 0.05"
+    }
+  },
+  "studyDisplay": {
+    "bez": {
+      "markerTestsOnly": true
+    },
+    "denton": {
+      "test": "slice_count",
+      "uncertainty": "Dispersion across five gradient slices (SD/√5)."
+    },
+    "calace": {
+      "uncertainty": "SE uses available intensities and the nominal divisor √4."
+    },
+    "friso": {
+      "groupPrefix": "Group "
+    }
+  }
+}

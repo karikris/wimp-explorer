@@ -1,0 +1,19 @@
+{
+  "source_commit": "0fe9b7c749cc58048dff7dc885ea3c303ed2111d",
+  "qualification_passed": false,
+  "native_browser_passed": 150,
+  "php_browser_passed": 150,
+  "strict_comparison_error": "Unexpected release in static gene catalogue",
+  "python_normal": {
+    "failed": 9,
+    "passed": 528,
+    "skipped": 1
+  },
+  "python_optimized": "Stopped after the normal run demonstrated the same unsynchronised family annotation payloads; will rerun in full after repair.",
+  "repair_scope": [
+    "Regenerate PHP family metadata from the scientific evolution_groups.parquet.",
+    "Remove the generated historical catalogue before fresh builds.",
+    "Bind the historical PetC feature label to the adopted Friso integer-ID policy."
+  ],
+  "scientific_manifest_changed": false
+}

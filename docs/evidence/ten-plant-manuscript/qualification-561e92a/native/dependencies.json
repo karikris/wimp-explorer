@@ -1,0 +1,98 @@
+[
+  {
+    "name": "annotated-doc",
+    "version": "0.0.7"
+  },
+  {
+    "name": "annotated-types",
+    "version": "0.8.0"
+  },
+  {
+    "name": "anyio",
+    "version": "4.16.0"
+  },
+  {
+    "name": "click",
+    "version": "8.5.1"
+  },
+  {
+    "name": "duckdb",
+    "version": "2.0.1"
+  },
+  {
+    "name": "et-xmlfile",
+    "version": "2.0.0"
+  },
+  {
+    "name": "fastapi",
+    "version": "0.165.2"
+  },
+  {
+    "name": "h11",
+    "version": "0.16.0"
+  },
+  {
+    "name": "idna",
+    "version": "3.21"
+  },
+  {
+    "name": "numpy",
+    "version": "2.5.5"
+  },
+  {
+    "name": "openpyxl",
+    "version": "3.1.5"
+  },
+  {
+    "name": "opentelemetry-api",
+    "version": "1.46.1"
+  },
+  {
+    "name": "pandas",
+    "version": "3.1.2"
+  },
+  {
+    "name": "pyarrow",
+    "version": "26.0.1"
+  },
+  {
+    "name": "pydantic",
+    "version": "2.14.4"
+  },
+  {
+    "name": "pydantic-core",
+    "version": "2.50.5"
+  },
+  {
+    "name": "python-dateutil",
+    "version": "4.0.0"
+  },
+  {
+    "name": "starlette",
+    "version": "1.10.0"
+  },
+  {
+    "name": "typing-extensions",
+    "version": "4.16.0"
+  },
+  {
+    "name": "typing-inspection",
+    "version": "0.4.5"
+  },
+  {
+    "name": "tzdata",
+    "version": "2026.6"
+  },
+  {
+    "name": "uvicorn",
+    "version": "0.56.0"
+  },
+  {
+    "name": "wimp",
+    "version": "0.1.0"
+  },
+  {
+    "name": "xlrd",
+    "version": "2.0.2"
+  }
+]

@@ -1,0 +1,220 @@
+{
+  "files": {
+    "summary.json": {
+      "artifact_path": "summary.json",
+      "bytes": 7761,
+      "sha256": "b6b10238806de20e7efd958593b7d9a8f1735a2c00155d7b5c03a718b690a09e"
+    },
+    "initial-identities.json": {
+      "artifact_path": "initial-identities.json",
+      "bytes": 1806,
+      "sha256": "f424db988f16a4c9b1124aa5de8b53d37701ab4528151c226939ca1070b47526"
+    },
+    "delivery-inputs.json": {
+      "artifact_path": "delivery-inputs.json",
+      "bytes": 2270,
+      "sha256": "1f91cc2fd53062327f1aeeb691514bf211b4fc8fc89f475db3aeb281091123af"
+    },
+    "restore.json": {
+      "artifact_path": "restore.json",
+      "bytes": 138246,
+      "sha256": "3d845d0362fd652eb09068bb95afe0895114df4707c9443ebf507e63825feb77"
+    },
+    "backend-comparison.json": {
+      "artifact_path": "backend-comparison.json",
+      "bytes": 5274,
+      "sha256": "efea01b4cf79c18c302342800a944f28007379399f40260a5859964d37d544aa"
+    },
+    "landing-comparison.json": {
+      "artifact_path": "landing-comparison.json",
+      "bytes": 551,
+      "sha256": "afd341ad9b97f75fd7076c92199d3bf56d7544680002fdb5d5a3e92638d5e9d3"
+    },
+    "scientific-api.json": {
+      "artifact_path": "scientific-api.json",
+      "bytes": 3105,
+      "sha256": "12c0379275df2a1556457cd5acdf477f4b29e34046fd5d12981f2563dd40ae22"
+    },
+    "independent-replays.json": {
+      "artifact_path": "independent-replays.json",
+      "bytes": 4051,
+      "sha256": "584a406a43fa89403cab2c81d74fbf3487cc8faaccf4fdd203e3f67f20424507"
+    },
+    "panel-files-verification.log": {
+      "artifact_path": "panel-files-verification.log",
+      "bytes": 181,
+      "sha256": "531b81d96ddc6cfbdd7f9fd2e408dd756b81b901e0cb8b563ac0eae27b537029"
+    },
+    "native/receipt.json": {
+      "artifact_path": "native/receipt.json",
+      "bytes": 42869,
+      "sha256": "c142e2d04e4812d5b1bef42eee570d401b59a3d732b4d68453842950bbe010cc"
+    },
+    "native/dependencies.json": {
+      "artifact_path": "native/dependencies.json",
+      "bytes": 1377,
+      "sha256": "957423c72fe13b3609884ff25ae26c24ad6c756dcb1383d8e47e882d45a7141b"
+    },
+    "native/browser/inventory.json": {
+      "artifact_path": "native/browser/inventory.json",
+      "bytes": 87326,
+      "sha256": "e0a905c9e40a8bf9f1f2fb3b14cc75424babe0b4705cadce1c05a2668ad27762"
+    },
+    "native/browser/playwright.json": {
+      "artifact_path": "native/browser/playwright.json",
+      "bytes": 244995,
+      "sha256": "65e05685bc3d1daff27cb487e864aa352a620c9e4e0f7b470744ffede2f1209e"
+    },
+    "native/browser/identity.json": {
+      "artifact_path": "native/browser/identity.json",
+      "bytes": 66,
+      "sha256": "23a965336e0119530335d3d45951c3bf51729e011879c97d551460cd729cd91d"
+    },
+    "php/receipt.json": {
+      "artifact_path": "php/receipt.json",
+      "bytes": 9295,
+      "sha256": "9393ad0f4d44790b084ae2af12debc5b0577f0f93cf1072c145970e460ce0ab7"
+    },
+    "php/browser/inventory.json": {
+      "artifact_path": "php/browser/inventory.json",
+      "bytes": 87326,
+      "sha256": "e0a905c9e40a8bf9f1f2fb3b14cc75424babe0b4705cadce1c05a2668ad27762"
+    },
+    "php/browser/playwright.json": {
+      "artifact_path": "php/browser/playwright.json",
+      "bytes": 244883,
+      "sha256": "7c69ef84ebf89802c88044af5a1256323cd8e6dc54a13a137017a2c3f4fe7f22"
+    },
+    "php/browser/identity.json": {
+      "artifact_path": "php/browser/identity.json",
+      "bytes": 66,
+      "sha256": "23a965336e0119530335d3d45951c3bf51729e011879c97d551460cd729cd91d"
+    },
+    "environment/browsers.json": {
+      "artifact_path": "environment/browsers.json",
+      "bytes": 270,
+      "sha256": "d625270c7d181f0492b6d6645605d5296ed360423df649f2a45426bbf35ed851"
+    },
+    "environment/site-resolution/package.json": {
+      "artifact_path": "environment/site-resolution/package.json",
+      "bytes": 691,
+      "sha256": "c03af42be8abe6681fcc43a49f5541f7cb7ebaa9c18969caea6403df6d638da7"
+    },
+    "environment/site-resolution/package-lock.json": {
+      "artifact_path": "environment/site-resolution/package-lock.json",
+      "bytes": 111635,
+      "sha256": "610d4fb4578ca81db839131b3dbe578112ecac4cdbd5c0ed6bd4a5f88fc437be"
+    },
+    "environment/site-resolution/receipt.json": {
+      "artifact_path": "environment/site-resolution/receipt.json",
+      "bytes": 5139,
+      "sha256": "80d241716e64bbb9845bf465cedfbce0b97fb4196ba7a18765d57769de894485"
+    },
+    "environment/php-resolution/package.json": {
+      "artifact_path": "environment/php-resolution/package.json",
+      "bytes": 691,
+      "sha256": "c03af42be8abe6681fcc43a49f5541f7cb7ebaa9c18969caea6403df6d638da7"
+    },
+    "environment/php-resolution/package-lock.json": {
+      "artifact_path": "environment/php-resolution/package-lock.json",
+      "bytes": 111635,
+      "sha256": "610d4fb4578ca81db839131b3dbe578112ecac4cdbd5c0ed6bd4a5f88fc437be"
+    },
+    "environment/php-resolution/receipt.json": {
+      "artifact_path": "environment/php-resolution/receipt.json",
+      "bytes": 5139,
+      "sha256": "80d241716e64bbb9845bf465cedfbce0b97fb4196ba7a18765d57769de894485"
+    },
+    "orchestration-dependencies.json": {
+      "artifact_path": "orchestration-dependencies.json",
+      "bytes": 1419,
+      "sha256": "f3beec6ba2845b664b439c36409bb3bea58d19fad8eb492ba26f7eb84163a72e"
+    },
+    "native-wheelhouse/offline-install.json": {
+      "artifact_path": "native-wheelhouse/offline-install.json",
+      "bytes": 4967,
+      "sha256": "3c6a9dcb927d8886260bbe54f26a150c795aa29121feb27b16d0b2c851893689"
+    },
+    "native-panels/capture.json": {
+      "artifact_path": "native-panels/capture.json",
+      "bytes": 11103,
+      "sha256": "b28fbcdada63ff2351cf3f61625abbbfa3f839e62751e6da2b82f6b65d456f17"
+    },
+    "php-panels/capture.json": {
+      "artifact_path": "php-panels/capture.json",
+      "bytes": 11092,
+      "sha256": "448e1763f19f2d22c1cdccf0a91fe8a1566bce7962f308950cd278b14d4a6391"
+    },
+    "original-panels/capture.json": {
+      "artifact_path": "original-panels/capture.json",
+      "bytes": 11079,
+      "sha256": "be9e5ca36e16068c86160b2a98581124e2fc804e552b2981078aa496b601324c"
+    },
+    "native-figures/render.json": {
+      "artifact_path": "native-figures/render.json",
+      "bytes": 4291,
+      "sha256": "a138b48cf7fd485de0692195d9843622056bd3b61d3c197ae0c2fb896d5505b1"
+    },
+    "php-figures/render.json": {
+      "artifact_path": "php-figures/render.json",
+      "bytes": 4291,
+      "sha256": "90322795f237771778dae207f317b2d272c7b0b93fb01efd915196df61d5558f"
+    },
+    "pytest.log": {
+      "artifact_path": "pytest.log",
+      "bytes": 603,
+      "sha256": "0ccc7ef954fdd239421884831842392117ef7abbf1d9927c4464ed7660abd5d5"
+    },
+    "pytest-optimized.log": {
+      "artifact_path": "pytest-optimized.log",
+      "bytes": 4469,
+      "sha256": "58fd491edaaeedf53e3452d1039041344c30da66c30d7066e25ee2f2963ff68f"
+    },
+    "pr2-final-state.json": {
+      "artifact_path": "pr2-final-state.json",
+      "bytes": 171,
+      "sha256": "d2024288d45717fc0f80b8ac80fd3578de948c190af0ebe41b1283504a8d9927"
+    },
+    "native-figures/john-abundances.svg": {
+      "artifact_path": "native-figures/john-abundances.svg",
+      "bytes": 7087,
+      "sha256": "e29a79d1783293b8b0440a94ab44057c8cf67bb6598d1159970878289a90fa0c"
+    },
+    "native-figures/og0017354.png": {
+      "artifact_path": "native-figures/og0017354.png",
+      "bytes": 80530,
+      "sha256": "e492a5ed05d098f5470b9b8b937dca6bf36fd7ba6d806b1c03503677c9b8f994"
+    },
+    "native-figures/majeran-ndhh.svg": {
+      "artifact_path": "native-figures/majeran-ndhh.svg",
+      "bytes": 5650,
+      "sha256": "94115b18d6fa202cabb7341589ca52cad5e414c136bc2675fb8f82d8ce656068"
+    },
+    "native-figures/petc.svg": {
+      "artifact_path": "native-figures/petc.svg",
+      "bytes": 15806,
+      "sha256": "9aabf227d1b2faced340a23dfea87f4b5f6757b59e98c85db07af11c6d0110b9"
+    },
+    "php-figures/john-abundances.svg": {
+      "artifact_path": "php-figures/john-abundances.svg",
+      "bytes": 7087,
+      "sha256": "e29a79d1783293b8b0440a94ab44057c8cf67bb6598d1159970878289a90fa0c"
+    },
+    "php-figures/og0017354.png": {
+      "artifact_path": "php-figures/og0017354.png",
+      "bytes": 80530,
+      "sha256": "e492a5ed05d098f5470b9b8b937dca6bf36fd7ba6d806b1c03503677c9b8f994"
+    },
+    "php-figures/majeran-ndhh.svg": {
+      "artifact_path": "php-figures/majeran-ndhh.svg",
+      "bytes": 5650,
+      "sha256": "94115b18d6fa202cabb7341589ca52cad5e414c136bc2675fb8f82d8ce656068"
+    },
+    "php-figures/petc.svg": {
+      "artifact_path": "php-figures/petc.svg",
+      "bytes": 15806,
+      "sha256": "9aabf227d1b2faced340a23dfea87f4b5f6757b59e98c85db07af11c6d0110b9"
+    }
+  },
+  "run_json_sha256": "1da642e3a89d2de30b824da453e2b2294255c36be480fb4fd92563de6e1c43eb"
+}

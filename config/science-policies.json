@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "default_policy_id": "publication-2026-12-07",
+  "policies": {
+    "december-2026-12-02": {
+      "policy_id": "december-2026-12-02",
+      "lineage": "december-expression",
+      "description": "Historical December 2 expression release (2026-12-02-expression-deed24c3046dd8c8): retains Tausta Section 14 zero/FDR=1 rows, raw Friso *.0 IDs, legacy Borba sign_flipped=False, no Phase 5 AF/AY/EF crosswalk additions, and frozen historical manifest bytes.",
+      "tausta_section14_unresolved": "include",
+      "friso_numeric_ids": "raw_decimal",
+      "borba_sign_flipped_flag": "legacy_false",
+      "maize_af_ay_ef_crosswalk": false,
+      "calace_q_rescalings": "five_documented_wimp_q_value_rescalings",
+      "emit_bare_friso_numeric_aliases": true,
+      "exclude_archived_only_aliases": false,
+      "stamp_manifest": false
+    },
+    "weissmann-2026-12-04": {
+      "policy_id": "weissmann-2026-12-04",
+      "lineage": "weissmann-annotation",
+      "description": "Historical Weissmann-07 annotation parent (2026-12-04-annotation-weissmann-07): preserves December 2 expression tables verbatim alongside annotation index v3 and plot-label catalogue without mutating frozen manifest bytes.",
+      "tausta_section14_unresolved": "include",
+      "friso_numeric_ids": "raw_decimal",
+      "borba_sign_flipped_flag": "legacy_false",
+      "maize_af_ay_ef_crosswalk": false,
+      "calace_q_rescalings": "five_documented_wimp_q_value_rescalings",
+      "emit_bare_friso_numeric_aliases": true,
+      "exclude_archived_only_aliases": false,
+      "stamp_manifest": false
+    },
+    "phase5-reconciliation": {
+      "policy_id": "phase5-reconciliation",
+      "lineage": "phase5-reconciliation",
+      "description": "Distinct Phase 5 reconciliation lineage under all_maize scope (nine audited maize RNA datasets): adds 107 exact B73 v3 AF/AY/EF crosswalk mappings (39 public + 68 archived, method=assembly_crosswalk), excludes the 23 unresolved Tausta Section 14 fits, marks Borba sign_flipped=True, and retains raw Friso *.0 feature IDs.",
+      "tausta_section14_unresolved": "exclude",
+      "friso_numeric_ids": "raw_decimal",
+      "borba_sign_flipped_flag": "explicit_true",
+      "maize_af_ay_ef_crosswalk": true,
+      "maize_af_ay_ef_crosswalk_scope": "all_maize",
+      "maize_af_ay_ef_crosswalk_datasets": [
+        "borba_10h",
+        "borba_6h",
+        "chang_d",
+        "chang_j",
+        "denton",
+        "li",
+        "tausta_m1cm",
+        "tausta_p4cm",
+        "tausta_p9cm"
+      ],
+      "af_ay_ef_link_method": "assembly_crosswalk",
+      "calace_q_rescalings": "five_documented_wimp_q_value_rescalings",
+      "emit_bare_friso_numeric_aliases": true,
+      "exclude_archived_only_aliases": false,
+      "stamp_manifest": true
+    },
+    "sprint1-2026-12-07": {
+      "policy_id": "sprint1-2026-12-07",
+      "lineage": "sprint1-child",
+      "description": "Sprint 1 candidate child (2026-12-07-weissmann-07-sprint1-r2) derived from Weissmann-07: excludes 23 Tausta Section 14 unresolved rows (scientific adoption tracked in SCIENTIFIC_DECISION_REGISTER.md), normalises 131 Friso *.0 IDs to integer strings, marks Borba sign_flipped=True, omits Phase 5 AF/AY/EF additions, and applies scoped alias hygiene.",
+      "tausta_section14_unresolved": "exclude",
+      "friso_numeric_ids": "normalized_integer",
+      "borba_sign_flipped_flag": "explicit_true",
+      "maize_af_ay_ef_crosswalk": false,
+      "calace_q_rescalings": "five_documented_wimp_q_value_rescalings",
+      "emit_bare_friso_numeric_aliases": false,
+      "exclude_archived_only_aliases": true,
+      "stamp_manifest": true
+    },
+    "publication-2026-12-07": {
+      "policy_id": "publication-2026-12-07",
+      "lineage": "publication-candidate",
+      "description": "Current full fresh-build scientific policy under all_maize scope (nine audited maize RNA datasets): excludes 23 Tausta Section 14 unresolved rows, normalises 131 Friso *.0 IDs, marks Borba sign_flipped=True, applies exact B73 v3 AF/AY/EF crosswalks (107 links: 39 public + 68 archived, method=assembly_crosswalk), retains five documented WIMP q-value rescalings, and enforces scoped alias hygiene.",
+      "tausta_section14_unresolved": "exclude",
+      "friso_numeric_ids": "normalized_integer",
+      "borba_sign_flipped_flag": "explicit_true",
+      "maize_af_ay_ef_crosswalk": true,
+      "maize_af_ay_ef_crosswalk_scope": "all_maize",
+      "maize_af_ay_ef_crosswalk_datasets": [
+        "borba_10h",
+        "borba_6h",
+        "chang_d",
+        "chang_j",
+        "denton",
+        "li",
+        "tausta_m1cm",
+        "tausta_p4cm",
+        "tausta_p9cm"
+      ],
+      "af_ay_ef_link_method": "assembly_crosswalk",
+      "calace_q_rescalings": "five_documented_wimp_q_value_rescalings",
+      "emit_bare_friso_numeric_aliases": false,
+      "exclude_archived_only_aliases": true,
+      "stamp_manifest": true
+    }
+  }
+}

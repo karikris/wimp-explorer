@@ -1,0 +1,22 @@
+{
+  "rows": {
+    "preferred": {"feature_id":"NP_043093","gene_ids":["ZemaCp092"],"effect":1.46},
+    "alternative": {"feature_id":"TC294644","gene_ids":["ZemaCp092"],"effect":1.43,"m":310},
+    "no-abundance": {"feature_id":"alternative","gene_ids":["ZemaCp092"],"effect":-5},
+    "other": {"feature_id":"NP_043093","gene_ids":["other-locus"],"effect":7},
+    "shared": {"feature_id":"shared","gene_ids":["ZemaCp092","other-locus"],"effect":3},
+    "preferred-copy": {"feature_id":"NP_043093","gene_ids":["ZemaCp092"],"effect":9},
+    "ineligible": {"feature_id":"NP_043093","gene_ids":["ZemaCp092"],"effect":4,"summary_eligible":false},
+    "missing": {"feature_id":"NP_043093","gene_ids":["ZemaCp092"],"effect":1,"status":"missing"}
+  },
+  "cases": [
+    {"rows":["alternative","preferred"],"expected":["preferred"]},
+    {"rows":["other","preferred","alternative","shared"],"expected":["other","preferred","shared"]},
+    {"rows":["alternative","no-abundance","other"],"expected":["alternative","no-abundance","other"]},
+    {"rows":["no-abundance","other"],"expected":["other"]},
+    {"rows":["no-abundance"],"expected":[]},
+    {"rows":["ineligible","missing","no-abundance"],"expected":[]},
+    {"rows":["preferred-copy","preferred","shared","shared"],"expected":["preferred","shared"]},
+    {"rows":["other"],"expected":["other"]}
+  ]
+}

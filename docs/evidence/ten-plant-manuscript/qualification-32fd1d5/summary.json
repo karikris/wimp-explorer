@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "finished_utc": "2026-12-08T12:11:07.302279+00:00",
+  "candidate_commit": "32fd1d575721d0468e4bfa4bb452fe4d83034987",
+  "clean_checkout": true,
+  "release_id": "2026-12-07-ten-plant-cleanup",
+  "manifest_sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3",
+  "passed": true,
+  "panel_deposit": {
+    "verified_files": 31,
+    "verified_scientific_inputs": 17,
+    "passed": true
+  },
+  "native_browser": {
+    "commit": "32fd1d575721d0468e4bfa4bb452fe4d83034987",
+    "target": "prepared",
+    "selected": 149,
+    "expected_matrix_executions": 150,
+    "passed": 150,
+    "skipped": 0,
+    "failed": 0,
+    "flaky": 0,
+    "release_id": "2026-12-07-ten-plant-cleanup"
+  },
+  "php_browser": {
+    "commit": "32fd1d575721d0468e4bfa4bb452fe4d83034987",
+    "target": "prepared",
+    "selected": 149,
+    "expected_matrix_executions": 150,
+    "passed": 150,
+    "skipped": 0,
+    "failed": 0,
+    "flaky": 0,
+    "release_id": "2026-12-07-ten-plant-cleanup"
+  },
+  "restore": {
+    "passed": true,
+    "reconciliation": {
+      "observations": 344746,
+      "blocks": 1379,
+      "links": 329082,
+      "prepared_loci": 118932,
+      "prepared_locations": 918549
+    },
+    "byte_identical_recovery_responses": 117,
+    "php_version": "8.5.4",
+    "database_version": "11.8.6-MariaDB-5ubuntu0.1 from Ubuntu"
+  },
+  "strict_landing": {
+    "native_bundle": "landing-332e1b1846561780.json.gz",
+    "php_bundle": "landing-0849e8d6713f3eef.json.gz",
+    "release_id": "2026-12-07-ten-plant-cleanup",
+    "same_metadata_and_query": true
+  },
+  "strict_backend_comparison_passed": true,
+  "independent_scientific_api_passed": true,
+  "independent_replays": {
+    "scientific-api": {
+      "exit_code": 0,
+      "elapsed_seconds": 17.308981895446777
+    },
+    "native-panels": {
+      "exit_code": 0,
+      "elapsed_seconds": 1.9085228443145752
+    },
+    "native-figures": {
+      "exit_code": 0,
+      "elapsed_seconds": 4.6951141357421875
+    },
+    "php-panels": {
+      "exit_code": 0,
+      "elapsed_seconds": 0.7602584362030029
+    },
+    "php-figures": {
+      "exit_code": 0,
+      "elapsed_seconds": 1.9119818210601807
+    }
+  },
+  "unit_tests": {
+    "normal": {
+      "passed": 418,
+      "skipped": 84,
+      "failed": 0
+    },
+    "optimized": {
+      "passed": 418,
+      "skipped": 84,
+      "failed": 0,
+      "warnings": 1
+    },
+    "skip_details": "pytest-optimized.log"
+  },
+  "environments": {
+    "orchestration": "orchestration-dependencies.json",
+    "native": "native/dependencies.json",
+    "site_npm": "environment/site-resolution/package-lock.json",
+    "php_npm": "environment/php-resolution/package-lock.json",
+    "browsers": "environment/browsers.json",
+    "offline_install": "native-wheelhouse/offline-install.json"
+  },
+  "figure_identity": {
+    "native-figures": {
+      "passed": true,
+      "files": {
+        "petc.svg": {
+          "bytes": 15806,
+          "sha256": "9aabf227d1b2faced340a23dfea87f4b5f6757b59e98c85db07af11c6d0110b9",
+          "matches_original_bytes": true
+        },
+        "john-abundances.svg": {
+          "bytes": 7087,
+          "sha256": "e29a79d1783293b8b0440a94ab44057c8cf67bb6598d1159970878289a90fa0c",
+          "matches_original_bytes": true
+        },
+        "majeran-ndhh.svg": {
+          "bytes": 5650,
+          "sha256": "94115b18d6fa202cabb7341589ca52cad5e414c136bc2675fb8f82d8ce656068",
+          "matches_original_bytes": true
+        },
+        "og0017354.png": {
+          "bytes": 80530,
+          "sha256": "e492a5ed05d098f5470b9b8b937dca6bf36fd7ba6d806b1c03503677c9b8f994",
+          "matches_original_bytes": false
+        }
+      }
+    },
+    "php-figures": {
+      "passed": true,
+      "files": {
+        "petc.svg": {
+          "bytes": 15806,
+          "sha256": "9aabf227d1b2faced340a23dfea87f4b5f6757b59e98c85db07af11c6d0110b9",
+          "matches_original_bytes": true
+        },
+        "john-abundances.svg": {
+          "bytes": 7087,
+          "sha256": "e29a79d1783293b8b0440a94ab44057c8cf67bb6598d1159970878289a90fa0c",
+          "matches_original_bytes": true
+        },
+        "majeran-ndhh.svg": {
+          "bytes": 5650,
+          "sha256": "94115b18d6fa202cabb7341589ca52cad5e414c136bc2675fb8f82d8ce656068",
+          "matches_original_bytes": true
+        },
+        "og0017354.png": {
+          "bytes": 80530,
+          "sha256": "e492a5ed05d098f5470b9b8b937dca6bf36fd7ba6d806b1c03503677c9b8f994",
+          "matches_original_bytes": false
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Both fresh alignment PNGs are identical to each other and pass locus, anchor and viewport checks. They differ from the historical PNG bytes.",
+    "MySQL 8.4 parity was skipped because a dedicated service was unavailable. The prepared PHP qualification used isolated MariaDB 11.8.6.",
+    "The relocated R scripts and workbook are separate working-tree documentation changes. Qualification covers clean commit 32fd1d575721d0468e4bfa4bb452fe4d83034987."
+  ],
+  "historical_failure_record": "historical/reported-failures.json",
+  "artifacts": {
+    "science.tar.gz": {
+      "bytes": 138672941,
+      "sha256": "102b43b5fb1d7c82317e5f78126e8e30095b0f6220cda403099af69f046afff8"
+    },
+    "serving.tar.gz": {
+      "bytes": 26713599,
+      "sha256": "24c315b063ec17526e1ca7c8b7664b335678b8f708d7f7298c9020607d225a8f"
+    },
+    "dist/wimp-0.1.0-py3-none-any.whl": {
+      "bytes": 186797,
+      "sha256": "83b8dd8765f0376e88ea928df73b12fe36680435ccacc8678399350021b4c8a6"
+    },
+    "native/receipt.json": {
+      "bytes": 42869,
+      "sha256": "c142e2d04e4812d5b1bef42eee570d401b59a3d732b4d68453842950bbe010cc"
+    },
+    "php/receipt.json": {
+      "bytes": 9295,
+      "sha256": "9393ad0f4d44790b084ae2af12debc5b0577f0f93cf1072c145970e460ce0ab7"
+    },
+    "restore.json": {
+      "bytes": 138246,
+      "sha256": "3d845d0362fd652eb09068bb95afe0895114df4707c9443ebf507e63825feb77"
+    },
+    "landing-comparison.json": {
+      "bytes": 551,
+      "sha256": "afd341ad9b97f75fd7076c92199d3bf56d7544680002fdb5d5a3e92638d5e9d3"
+    },
+    "backend-comparison.json": {
+      "bytes": 5274,
+      "sha256": "efea01b4cf79c18c302342800a944f28007379399f40260a5859964d37d544aa"
+    },
+    "scientific-api.json": {
+      "bytes": 3105,
+      "sha256": "12c0379275df2a1556457cd5acdf477f4b29e34046fd5d12981f2563dd40ae22"
+    },
+    "independent-replays.json": {
+      "bytes": 4051,
+      "sha256": "584a406a43fa89403cab2c81d74fbf3487cc8faaccf4fdd203e3f67f20424507"
+    },
+    "native-wheelhouse/offline-install.json": {
+      "bytes": 4967,
+      "sha256": "3c6a9dcb927d8886260bbe54f26a150c795aa29121feb27b16d0b2c851893689"
+    },
+    "resolved-node-modules.tar.gz": {
+      "bytes": 123363993,
+      "sha256": "3e0449e90ec0154433ea89e58e9c05da1a518179ff06e1dcb5969a28672f1a5d"
+    },
+    "historical/reported-failures.json": {
+      "bytes": 781,
+      "sha256": "96cc377bd26a8bde7bce9012bf4e721e5a8a38d8a9359a4db56e89828b612ba5"
+    },
+    "native-panels/capture.json": {
+      "bytes": 11103,
+      "sha256": "b28fbcdada63ff2351cf3f61625abbbfa3f839e62751e6da2b82f6b65d456f17"
+    },
+    "php-panels/capture.json": {
+      "bytes": 11092,
+      "sha256": "448e1763f19f2d22c1cdccf0a91fe8a1566bce7962f308950cd278b14d4a6391"
+    },
+    "native-figures/render.json": {
+      "bytes": 4291,
+      "sha256": "a138b48cf7fd485de0692195d9843622056bd3b61d3c197ae0c2fb896d5505b1"
+    },
+    "php-figures/render.json": {
+      "bytes": 4291,
+      "sha256": "90322795f237771778dae207f317b2d272c7b0b93fb01efd915196df61d5558f"
+    }
+  },
+  "pr2": {
+    "number": 2,
+    "state": "open",
+    "merged": false,
+    "head": "32fd1d575721d0468e4bfa4bb452fe4d83034987",
+    "url": "https://github.com/karikris/wimp-explorer/pull/2"
+  }
+}

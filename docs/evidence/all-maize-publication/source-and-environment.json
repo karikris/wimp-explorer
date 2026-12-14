@@ -1,0 +1,9 @@
+{
+  "base_commit": "ef7bb94b01f6a33a563dd87e24d50daa563229ff",
+  "qualified_commit": "9b5e5805f2fd92b4a495605683314b81bb9cfe23",
+  "frontend_source_unchanged": true,
+  "complete_web_tree": "68e62b326376d328b75b35fbd53c6c5d1deb1d10",
+  "base_web_tree": "68e62b326376d328b75b35fbd53c6c5d1deb1d10",
+  "python": "3.14.5 (main, Jun  2 2026, 22:25:17) [Clang 22.1.3 ]",
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43"
+}

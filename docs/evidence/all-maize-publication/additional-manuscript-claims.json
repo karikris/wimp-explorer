@@ -1,0 +1,112 @@
+{
+  "readers": {
+    "native": {
+      "rca_doring": [
+        {
+          "dataset_id": "doring",
+          "observation_id": "doring:21036",
+          "effect": -4.3
+        }
+      ],
+      "sut_single_cell": [
+        {
+          "dataset_id": "bez",
+          "observation_id": "bez:Zm00001d027854",
+          "effect": 0.2022748338316292
+        }
+      ],
+      "crd1_protein_dataset_means": {
+        "calace": 3.4050391515096,
+        "friso": 2.7229639923114766,
+        "nix2026_ribaq_hl": 0.6421701464293802,
+        "nix2026_ribaq_ml": 0.766387364849801
+      },
+      "lcaa_protein_observations": [
+        {
+          "dataset_id": "calace",
+          "observation_id": "calace:624",
+          "effect": 2.27481937408447,
+          "contributes_to_summary": true
+        },
+        {
+          "dataset_id": "friso",
+          "observation_id": "friso:277",
+          "effect": 0.1587457245524687,
+          "contributes_to_summary": true
+        },
+        {
+          "dataset_id": "nix2026_ribaq_hl",
+          "observation_id": "nix2026_ribaq_hl:38f6f490327d02599f6c074a",
+          "effect": 0.4083701323851336,
+          "contributes_to_summary": true
+        },
+        {
+          "dataset_id": "nix2026_ribaq_ml",
+          "observation_id": "nix2026_ribaq_ml:38f6f490327d02599f6c074a",
+          "effect": 1.214782694707268,
+          "contributes_to_summary": true
+        }
+      ],
+      "checks": {
+        "rca_doring_minus_4_3": true,
+        "sut_single_cell_0_20": true,
+        "crd1_proteomics_range": true
+      }
+    },
+    "php": {
+      "rca_doring": [
+        {
+          "dataset_id": "doring",
+          "observation_id": "doring:21036",
+          "effect": -4.3
+        }
+      ],
+      "sut_single_cell": [
+        {
+          "dataset_id": "bez",
+          "observation_id": "bez:Zm00001d027854",
+          "effect": 0.2022748338316292
+        }
+      ],
+      "crd1_protein_dataset_means": {
+        "calace": 3.4050391515096,
+        "friso": 2.7229639923114766,
+        "nix2026_ribaq_hl": 0.6421701464293802,
+        "nix2026_ribaq_ml": 0.766387364849801
+      },
+      "lcaa_protein_observations": [
+        {
+          "dataset_id": "calace",
+          "observation_id": "calace:624",
+          "effect": 2.27481937408447,
+          "contributes_to_summary": true
+        },
+        {
+          "dataset_id": "friso",
+          "observation_id": "friso:277",
+          "effect": 0.1587457245524687,
+          "contributes_to_summary": true
+        },
+        {
+          "dataset_id": "nix2026_ribaq_hl",
+          "observation_id": "nix2026_ribaq_hl:38f6f490327d02599f6c074a",
+          "effect": 0.4083701323851336,
+          "contributes_to_summary": true
+        },
+        {
+          "dataset_id": "nix2026_ribaq_ml",
+          "observation_id": "nix2026_ribaq_ml:38f6f490327d02599f6c074a",
+          "effect": 1.214782694707268,
+          "contributes_to_summary": true
+        }
+      ],
+      "checks": {
+        "rca_doring_minus_4_3": true,
+        "sut_single_cell_0_20": true,
+        "crd1_proteomics_range": true
+      }
+    }
+  },
+  "readers_match": true,
+  "all_explicit_checks_match": true
+}

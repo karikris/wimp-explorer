@@ -1,0 +1,130 @@
+{
+  "release_id": "2026-12-07-ten-plant-cleanup",
+  "science_manifest_sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3",
+  "contributor_ids": {
+    "identifier": "PEPC1",
+    "contributors": [
+      "bez:Zm00001d046170",
+      "borba_10h:13872",
+      "chote_ribo:37117",
+      "chote_rna:37117",
+      "denton:13873",
+      "tausta_p9cm:13873"
+    ],
+    "mean": -3.197922622659378
+  },
+  "reversed_friso_locus_order": {
+    "observation_id": "friso:456",
+    "feature_id": "97.0",
+    "gene_ids": [
+      "Zm00001d031850",
+      "Zm00001d049883"
+    ]
+  },
+  "five_documented_wimp_q_value_rescalings": {
+    "checked_count": 5,
+    "rows": [
+      {
+        "observation_id": "calace:763",
+        "feature_id": "Sevir.1G068400",
+        "accession": "A0A4U6W5Q6",
+        "raw_q": 2,
+        "rescaled_q": 0.002
+      },
+      {
+        "observation_id": "calace:934",
+        "feature_id": "Sevir.1G202400",
+        "accession": "A0A4U6WDF7",
+        "raw_q": 8,
+        "rescaled_q": 0.008
+      },
+      {
+        "observation_id": "calace:782",
+        "feature_id": "Sevir.2G059700",
+        "accession": "A0A4V6DAU8",
+        "raw_q": 952,
+        "rescaled_q": 0.952
+      },
+      {
+        "observation_id": "calace:1159",
+        "feature_id": "Sevir.2G375800",
+        "accession": "A0A4U6W1W4",
+        "raw_q": 105,
+        "rescaled_q": 0.105
+      },
+      {
+        "observation_id": "calace:340",
+        "feature_id": "Sevir.7G312801",
+        "accession": "A0A4U6U0I2",
+        "raw_q": 76,
+        "rescaled_q": 0.076
+      }
+    ]
+  },
+  "csv_selection_replay": {
+    "header_columns": 40,
+    "data_rows": 6,
+    "replayed": true,
+    "selection": {
+      "release_id": "2026-12-07-ten-plant-cleanup",
+      "selection_revision": "2026-12-05-all-public",
+      "selection_mode": "default",
+      "datasets": [
+        "bez",
+        "borba_10h",
+        "calace",
+        "chote_ribo",
+        "chote_rna",
+        "denton",
+        "doring",
+        "emms",
+        "friso",
+        "john",
+        "majeran08",
+        "nix2026_ribaq_hl",
+        "nix2026_ribaq_ml",
+        "tausta_p9cm"
+      ]
+    },
+    "source_datasets": [
+      "bez",
+      "borba_10h",
+      "chote_ribo",
+      "chote_rna",
+      "denton",
+      "tausta_p9cm"
+    ]
+  },
+  "csv_explicit_selection_replay": {
+    "header_columns": 40,
+    "data_rows": 1,
+    "replayed": true,
+    "selection": {
+      "release_id": "2026-12-07-ten-plant-cleanup",
+      "selection_revision": "2026-12-05-all-public",
+      "selection_mode": "explicit",
+      "datasets": [
+        "bez"
+      ]
+    },
+    "source_datasets": [
+      "bez"
+    ]
+  },
+  "one_sided_abundance": {
+    "observation_id": "borba_10h:10001",
+    "status": "BS_only",
+    "m": 0.0,
+    "bs": 0.04010386
+  },
+  "nix_exclusions": {
+    "gene_id": "SEVIR.2G003900",
+    "dataset_id": "nix2026_ribaq_ml",
+    "observations_checked": 1
+  },
+  "passed": true,
+  "scope": "scientific-api-replay",
+  "landing_comparison": "not_executed",
+  "native_origin": "http://127.0.0.1:41941",
+  "php_origin": "http://127.0.0.1:38381"
+}

@@ -1,0 +1,22 @@
+/tmp/wimp-gene-catalogue-srsa17qa/2026-12-09-all-maize-pub-v1-reconstructed.bin: 118932 genes, 1,259,370 bytes compressed
+Traceback (most recent call last):
+  File "/home/toffe/github/karikris/wimp-explorer/scripts/compare_qualified_candidate.py", line 166, in <module>
+    main()
+    ~~~~^^
+  File "/home/toffe/github/karikris/wimp-explorer/scripts/compare_qualified_candidate.py", line 157, in main
+    result = compare(args)
+  File "/home/toffe/github/karikris/wimp-explorer/scripts/compare_qualified_candidate.py", line 101, in compare
+    native_bundle, php_bundle = verify_shared_frontend(
+                                ~~~~~~~~~~~~~~~~~~~~~~^
+        web["dist_sha256"], native["frontend_sha256"], native["served_frontend_sha256"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        prepared["public_sha256"], args.native_release,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/toffe/github/karikris/wimp-explorer/scripts/compare_qualified_candidate.py", line 74, in verify_shared_frontend
+    require(catalogues == {name}, "Unexpected release in static gene catalogue")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/toffe/github/karikris/wimp-explorer/scripts/qualify_native_release.py", line 52, in require
+    raise ValueError(message)
+ValueError: Unexpected release in static gene catalogue

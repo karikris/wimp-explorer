@@ -1,0 +1,48 @@
+{
+  "commit": "32fd1d575721d0468e4bfa4bb452fe4d83034987",
+  "release_id": "2026-12-07-ten-plant-cleanup",
+  "manifest_sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3",
+  "clean_checkout": true,
+  "files": {
+    "release/manifest.json": {
+      "bytes": 29234,
+      "sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3"
+    },
+    "artifacts/dist/wimp-0.1.0-py3-none-any.whl": {
+      "bytes": 186797,
+      "sha256": "83b8dd8765f0376e88ea928df73b12fe36680435ccacc8678399350021b4c8a6"
+    },
+    "artifacts/historical/run.json": {
+      "bytes": 16345,
+      "sha256": "ecc77e18fcf1c5ac6ceaaede5179eb66ee444987bbe6485e62d95e5953d367f6"
+    },
+    "artifacts/historical/PANEL-REPRODUCTION.md": {
+      "bytes": 9964,
+      "sha256": "61abe9dfd62e5aed20a729af2ee982b970661ec0e5b01bd06c3a5e225bc4f5a0"
+    },
+    "artifacts/historical/configuration-diff.json": {
+      "bytes": 63,
+      "sha256": "09b8aaff53d9109bd38b89f707fdebd1b9cdd15da0be7cd9c16e2e159f668fb1"
+    },
+    "artifacts/historical/query-diff.json": {
+      "bytes": 76,
+      "sha256": "9e15b2508239e68bdf17e58d334d8fa24fbd471a1ce6d8ff149022733b4cffb8"
+    },
+    "artifacts/historical/paired-science.json": {
+      "bytes": 4927,
+      "sha256": "608e527c18b8b7f3e04d5ce5e34d3312d44b243b2f955a436e051e0a3b59b0f2"
+    },
+    "artifacts/historical/paired.log": {
+      "bytes": 1261,
+      "sha256": "8b11dc0f4fddf8e09feeba205a6bd0605cadf90ce240968d1d4e331d8a472cab"
+    },
+    "artifacts/historical/native.log": {
+      "bytes": 897,
+      "sha256": "f4d7950cd4dd8698108ca7c9caf810522b9df0404f5f198f77ed54da041a2646"
+    },
+    "artifacts/historical/reported-failures.json": {
+      "bytes": 781,
+      "sha256": "96cc377bd26a8bde7bce9012bf4e721e5a8a38d8a9359a4db56e89828b612ba5"
+    }
+  }
+}

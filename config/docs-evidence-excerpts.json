@@ -1,0 +1,48 @@
+{
+  "dataset-transformations": [
+    {"file": "src/wimp/adapters.py", "symbol": "ratio"},
+    {"file": "src/wimp/adapters.py", "symbol": "tausta_tip"},
+    {"file": "src/wimp/validation_sources.py", "first": "elif ds == \"john\":", "until": "else:"},
+    {"file": "src/wimp/validation_sources.py", "symbol": "moments"},
+    {"file": "src/wimp/adapters.py", "symbol": "threshold_significance"},
+    {"file": "src/wimp/adapters.py", "symbol": "adapt_chote"},
+    {"file": "src/wimp/adapters.py", "symbol": "adapt_denton"},
+    {"file": "src/wimp/adapters.py", "symbol": "adapt_borba"},
+    {"file": "src/wimp/adapters.py", "symbol": "adapt_tausta"},
+    {"file": "src/wimp/validation_sources.py", "first": "if key in models:", "until": "add("},
+    {"file": "src/wimp/validation_sources.py", "first": "elif ds == \"doring\":", "until": "elif ds == \"calace\":"},
+    {"file": "src/wimp/adapters.py", "symbol": "adapt_majeran08"},
+    {"file": "src/wimp/adapters.py", "symbol": "adapt_friso"},
+    {"file": "src/wimp/adapters.py", "symbol": "adapt_john"},
+    {"file": "src/wimp/adapters.py", "symbol": "adapt_doring"},
+    {"file": "src/wimp/adapters.py", "symbol": "observation_status"},
+    {"file": "src/wimp/adapters.py", "symbol": "effective_value"},
+    {"file": "src/wimp/adapters.py", "symbol": "CALACE_CORRECTIONS"},
+    {"file": "src/wimp/adapters.py", "symbol": "adapt_calace"},
+    {"file": "src/wimp/nix_workbook.py", "symbol": "mean_se"},
+    {"file": "src/wimp/nix_workbook.py", "first": "tested = c[f\"log2_M_BS_", "until": "for cell in [\"M\", \"BS\"]:"},
+    {"file": "src/wimp/nix_workbook.py", "first": "significance=(\"significant\"", "until": "effect_origin="},
+    {"file": "src/wimp/nix_workbook.py", "first": "summary_eligible=modeled", "until": "observations.append("}
+  ],
+  "statistical-analysis": [
+    {"file": "src/wimp/december-contributors.json", "first": "{"},
+    {"file": "hosting/shared/december-evidence.php", "symbol": "decemberSummary"},
+    {"file": "web/src/scripts/dataset-statistics.ts", "first": "const lanczos =", "until": "export type SourceQ="},
+    {"file": "web/src/scripts/dataset-statistics.ts", "symbol": "decemberDatasetMeans"},
+    {"file": "web/src/scripts/dataset-statistics.ts", "symbol": "testDatasets"},
+    {"file": "web/src/scripts/dataset-statistics.ts", "symbol": "datasetTests"},
+    {"file": "src/wimp/bezrutczyk.py", "symbol": "observation"}
+  ],
+  "gene-identification": [
+    {"file": "scripts/build_annotation_catalogue.py", "first": "ps, ms = pan.get(", "until": "for t in sorted(target_set):"},
+    {"file": "src/wimp/annotation_catalogue.py", "symbol": "NATIVE_PRIORITY"},
+    {"file": "src/wimp/annotation_catalogue.py", "symbol": "NAME_COLUMNS"},
+    {"file": "src/wimp/annotation_catalogue.py", "symbol": "DISPLAY_PRIORITY"},
+    {"file": "src/wimp/annotation_catalogue.py", "symbol": "select_label"},
+    {"file": "scripts/build_annotation_catalogue.py", "first": "pair_file =", "until": "del direct"},
+    {"file": "scripts/build_annotation_catalogue.py", "first": "\"OrthoFinder\": manifest", "until": "\"reference_aliases\":"},
+    {"file": "scripts/build_annotation_catalogue.py", "first": "donors = {}", "until": "wins = defaultdict(Counter)"},
+    {"file": "src/wimp/relationships.py", "symbol": "classify"},
+    {"file": "src/wimp/similar-genes.sql", "first": "WITH reference_hits AS ("}
+  ]
+}

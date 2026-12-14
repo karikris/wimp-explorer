@@ -1,0 +1,91 @@
+{
+  "verified_inputs": 17,
+  "files": [
+    {
+      "path": "Calace et al 2021.xlsx",
+      "sha256": "1e145e801e753a62a7d050aaec46c776868bf747db59a659ef5f8b74f17172d1",
+      "bytes": 2257669
+    },
+    {
+      "path": "Chowtewutmontri 2023.xlsx",
+      "sha256": "0f1988ed72921d841e28c08d24c64348e208c260f4d32a39566af09c5cae30a3",
+      "bytes": 16513403
+    },
+    {
+      "path": "Datasets/Bezrytczyk et al 2021/Bezrutczyk_2021_re-analysis.xlsx",
+      "sha256": "3e104f9ad60c9f2c2591785097b13e8cb44cf17396c50a0a2704e7abb5788a1d",
+      "bytes": 4666049
+    },
+    {
+      "path": "Datasets/Borba et al 2023/Borba et al 2023.xlsx",
+      "sha256": "2b9f53eb649ce48cde78c35a07ddb4d9f69091b77f1c5667d66a6937c525c650",
+      "bytes": 26637768
+    },
+    {
+      "path": "Datasets/Emms et al 2016/Emms et al 2016 .tpmss.tsv",
+      "sha256": "e7d384520d884f9a781d4d2f00694b55606e744774b2df6cb5370000e7b7faa3",
+      "bytes": 1003537
+    },
+    {
+      "path": "Denton 2017.xls",
+      "sha256": "350d47b47dec6f0517387cc6e11a8dee4ca618fc09cdba3a36590b2cc18232f0",
+      "bytes": 196653568
+    },
+    {
+      "path": "Doring et al 2016 Sorghum supplemental.xlsx",
+      "sha256": "0b355fd7911657ccc0a56785573a8281354bc2d7aca551fc4f4996dd186d5223",
+      "bytes": 9862665
+    },
+    {
+      "path": "Frisio et al 2010/152694supplemental_tables-submit.xls",
+      "sha256": "4f4f08dd9fba09b302c50691d68636a5994318e69b7519eef984a33373f219e5",
+      "bytes": 2042880
+    },
+    {
+      "path": "Majeran et al 2008/SupplementalTables1-2-3-4-5-6-7-8-revised.xls",
+      "sha256": "3f88a5d117bdfe0027c234f136011b677da02afe18908ae44a264bddbffd524b",
+      "bytes": 2560000
+    },
+    {
+      "path": "scripts/cache/B73v3_to_B73v4.tsv",
+      "sha256": "c23305f0860e25f63c60bb4417507d6c9000f8a97c81fc0d3ca14d44607869ca",
+      "bytes": 1106551
+    },
+    {
+      "path": "scripts/cache/B73v4_to_B73v3.tsv",
+      "sha256": "348b4af20de19f97bb19e3d0291873a16112b742bee1530caa35ec0abc7b4d1e",
+      "bytes": 1093148
+    },
+    {
+      "path": "thylakoid_scan/work/Sb_genes.tsv",
+      "sha256": "6de48c5edf42b7bff85885d2c5d70474418a5a1f5f8562958abd5af971d5952b",
+      "bytes": 823588
+    },
+    {
+      "path": "thylakoid_scan/work/Sv_genes.tsv",
+      "sha256": "01c1a1e1df219e6f8c7bc9ea62a8a4b2511124e7612327c7a196793c00cfe586",
+      "bytes": 841165
+    },
+    {
+      "path": "thylakoid_scan/work/Zm_genes.tsv",
+      "sha256": "2fa4299bba26d35972748ff625dff4ff5dd8d7922dc34d69b89a97a06fd141d9",
+      "bytes": 2056157
+    },
+    {
+      "path": "nix-workbook/Supplementary_Tables_S1-S17.xlsx",
+      "sha256": "5466c3eec6a47e47b29581fb4ab3808648190c50e90e31e0d9175221fb6474af",
+      "bytes": 3758438
+    },
+    {
+      "path": "relationship-audit/ortholog-pairs.csv",
+      "sha256": "f933d081e6e8d2e69bf6fff7a2c9cac6443947843a89d04bc562f0d8ffa09571",
+      "bytes": 6395175
+    },
+    {
+      "path": "inference/cohort.json",
+      "sha256": "d033092eebad53e1574d707e74509e6e390ac53fa22d79e4709bc40b8840cc2d",
+      "bytes": 3203
+    }
+  ],
+  "redistribution": "Private reproduction archive; retain original study terms."
+}

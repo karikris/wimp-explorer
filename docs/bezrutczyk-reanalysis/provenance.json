@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_archive": {
+    "filename": "Bezrutczyk2021_James_handoff_20261114T051320Z.zip",
+    "sha256": "5fcaa6976afd166fb4b7a800a36f28d09d5814bbc775b0bb2541e84799432a3f"
+  },
+  "files": {
+    "R/common.R": {
+      "archive_member": "Bezrutczyk2021_James_handoff_20261114T051320Z/reproducibility/frozen_code/R/common.R",
+      "bytes": 10784,
+      "sha256": "fb5a7344272c9a566fff23edd63a5de1c132e92104888975d26d5f15c044511d"
+    },
+    "R/stageA.R": {
+      "archive_member": "Bezrutczyk2021_James_handoff_20261114T051320Z/reproducibility/frozen_code/R/stageA.R",
+      "bytes": 9721,
+      "sha256": "1772e8a8957244d8e39cf84d3ba242166cf6ceab9ffac92876036d2fa46a11dd"
+    },
+    "R/stageB.R": {
+      "archive_member": "Bezrutczyk2021_James_handoff_20261114T051320Z/reproducibility/frozen_code/R/stageB.R",
+      "bytes": 5228,
+      "sha256": "78b88d04d8dc602bab2be15f37ed1c09de625721018c78aecd996cc3f8448c8d"
+    },
+    "R/stageC_plots.R": {
+      "archive_member": "Bezrutczyk2021_James_handoff_20261114T051320Z/reproducibility/frozen_code/R/stageC_plots.R",
+      "bytes": 1007,
+      "sha256": "7e4df73f52cbc25919dd62eb0d9dca8100efc020f82d89dc2bb260d9ae0e05ff"
+    },
+    "R/stageD.R": {
+      "archive_member": "Bezrutczyk2021_James_handoff_20261114T051320Z/reproducibility/frozen_code/R/stageD.R",
+      "bytes": 2729,
+      "sha256": "f28f10e3c25b93aa3c4b93039ed7574c502bcce40d8baf26fd474d29b66d4b43"
+    },
+    "Bezrutczyk_2021_re-analysis.xlsx": {
+      "scientific_input_path": "Datasets/Bezrytczyk et al 2021/Bezrutczyk_2021_re-analysis.xlsx",
+      "bytes": 4666049,
+      "sha256": "3e104f9ad60c9f2c2591785097b13e8cb44cf17396c50a0a2704e7abb5788a1d"
+    }
+  }
+}

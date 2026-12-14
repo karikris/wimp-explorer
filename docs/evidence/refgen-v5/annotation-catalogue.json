@@ -1,0 +1,230 @@
+{
+  "priority": {
+    "weissmann_annotation": "Weissmann 2021",
+    "nix_annotation": "Nix",
+    "refgen_5_annotation": "RefGen_5",
+    "maizegdb_v4_annotation": "MaizeGDB v4",
+    "arabidopsis_best_hit": "A. thaliana best hit",
+    "swiss_prot_name": "Swiss-Prot",
+    "mercator_family": "Mercator4",
+    "orthology_annotation": "OrthoFinder"
+  },
+  "search_fields": [
+    "id",
+    "symbol",
+    "alias",
+    "gene_name",
+    "arabidopsis_agi",
+    "arabidopsis_symbol",
+    "mercator_family",
+    "swiss_prot_name",
+    "arabidopsis_description",
+    "literature_name",
+    "assembly_description",
+    "mercator_term",
+    "orthology_name"
+  ],
+  "display_priority": [
+    "Weissmann 2021",
+    "Nix",
+    "RefGen_5",
+    "MaizeGDB v4",
+    "A. thaliana best hit",
+    "Swiss-Prot",
+    "Mercator4",
+    "OrthoFinder"
+  ],
+  "evidence_only": {},
+  "versions": {
+    "Nix": "5466c3eec6a47e47b29581fb4ab3808648190c50e90e31e0d9175221fb6474af",
+    "Weissmann 2021": "10.1093/gbe/evaa251",
+    "RefGen_5": "Zm00001eb.1",
+    "MaizeGDB v4": "Zm00001d.2",
+    "A. thaliana best hit": {
+      "reference_sha256": "084775e9ad341b0a133ff2d51c68f19a697f2d4a325cd8751ef548c418a3643d",
+      "species": {
+        "Sb": {
+          "api": "https://files.jgi.doe.gov/phytozome_file_list/?genome_id=454",
+          "download_sha256": "e7024e1a33ed6895dd9299ed4c3bbb8f50a44d9952b9d67ad31293257a35bf07",
+          "loci_with_hit": 25863,
+          "loci_with_joined_symbol": 12710,
+          "matched_loci": 34027,
+          "name": "Sbicolor_454_v3.1.1.P14.annotation_info.txt.gz",
+          "provider_md5": "5e0ae36c5f5355b2c0d97783eb8a256c",
+          "rows": 47121,
+          "unmatched_rows": 116,
+          "url": "https://portal.nersc.gov/cfs/plant/phytozome_bundle/Sbicolor/Sbicolor_454_v3.1.1.P14.annotation_info.txt.gz"
+        },
+        "Sv": {
+          "api": "https://files.jgi.doe.gov/phytozome_file_list/?genome_id=500",
+          "download_sha256": "abed8fd0ca6f70cb987d14d15cb82c41d13139ecf550fb22f69ca7ff13cc4c3f",
+          "loci_with_hit": 27516,
+          "loci_with_joined_symbol": 13246,
+          "matched_loci": 38330,
+          "name": "Sviridis_500_v2.1.P14.annotation_info.txt.gz",
+          "provider_md5": null,
+          "rows": 52459,
+          "unmatched_rows": 4,
+          "url": "https://portal.nersc.gov/cfs/plant/phytozome_bundle/Sviridis/Sviridis_500_v2.1.P14.annotation_info.txt.gz"
+        },
+        "Zm": {
+          "api": "https://files.jgi.doe.gov/phytozome_file_list/?genome_id=493",
+          "download_sha256": "260bafc2d46b78c8cd262add5efa9e602e9100af48fbf1bef32f6a5377ff072b",
+          "loci_with_hit": 34070,
+          "loci_with_joined_symbol": 17038,
+          "matched_loci": 39324,
+          "name": "Zmays_493_RefGen_V4.P14.annotation_info.txt.gz",
+          "provider_md5": "d4605cf3205155b67f9b2fe9ad1f14d6",
+          "rows": 131496,
+          "unmatched_rows": 178,
+          "url": "https://portal.nersc.gov/cfs/plant/phytozome_bundle/Zmays/Zmays_493_RefGen_V4.P14.annotation_info.txt.gz"
+        }
+      },
+      "status": "complete"
+    },
+    "Swiss-Prot": "Mercator4 v9.0 job snapshots",
+    "Mercator4": {
+      "Zm_table.zip": [
+        "Zea_mays_B73_RefGen_v4_pep_all_mercator_v9.0_table.tsv",
+        "63a58b19b9b5ab60cfdeaef10eb460e7551735e00497897790a9b6205874f3be"
+      ],
+      "Zm_mapping.zip": [
+        "Zea_mays_B73_RefGen_v4_pep_all_mercator_v9.0_mapping.txt",
+        "0c78b5acd46e04a3976f552c3314404caf6bd03bd0a20a83fc3e8802c4bfac21"
+      ],
+      "Zm_annotated.zip": [
+        "Zea_mays_B73_RefGen_v4_pep_all_mercator_v9.0_annotated.fa",
+        "12cdeb1393fa2dd9d071364c21fbb98f0363d5bb27b090b83676c207a1586f39"
+      ],
+      "Sb_table.zip": [
+        "Sorghum_bicolor_Sorghum_bicolor_NCBIv3_pep_all_mercator_v9.0_table.tsv",
+        "5c18e3a4a38e864f3147b9b91931c67faaf3a13765c2028fa844699cc68950c9"
+      ],
+      "Sb_mapping.zip": [
+        "Sorghum_bicolor_Sorghum_bicolor_NCBIv3_pep_all_mercator_v9.0_mapping.txt",
+        "85770fc59cdf8eb7fc07344ff93c3fb5794a82addbce8fcb192cbb30e95d67b6"
+      ],
+      "Sb_annotated.zip": [
+        "Sorghum_bicolor_Sorghum_bicolor_NCBIv3_pep_all_mercator_v9.0_annotated.fa",
+        "10232e990bfa070b74d74abf0595a7f04c3d09be0572293a2d6da093b95e1115"
+      ],
+      "Sv_table.zip": [
+        "Setaria_viridis_Setaria_viridis_v2_0_pep_all_mercator_v9.0_table.tsv",
+        "5fde8b41c5a191935d2378a05e1d249c276acd2ec78e142f2b6658f0a87dffbd"
+      ],
+      "Sv_mapping.zip": [
+        "Setaria_viridis_Setaria_viridis_v2_0_pep_all_mercator_v9.0_mapping.txt",
+        "e79329a98b3f736a5b8fa0df225f6d9a64b1d82510c730dd78f27bda8de8ca0d"
+      ],
+      "Sv_annotated.zip": [
+        "Setaria_viridis_Setaria_viridis_v2_0_pep_all_mercator_v9.0_annotated.fa",
+        "f2816332e2c9e3ae58ae3176c44720c82e355efc1e351f540e6df7eae9bdc8c7"
+      ]
+    },
+    "OrthoFinder": "deed24c3046dd8c8",
+    "reference_aliases": {
+      "AT3G01310": "VIH2",
+      "AT5G15070": "VIH1",
+      "study": "PMC4558690"
+    },
+    "maize_inputs": {
+      "B73v4_to_B73v5.tsv": {
+        "sha256": "7bd5ed2692235b1eec100022c35fdab17075db58515393c6d32ee53824924cee",
+        "url": "https://download.maizegdb.org/Pan-genes/B73_gene_xref/B73v4_to_B73v5.tsv"
+      },
+      "B73v5_to_B73v4.tsv": {
+        "sha256": "53fba09a655cb25c4c686c10b3c84eb6c8b481f40149cb0d8e07e931fcd406a4",
+        "url": "https://download.maizegdb.org/Pan-genes/B73_gene_xref/B73v5_to_B73v4.tsv"
+      },
+      "maizemine-aliases.tsv": {
+        "sha256": "60436010f145dfeac2724c7122f7cf25dc24d18c89e4fe946000e84b66e51f63",
+        "url": "https://maizemine.rnet.missouri.edu/maizemine/service/query/results?query=%3Cquery+model%3D%22genomic%22+view%3D%22Gene.primaryIdentifier+Gene.aliases.identifier+Gene.aliases.source%22+sortOrder%3D%22Gene.primaryIdentifier+asc+Gene.aliases.identifier+asc%22%3E%3Cconstraint+path%3D%22Gene.aliases.source%22+op%3D%22%3D%22+value%3D%22AGPv4_Zm00001d.2%22+code%3D%22A%22+%2F%3E%3C%2Fquery%3E&format=tab"
+      },
+      "v4GO.gz": {
+        "sha256": "77520c9bdfa7cf324a54ff4fab228f6f676e72cfb0a692aa5edc99011a2106ce",
+        "url": "https://download.maizegdb.org/Zm-B73-REFERENCE-GRAMENE-4.0/Zm-B73-REFERNECE-GRAMENE-4.0-GMs-GOTerms.csv.gz"
+      },
+      "v5GO.gz": {
+        "sha256": "8cb667c5113ede927655b2f24dd7c92e4ec031007b698191ae562b1aaee2fad9",
+        "url": "https://download.maizegdb.org/Zm-B73-REFERENCE-NAM-5.0/Zm-B73-REFERENCE-NAM-5.0-GMs-GOTerms.csv.gz"
+      },
+      "v5loci.gz": {
+        "sha256": "da37e3abadd6725c6f1a940207639dd54ae9324098558dfa60f3cf1ed01845ff",
+        "url": "https://download.maizegdb.org/Zm-B73-REFERENCE-NAM-5.0/Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1.genemodel_locus.txt.gz"
+      },
+      "v5protein.gz": {
+        "sha256": "0fc902a74b79af6c7f6d110b9843cf636a30392537852aad6ac31ce3457e82f2",
+        "url": "https://download.maizegdb.org/Zm-B73-REFERENCE-NAM-5.0/Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1.protein.fa.gz"
+      }
+    },
+    "mapping_release": "cf7b3b6db21954c62158bbc65568d1d469a9d94a4e5b7e3a5fd5ac7e1af7e881"
+  },
+  "counts": {
+    "mapping": {
+      "approved": 26308,
+      "mine_only": 94,
+      "conflicting_reciprocal": 55,
+      "maize_loci": 46430,
+      "candidate_pairs": 38844,
+      "v5_models": 44303
+    },
+    "phytozome": {
+      "loci_with_hit": 87449,
+      "loci_with_symbol": 42994
+    }
+  },
+  "winners": {
+    "Zm": {
+      "Unlabelled": 11995,
+      "Swiss-Prot": 338,
+      "Mercator4": 346,
+      "MaizeGDB v4": 2153,
+      "A. thaliana best hit": 22883,
+      "RefGen_5": 8665,
+      "OrthoFinder": 47,
+      "Weissmann 2021": 3
+    },
+    "Sv": {
+      "Nix": 3075,
+      "A. thaliana best hit": 23790,
+      "Unlabelled": 10869,
+      "Mercator4": 299,
+      "Swiss-Prot": 193,
+      "OrthoFinder": 158
+    },
+    "Sb": {
+      "Unlabelled": 8210,
+      "Swiss-Prot": 227,
+      "Mercator4": 325,
+      "OrthoFinder": 204,
+      "A. thaliana best hit": 25147,
+      "Weissmann 2021": 5
+    }
+  },
+  "review": {
+    "Zm": {
+      "not_compared": 12498,
+      "isoform_annotation_disagreement": 2040,
+      "flagged": 18808,
+      "evaluated_clear": 15124,
+      "v4_v5_mapping_ambiguous": 6356,
+      "protein_sequence_changed": 11686,
+      "mapping_sources_disagree": 3092,
+      "species_name_disagreement": 1
+    },
+    "Sv": {
+      "not_compared": 32021,
+      "evaluated_clear": 6036,
+      "isoform_annotation_disagreement": 286,
+      "flagged": 327,
+      "orthology_donors_disagree": 41
+    },
+    "Sb": {
+      "not_compared": 27974,
+      "evaluated_clear": 5832,
+      "isoform_annotation_disagreement": 279,
+      "flagged": 312,
+      "orthology_donors_disagree": 33
+    }
+  }
+}

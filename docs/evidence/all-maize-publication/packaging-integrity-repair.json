@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "corrected_staging_copies": [
+    {
+      "file": "Chowtewutmontri 2023.xlsx",
+      "quarantined_sha256": "688a7ad20959731a545b51a0244efb9013d2ebd1693c548c03fc825a6a52418d",
+      "quarantined_bytes": 16513403,
+      "restored_sha256": "0f1988ed72921d841e28c08d24c64348e208c260f4d32a39566af09c5cae30a3",
+      "restored_bytes": 16513403
+    },
+    {
+      "file": "Datasets/Borba et al 2023/Borba et al 2023.xlsx",
+      "quarantined_sha256": "e4e2ef9e3cfc3d89dc7ca579d94684927b9179e64314e9a3ef7925b7297a8c3e",
+      "quarantined_bytes": 26637768,
+      "restored_sha256": "2b9f53eb649ce48cde78c35a07ddb4d9f69091b77f1c5667d66a6937c525c650",
+      "restored_bytes": 26637768
+    },
+    {
+      "file": "Denton 2017.xls",
+      "quarantined_sha256": "f7aea8efe408c9b08a2b88c1e6fc50ac6aabcf4d1c95b07ad96ba988e9408625",
+      "quarantined_bytes": 83886080,
+      "restored_sha256": "350d47b47dec6f0517387cc6e11a8dee4ca618fc09cdba3a36590b2cc18232f0",
+      "restored_bytes": 196653568
+    },
+    {
+      "file": "Doring et al 2016 Sorghum supplemental.xlsx",
+      "quarantined_sha256": "2f2819d0dc72676b68bd72cc194762d8b83b31df27f7f88376d8537db04410d0",
+      "quarantined_bytes": 9862665,
+      "restored_sha256": "0b355fd7911657ccc0a56785573a8281354bc2d7aca551fc4f4996dd186d5223",
+      "restored_bytes": 9862665
+    },
+    {
+      "file": "relationship-audit/ortholog-pairs.csv",
+      "quarantined_sha256": "fcad680218f77726bb60b7d76e8c781ff722ff01275c93e6cc014f3eb9f971ff",
+      "quarantined_bytes": 6395175,
+      "restored_sha256": "f933d081e6e8d2e69bf6fff7a2c9cac6443947843a89d04bc562f0d8ffa09571",
+      "restored_bytes": 6395175
+    }
+  ],
+  "authenticated_originals_preserved": true,
+  "qualified_scientific_manifest_changed": false,
+  "cause": "Not established; final hash checks detected and repaired staging-copy discrepancies."
+}

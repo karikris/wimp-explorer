@@ -1,0 +1,108 @@
+{
+  "status": "passed",
+  "node": "v24.23.0",
+  "npm": "9.2.0",
+  "selection_order": "latest, newest stable per major, earlier stable releases, archived viewer",
+  "attempts": [
+    {
+      "number": 1,
+      "requested_viewer": ">=11.2.0",
+      "steps": {
+        "resolve": {
+          "exit_code": 0,
+          "log": "01-resolve.log"
+        },
+        "replay": {
+          "exit_code": 0,
+          "log": "01-replay.log"
+        },
+        "check": {
+          "exit_code": 1,
+          "log": "01-check.log"
+        }
+      },
+      "viewer": "13.5.0",
+      "result": "viewer_incompatible"
+    },
+    {
+      "number": 2,
+      "requested_viewer": "12.2.0",
+      "steps": {
+        "resolve": {
+          "exit_code": 0,
+          "log": "02-resolve.log"
+        },
+        "replay": {
+          "exit_code": 0,
+          "log": "02-replay.log"
+        },
+        "check": {
+          "exit_code": 1,
+          "log": "02-check.log"
+        }
+      },
+      "viewer": "12.2.0",
+      "result": "viewer_incompatible"
+    },
+    {
+      "number": 3,
+      "requested_viewer": "11.3.0",
+      "steps": {
+        "resolve": {
+          "exit_code": 0,
+          "log": "03-resolve.log"
+        },
+        "replay": {
+          "exit_code": 0,
+          "log": "03-replay.log"
+        },
+        "check": {
+          "exit_code": 0,
+          "log": "03-check.log"
+        },
+        "build": {
+          "exit_code": 0,
+          "log": "03-build.log"
+        }
+      },
+      "viewer": "11.3.0",
+      "result": "passed"
+    }
+  ],
+  "lock_sha256": "610d4fb4578ca81db839131b3dbe578112ecac4cdbd5c0ed6bd4a5f88fc437be",
+  "dist_sha256": {
+    "_astro/AboutDialog.HtxsxMsN.js": "6352fe432479982e0b6bc4ec08793fc39abfad50f7dd2e311b5cd1584f9127df",
+    "_astro/AnnotationFileDialog.DnFG9yRY.js": "f8457a4d00c5b095ca8fa7fb9dc0cc74df56b0a78aa14ca392bc897ef73cd8fd",
+    "_astro/Checkbox2.D0FuBRxt.js": "1e26a66686e18ef17234f95385eaf56fac940dbca475534b14de477fcd210e22",
+    "_astro/CopyButton.CTBFXhGg.js": "8bf4ac12aaf303cbb709b6d0f4b399740933e808d7ec259172546ca82ed18b5a",
+    "_astro/DOMPurifySanitizedHTML.B9J2ErsF.js": "9f1b6f4602c760999b6483c6ac5c034bb0eb87f7917489eb6240d230fddc8542",
+    "_astro/ErrorMessageStackTraceDialog.DTj2xFqF.js": "b82d461895b89059ce0820090846b018e64c05bff56f5da5c5ce199214ecfd18",
+    "_astro/ExportSVGDialog.4pHGUEN_.js": "6e4a07b794c4a2899ca5292b74957a9023e9ccaede60ef4aea31f284bb248eba",
+    "_astro/FeatureDialog.BTQEYelG.js": "01d3bc1f5e8ee940bb978934e4fd3cbf94cd166a2b91f41e67339f97e7165ac8",
+    "_astro/GapThresholdDialog.B-rrED6I.js": "9252ecc7aa475d851b26520a9e00d33758706b375734c3b79a72b6c9156397a7",
+    "_astro/GoToDialog.BbfbzcRB.js": "3c17b95410aaee131af342d3134e3324d3a74697e14e7b7f79004eeb12f57c3b",
+    "_astro/HelpDialog.Qhdcx0BY.js": "ed4758477d46ab10e6e68bf2b9764a48243ac0935be8bc8215d06d117b22d911",
+    "_astro/MetadataDialog.CDJRoEmp.js": "073a72dd8437cccf681246ae3a57e8e71748aebb4dfd7454f34da71ba211ce3e",
+    "_astro/RadioGroup.y1VmYS0Y.js": "e91eca0adeab952fef0651d191de8e1762423218e893675dceface1c66c3b825",
+    "_astro/SequenceTextArea.28s2HDkA.js": "06e8e0a655773e04c5d9559f7d8d770190ed3e0b2afbbc84e72f98abcfed9365",
+    "_astro/TableRow.BGB_fjYP.js": "3df24fda904ce9b23b0d53ce00afd37f60625bc4d91a595140e3be5be4b4d60c",
+    "_astro/TrackInfoDialog.KZu57xrk.js": "f1fc8726e93b812d550fd35ad8189bf21c9df6b68f798067a6283b7d0d11f952",
+    "_astro/TreeNodeInfoDialog.vZJFPWkl.js": "b2c23abed53dcfed9ae9d2a73313219378a38ff8a5713d10f9f24603baf999cc",
+    "_astro/alignment-viewer.7qeMe_Nr.js": "2cdf961fb2ce088f0484dacb41c83c8aac2d804ab08e26e07b463a6e9d596537",
+    "_astro/dist.CMsoACKJ.js": "cf92d740725763fa58f6964f95327380479c8346e8c4e6f8d2c42949df54becb",
+    "_astro/dist.Dsils_Dp.js": "5133950b145db3e7c623b771e70920d0a05454c0a73e43bf781cfab60261428a",
+    "_astro/esm.xSjhEz-R.js": "b7fd7ab4272b45c61cff15155304eb78ac7395c379075bf8ca67fd04320ce142",
+    "_astro/evidence-metadata.P-FnrfAJ.css": "b58870e9437fa2f04b11467883552714998ab96a176dd4f93b4cb4389e711967",
+    "_astro/favicon.Bj_LYFCW.svg": "3efbed9d585c950ec30d73b2489aedeaa9879d3692602bcb86288cf447d4d7c1",
+    "_astro/index.astro_astro_type_script_index_0_lang.x4QsrreZ.js": "c31133137774bdef57808251bc7200050cc1b1b54b36bbfe97083bb39a202d51",
+    "_astro/query.worker-BfjTbmPL.js": "4166b3cc0c9fccc80fc3112cb5522107f0721c9d541a9cfa8611c97475bf6bc5",
+    "_astro/renderToSvg.CMsoACKJ.js": "cf92d740725763fa58f6964f95327380479c8346e8c4e6f8d2c42949df54becb",
+    "_astro/version.B8E1-ESE.js": "8574b5fbd8f3c66c81217d673dcabc3fa3107da68b475cd8af939afd0ecc12e8",
+    "annotations/index.html": "06f22057058db6c7c4caf614091568dc96d0b623e227e8eaba259c203aa44feb",
+    "gene-catalogue/2026-12-07-ten-plant-cleanup.bin": "09bf07934638ce03ff3f6db8eabc8402c8926ad5c718d4d03f771279dbf8c822",
+    "images/monash-university-logo.svg": "91960dbbc442eb2941ba553020b7796fbf2526637b0874eaab26a72e6b4b29e8",
+    "images/og-landing-dot-plot.png": "ba61280ea0e747a43402babb4041f058a643854791cde318772adf8869a372a1",
+    "index.html": "c146257b56f326777a0d974aed5ce5243a33a81ff4f3985adec88b7859ec92e0"
+  },
+  "selected_viewer": "11.3.0"
+}

@@ -1,0 +1,489 @@
+........................................................................ [ 13%]
+........................................................................ [ 26%]
+.....................s.................................................. [ 40%]
+........................................................................ [ 53%]
+............FFFFFF..FFF................................................. [ 66%]
+........................................................................ [ 80%]
+........................................................................ [ 93%]
+..................................                                       [100%]
+=================================== FAILURES ===================================
+__________ test_php_bundle_and_availability_match_release[selection0] __________
+
+selection = {'identifiers': ['PGR5', 'PGRL1alpha', 'PGRL1beta']}
+
+    @live
+    @pytest.mark.parametrize(
+        "selection",
+        [
+            dict(identifiers=["PGR5", "PGRL1alpha", "PGRL1beta"]),
+            dict(identifiers=["PEPC1", "rbcL"], include_plant_options=True),
+            dict(identifiers=["PGR5"], evidence_class="context"),
+            dict(identifiers=["PGR5"], datasets=[]),
+            dict(identifiers=["PGR5"], loci=[]),
+            dict(identifiers=["PGR5"], species=[]),
+            dict(identifiers=["unknown"]),
+            dict(identifiers=["PGRL1beta"], datasets=["nix2026_cl"], species=["Sv"]),
+            dict(identifiers=["PGR5", "PGR5"]),
+            dict(identifiers=["PGR5"], include_context_markers=True, excluded_loci=["Zm00001d031850"]),
+            dict(identifiers=["PGR5", "PGRL1alpha"], include_context_markers=True, include_plant_options=True),
+        ],
+    )
+    def test_php_bundle_and_availability_match_release(selection):
+        st = Store(RELEASE.resolve())
+        s = SelectionV2(**selection)
+        if s.datasets is not None and set(s.datasets) - {d["dataset_id"] for d in st.datasets}:
+            for endpoint in ("evidence", "measurements", "availability"):
+                assert httpx.post(f"{URL}/api/v2/{endpoint}", json=selection).status_code == 422
+            return
+        datasets = s.datasets if s.datasets is not None else st.default_datasets
+        base = st.evidence(s.identifiers, s.species, datasets, s.loci, s.related)
+        base["selection_provenance"] = dict(release_id=st.manifest["release_id"],
+                                            selection_revision=st.manifest.get("selection_revision"),
+                                            selection_mode="default" if s.datasets is None else "explicit",
+                                            datasets=sorted(set(datasets)))
+        expected = bundle(st, base, s, s.evidence_class)
+        actual = httpx.post(URL + "/api/v2/evidence", json=selection, timeout=60)
+        assert actual.status_code == 200, actual.text
+        actual_data = actual.json()
+        for actual_result, expected_result in zip(actual_data["results"], expected["evidence"]["results"], strict=True):
+            for field in ("mean", "se"):
+                value = expected_result["summary"][field]
+                if value is not None:
+                    assert actual_result["summary"][field] == pytest.approx(value, rel=0, abs=1e-12)
+                    actual_result["summary"][field] = value
+>       assert actual_data == expected["evidence"]
+E       AssertionError: assert {'schema_vers...2(BS/M)', ...} == {'schema_vers...', ...}], ...}
+E         
+E         Omitting 7 identical items, use -vv to show
+E         Differing items:
+E         {'results': [{'input': 'PGR5', 'status': 'resolved', 'genes': [{'gene_id': 'Sobic.007G161500', 'species': 'Sb', 'assem... thaliana best hit: PGR5-LIKE A', ...}], 'seed_genes': ['SEVIR.9G004600', 'Sobic.001G005200', 'Zm00001d034900'], ...}]} != {'results': [{'input': 'PGR5', 'lookup_provenance': [{'requested_id': 'PGR5', 'selection_id': 'PGR5', 'resolved_wimp_i...1d034900'], 'v5_gene_ids': ['Zm00001eb064990'], ...}], 'evidence_policy': 'december-8020', 'status': 'resolved', ...}]}
+E         Use -v to get more diff
+
+tests/test_production_views.py:103: AssertionError
+__________ test_php_bundle_and_availability_match_release[selection1] __________
+
+selection = {'identifiers': ['PEPC1', 'rbcL'], 'include_plant_options': True}
+
+    @live
+    @pytest.mark.parametrize(
+        "selection",
+        [
+            dict(identifiers=["PGR5", "PGRL1alpha", "PGRL1beta"]),
+            dict(identifiers=["PEPC1", "rbcL"], include_plant_options=True),
+            dict(identifiers=["PGR5"], evidence_class="context"),
+            dict(identifiers=["PGR5"], datasets=[]),
+            dict(identifiers=["PGR5"], loci=[]),
+            dict(identifiers=["PGR5"], species=[]),
+            dict(identifiers=["unknown"]),
+            dict(identifiers=["PGRL1beta"], datasets=["nix2026_cl"], species=["Sv"]),
+            dict(identifiers=["PGR5", "PGR5"]),
+            dict(identifiers=["PGR5"], include_context_markers=True, excluded_loci=["Zm00001d031850"]),
+            dict(identifiers=["PGR5", "PGRL1alpha"], include_context_markers=True, include_plant_options=True),
+        ],
+    )
+    def test_php_bundle_and_availability_match_release(selection):
+        st = Store(RELEASE.resolve())
+        s = SelectionV2(**selection)
+        if s.datasets is not None and set(s.datasets) - {d["dataset_id"] for d in st.datasets}:
+            for endpoint in ("evidence", "measurements", "availability"):
+                assert httpx.post(f"{URL}/api/v2/{endpoint}", json=selection).status_code == 422
+            return
+        datasets = s.datasets if s.datasets is not None else st.default_datasets
+        base = st.evidence(s.identifiers, s.species, datasets, s.loci, s.related)
+        base["selection_provenance"] = dict(release_id=st.manifest["release_id"],
+                                            selection_revision=st.manifest.get("selection_revision"),
+                                            selection_mode="default" if s.datasets is None else "explicit",
+                                            datasets=sorted(set(datasets)))
+        expected = bundle(st, base, s, s.evidence_class)
+        actual = httpx.post(URL + "/api/v2/evidence", json=selection, timeout=60)
+        assert actual.status_code == 200, actual.text
+        actual_data = actual.json()
+        for actual_result, expected_result in zip(actual_data["results"], expected["evidence"]["results"], strict=True):
+            for field in ("mean", "se"):
+                value = expected_result["summary"][field]
+                if value is not None:
+                    assert actual_result["summary"][field] == pytest.approx(value, rel=0, abs=1e-12)
+                    actual_result["summary"][field] = value
+>       assert actual_data == expected["evidence"]
+E       AssertionError: assert {'schema_vers...2(BS/M)', ...} == {'schema_vers...', ...}], ...}
+E         
+E         Omitting 7 identical items, use -vv to show
+E         Differing items:
+E         {'results': [{'input': 'PEPC1', 'status': 'resolved', 'genes': [{'gene_id': 'Sobic.010G160700', 'species': 'Sb', 'asse..., 'description': 'Similar to Ribulose bisphosphate carboxylase large chain', ...}], 'seed_genes': ['ZemaCp032'], ...}]} != {'results': [{'input': 'PEPC1', 'lookup_provenance': [{'requested_id': 'PEPC1', 'selection_id': 'PEPC1', 'resolved_wim...ed_wimp_ids': ['ZemaCp032'], 'v5_gene_ids': [], ...}], 'evidence_policy': 'december-8020', 'status': 'resolved', ...}]}
+E         Use -v to get more diff
+
+tests/test_production_views.py:103: AssertionError
+__________ test_php_bundle_and_availability_match_release[selection2] __________
+
+selection = {'identifiers': ['PGR5'], 'evidence_class': 'context'}
+
+    @live
+    @pytest.mark.parametrize(
+        "selection",
+        [
+            dict(identifiers=["PGR5", "PGRL1alpha", "PGRL1beta"]),
+            dict(identifiers=["PEPC1", "rbcL"], include_plant_options=True),
+            dict(identifiers=["PGR5"], evidence_class="context"),
+            dict(identifiers=["PGR5"], datasets=[]),
+            dict(identifiers=["PGR5"], loci=[]),
+            dict(identifiers=["PGR5"], species=[]),
+            dict(identifiers=["unknown"]),
+            dict(identifiers=["PGRL1beta"], datasets=["nix2026_cl"], species=["Sv"]),
+            dict(identifiers=["PGR5", "PGR5"]),
+            dict(identifiers=["PGR5"], include_context_markers=True, excluded_loci=["Zm00001d031850"]),
+            dict(identifiers=["PGR5", "PGRL1alpha"], include_context_markers=True, include_plant_options=True),
+        ],
+    )
+    def test_php_bundle_and_availability_match_release(selection):
+        st = Store(RELEASE.resolve())
+        s = SelectionV2(**selection)
+        if s.datasets is not None and set(s.datasets) - {d["dataset_id"] for d in st.datasets}:
+            for endpoint in ("evidence", "measurements", "availability"):
+                assert httpx.post(f"{URL}/api/v2/{endpoint}", json=selection).status_code == 422
+            return
+        datasets = s.datasets if s.datasets is not None else st.default_datasets
+        base = st.evidence(s.identifiers, s.species, datasets, s.loci, s.related)
+        base["selection_provenance"] = dict(release_id=st.manifest["release_id"],
+                                            selection_revision=st.manifest.get("selection_revision"),
+                                            selection_mode="default" if s.datasets is None else "explicit",
+                                            datasets=sorted(set(datasets)))
+        expected = bundle(st, base, s, s.evidence_class)
+        actual = httpx.post(URL + "/api/v2/evidence", json=selection, timeout=60)
+        assert actual.status_code == 200, actual.text
+        actual_data = actual.json()
+        for actual_result, expected_result in zip(actual_data["results"], expected["evidence"]["results"], strict=True):
+            for field in ("mean", "se"):
+                value = expected_result["summary"][field]
+                if value is not None:
+                    assert actual_result["summary"][field] == pytest.approx(value, rel=0, abs=1e-12)
+                    actual_result["summary"][field] = value
+>       assert actual_data == expected["evidence"]
+E       AssertionError: assert {'schema_vers...2(BS/M)', ...} == {'schema_vers...', ...}], ...}
+E         
+E         Omitting 7 identical items, use -vv to show
+E         Differing items:
+E         {'results': [{'input': 'PGR5', 'status': 'resolved', 'genes': [{'gene_id': 'Sobic.007G161500', 'species': 'Sb', 'assem...est hit: PGR5', ...}], 'seed_genes': ['SEVIR.6G259600', 'Sobic.007G161500', 'Zm00001d031850', 'Zm00001d049883'], ...}]} != {'results': [{'input': 'PGR5', 'lookup_provenance': [{'requested_id': 'PGR5', 'selection_id': 'PGR5', 'resolved_wimp_i...e_ids': ['Zm00001eb038530', 'Zm00001eb175600'], ...}], 'evidence_policy': 'december-8020', 'status': 'resolved', ...}]}
+E         Use -v to get more diff
+
+tests/test_production_views.py:103: AssertionError
+__________ test_php_bundle_and_availability_match_release[selection3] __________
+
+selection = {'identifiers': ['PGR5'], 'datasets': []}
+
+    @live
+    @pytest.mark.parametrize(
+        "selection",
+        [
+            dict(identifiers=["PGR5", "PGRL1alpha", "PGRL1beta"]),
+            dict(identifiers=["PEPC1", "rbcL"], include_plant_options=True),
+            dict(identifiers=["PGR5"], evidence_class="context"),
+            dict(identifiers=["PGR5"], datasets=[]),
+            dict(identifiers=["PGR5"], loci=[]),
+            dict(identifiers=["PGR5"], species=[]),
+            dict(identifiers=["unknown"]),
+            dict(identifiers=["PGRL1beta"], datasets=["nix2026_cl"], species=["Sv"]),
+            dict(identifiers=["PGR5", "PGR5"]),
+            dict(identifiers=["PGR5"], include_context_markers=True, excluded_loci=["Zm00001d031850"]),
+            dict(identifiers=["PGR5", "PGRL1alpha"], include_context_markers=True, include_plant_options=True),
+        ],
+    )
+    def test_php_bundle_and_availability_match_release(selection):
+        st = Store(RELEASE.resolve())
+        s = SelectionV2(**selection)
+        if s.datasets is not None and set(s.datasets) - {d["dataset_id"] for d in st.datasets}:
+            for endpoint in ("evidence", "measurements", "availability"):
+                assert httpx.post(f"{URL}/api/v2/{endpoint}", json=selection).status_code == 422
+            return
+        datasets = s.datasets if s.datasets is not None else st.default_datasets
+        base = st.evidence(s.identifiers, s.species, datasets, s.loci, s.related)
+        base["selection_provenance"] = dict(release_id=st.manifest["release_id"],
+                                            selection_revision=st.manifest.get("selection_revision"),
+                                            selection_mode="default" if s.datasets is None else "explicit",
+                                            datasets=sorted(set(datasets)))
+        expected = bundle(st, base, s, s.evidence_class)
+        actual = httpx.post(URL + "/api/v2/evidence", json=selection, timeout=60)
+        assert actual.status_code == 200, actual.text
+        actual_data = actual.json()
+        for actual_result, expected_result in zip(actual_data["results"], expected["evidence"]["results"], strict=True):
+            for field in ("mean", "se"):
+                value = expected_result["summary"][field]
+                if value is not None:
+                    assert actual_result["summary"][field] == pytest.approx(value, rel=0, abs=1e-12)
+                    actual_result["summary"][field] = value
+>       assert actual_data == expected["evidence"]
+E       AssertionError: assert {'schema_vers...2(BS/M)', ...} == {'schema_vers...', ...}], ...}
+E         
+E         Omitting 7 identical items, use -vv to show
+E         Differing items:
+E         {'results': [{'input': 'PGR5', 'status': 'resolved', 'genes': [{'gene_id': 'Sobic.007G161500', 'species': 'Sb', 'assem...est hit: PGR5', ...}], 'seed_genes': ['SEVIR.6G259600', 'Sobic.007G161500', 'Zm00001d031850', 'Zm00001d049883'], ...}]} != {'results': [{'input': 'PGR5', 'lookup_provenance': [{'requested_id': 'PGR5', 'selection_id': 'PGR5', 'resolved_wimp_i...e_ids': ['Zm00001eb038530', 'Zm00001eb175600'], ...}], 'evidence_policy': 'december-8020', 'status': 'resolved', ...}]}
+E         Use -v to get more diff
+
+tests/test_production_views.py:103: AssertionError
+__________ test_php_bundle_and_availability_match_release[selection4] __________
+
+selection = {'identifiers': ['PGR5'], 'loci': []}
+
+    @live
+    @pytest.mark.parametrize(
+        "selection",
+        [
+            dict(identifiers=["PGR5", "PGRL1alpha", "PGRL1beta"]),
+            dict(identifiers=["PEPC1", "rbcL"], include_plant_options=True),
+            dict(identifiers=["PGR5"], evidence_class="context"),
+            dict(identifiers=["PGR5"], datasets=[]),
+            dict(identifiers=["PGR5"], loci=[]),
+            dict(identifiers=["PGR5"], species=[]),
+            dict(identifiers=["unknown"]),
+            dict(identifiers=["PGRL1beta"], datasets=["nix2026_cl"], species=["Sv"]),
+            dict(identifiers=["PGR5", "PGR5"]),
+            dict(identifiers=["PGR5"], include_context_markers=True, excluded_loci=["Zm00001d031850"]),
+            dict(identifiers=["PGR5", "PGRL1alpha"], include_context_markers=True, include_plant_options=True),
+        ],
+    )
+    def test_php_bundle_and_availability_match_release(selection):
+        st = Store(RELEASE.resolve())
+        s = SelectionV2(**selection)
+        if s.datasets is not None and set(s.datasets) - {d["dataset_id"] for d in st.datasets}:
+            for endpoint in ("evidence", "measurements", "availability"):
+                assert httpx.post(f"{URL}/api/v2/{endpoint}", json=selection).status_code == 422
+            return
+        datasets = s.datasets if s.datasets is not None else st.default_datasets
+        base = st.evidence(s.identifiers, s.species, datasets, s.loci, s.related)
+        base["selection_provenance"] = dict(release_id=st.manifest["release_id"],
+                                            selection_revision=st.manifest.get("selection_revision"),
+                                            selection_mode="default" if s.datasets is None else "explicit",
+                                            datasets=sorted(set(datasets)))
+        expected = bundle(st, base, s, s.evidence_class)
+        actual = httpx.post(URL + "/api/v2/evidence", json=selection, timeout=60)
+        assert actual.status_code == 200, actual.text
+        actual_data = actual.json()
+        for actual_result, expected_result in zip(actual_data["results"], expected["evidence"]["results"], strict=True):
+            for field in ("mean", "se"):
+                value = expected_result["summary"][field]
+                if value is not None:
+                    assert actual_result["summary"][field] == pytest.approx(value, rel=0, abs=1e-12)
+                    actual_result["summary"][field] = value
+>       assert actual_data == expected["evidence"]
+E       AssertionError: assert {'schema_vers...2(BS/M)', ...} == {'schema_vers...', ...}], ...}
+E         
+E         Omitting 7 identical items, use -vv to show
+E         Differing items:
+E         {'results': [{'input': 'PGR5', 'status': 'resolved', 'genes': [{'gene_id': 'Sobic.007G161500', 'species': 'Sb', 'assem...est hit: PGR5', ...}], 'seed_genes': ['SEVIR.6G259600', 'Sobic.007G161500', 'Zm00001d031850', 'Zm00001d049883'], ...}]} != {'results': [{'input': 'PGR5', 'lookup_provenance': [{'requested_id': 'PGR5', 'selection_id': 'PGR5', 'resolved_wimp_i...e_ids': ['Zm00001eb038530', 'Zm00001eb175600'], ...}], 'evidence_policy': 'december-8020', 'status': 'resolved', ...}]}
+E         Use -v to get more diff
+
+tests/test_production_views.py:103: AssertionError
+__________ test_php_bundle_and_availability_match_release[selection5] __________
+
+selection = {'identifiers': ['PGR5'], 'species': []}
+
+    @live
+    @pytest.mark.parametrize(
+        "selection",
+        [
+            dict(identifiers=["PGR5", "PGRL1alpha", "PGRL1beta"]),
+            dict(identifiers=["PEPC1", "rbcL"], include_plant_options=True),
+            dict(identifiers=["PGR5"], evidence_class="context"),
+            dict(identifiers=["PGR5"], datasets=[]),
+            dict(identifiers=["PGR5"], loci=[]),
+            dict(identifiers=["PGR5"], species=[]),
+            dict(identifiers=["unknown"]),
+            dict(identifiers=["PGRL1beta"], datasets=["nix2026_cl"], species=["Sv"]),
+            dict(identifiers=["PGR5", "PGR5"]),
+            dict(identifiers=["PGR5"], include_context_markers=True, excluded_loci=["Zm00001d031850"]),
+            dict(identifiers=["PGR5", "PGRL1alpha"], include_context_markers=True, include_plant_options=True),
+        ],
+    )
+    def test_php_bundle_and_availability_match_release(selection):
+        st = Store(RELEASE.resolve())
+        s = SelectionV2(**selection)
+        if s.datasets is not None and set(s.datasets) - {d["dataset_id"] for d in st.datasets}:
+            for endpoint in ("evidence", "measurements", "availability"):
+                assert httpx.post(f"{URL}/api/v2/{endpoint}", json=selection).status_code == 422
+            return
+        datasets = s.datasets if s.datasets is not None else st.default_datasets
+        base = st.evidence(s.identifiers, s.species, datasets, s.loci, s.related)
+        base["selection_provenance"] = dict(release_id=st.manifest["release_id"],
+                                            selection_revision=st.manifest.get("selection_revision"),
+                                            selection_mode="default" if s.datasets is None else "explicit",
+                                            datasets=sorted(set(datasets)))
+        expected = bundle(st, base, s, s.evidence_class)
+        actual = httpx.post(URL + "/api/v2/evidence", json=selection, timeout=60)
+        assert actual.status_code == 200, actual.text
+        actual_data = actual.json()
+        for actual_result, expected_result in zip(actual_data["results"], expected["evidence"]["results"], strict=True):
+            for field in ("mean", "se"):
+                value = expected_result["summary"][field]
+                if value is not None:
+                    assert actual_result["summary"][field] == pytest.approx(value, rel=0, abs=1e-12)
+                    actual_result["summary"][field] = value
+>       assert actual_data == expected["evidence"]
+E       AssertionError: assert {'schema_vers...2(BS/M)', ...} == {'schema_vers...', ...}], ...}
+E         
+E         Omitting 7 identical items, use -vv to show
+E         Differing items:
+E         {'results': [{'input': 'PGR5', 'status': 'resolved', 'genes': [{'gene_id': 'Sobic.007G161500', 'species': 'Sb', 'assem...est hit: PGR5', ...}], 'seed_genes': ['SEVIR.6G259600', 'Sobic.007G161500', 'Zm00001d031850', 'Zm00001d049883'], ...}]} != {'results': [{'input': 'PGR5', 'lookup_provenance': [{'requested_id': 'PGR5', 'selection_id': 'PGR5', 'resolved_wimp_i...e_ids': ['Zm00001eb038530', 'Zm00001eb175600'], ...}], 'evidence_policy': 'december-8020', 'status': 'resolved', ...}]}
+E         Use -v to get more diff
+
+tests/test_production_views.py:103: AssertionError
+__________ test_php_bundle_and_availability_match_release[selection8] __________
+
+selection = {'identifiers': ['PGR5', 'PGR5']}
+
+    @live
+    @pytest.mark.parametrize(
+        "selection",
+        [
+            dict(identifiers=["PGR5", "PGRL1alpha", "PGRL1beta"]),
+            dict(identifiers=["PEPC1", "rbcL"], include_plant_options=True),
+            dict(identifiers=["PGR5"], evidence_class="context"),
+            dict(identifiers=["PGR5"], datasets=[]),
+            dict(identifiers=["PGR5"], loci=[]),
+            dict(identifiers=["PGR5"], species=[]),
+            dict(identifiers=["unknown"]),
+            dict(identifiers=["PGRL1beta"], datasets=["nix2026_cl"], species=["Sv"]),
+            dict(identifiers=["PGR5", "PGR5"]),
+            dict(identifiers=["PGR5"], include_context_markers=True, excluded_loci=["Zm00001d031850"]),
+            dict(identifiers=["PGR5", "PGRL1alpha"], include_context_markers=True, include_plant_options=True),
+        ],
+    )
+    def test_php_bundle_and_availability_match_release(selection):
+        st = Store(RELEASE.resolve())
+        s = SelectionV2(**selection)
+        if s.datasets is not None and set(s.datasets) - {d["dataset_id"] for d in st.datasets}:
+            for endpoint in ("evidence", "measurements", "availability"):
+                assert httpx.post(f"{URL}/api/v2/{endpoint}", json=selection).status_code == 422
+            return
+        datasets = s.datasets if s.datasets is not None else st.default_datasets
+        base = st.evidence(s.identifiers, s.species, datasets, s.loci, s.related)
+        base["selection_provenance"] = dict(release_id=st.manifest["release_id"],
+                                            selection_revision=st.manifest.get("selection_revision"),
+                                            selection_mode="default" if s.datasets is None else "explicit",
+                                            datasets=sorted(set(datasets)))
+        expected = bundle(st, base, s, s.evidence_class)
+        actual = httpx.post(URL + "/api/v2/evidence", json=selection, timeout=60)
+        assert actual.status_code == 200, actual.text
+        actual_data = actual.json()
+        for actual_result, expected_result in zip(actual_data["results"], expected["evidence"]["results"], strict=True):
+            for field in ("mean", "se"):
+                value = expected_result["summary"][field]
+                if value is not None:
+                    assert actual_result["summary"][field] == pytest.approx(value, rel=0, abs=1e-12)
+                    actual_result["summary"][field] = value
+>       assert actual_data == expected["evidence"]
+E       AssertionError: assert {'schema_vers...2(BS/M)', ...} == {'schema_vers...', ...}], ...}
+E         
+E         Omitting 7 identical items, use -vv to show
+E         Differing items:
+E         {'results': [{'input': 'PGR5', 'status': 'resolved', 'genes': [{'gene_id': 'Sobic.007G161500', 'species': 'Sb', 'assem...est hit: PGR5', ...}], 'seed_genes': ['SEVIR.6G259600', 'Sobic.007G161500', 'Zm00001d031850', 'Zm00001d049883'], ...}]} != {'results': [{'input': 'PGR5', 'lookup_provenance': [{'requested_id': 'PGR5', 'selection_id': 'PGR5', 'resolved_wimp_i...e_ids': ['Zm00001eb038530', 'Zm00001eb175600'], ...}], 'evidence_policy': 'december-8020', 'status': 'resolved', ...}]}
+E         Use -v to get more diff
+
+tests/test_production_views.py:103: AssertionError
+__________ test_php_bundle_and_availability_match_release[selection9] __________
+
+selection = {'identifiers': ['PGR5'], 'include_context_markers': True, 'excluded_loci': ['Zm00001d031850']}
+
+    @live
+    @pytest.mark.parametrize(
+        "selection",
+        [
+            dict(identifiers=["PGR5", "PGRL1alpha", "PGRL1beta"]),
+            dict(identifiers=["PEPC1", "rbcL"], include_plant_options=True),
+            dict(identifiers=["PGR5"], evidence_class="context"),
+            dict(identifiers=["PGR5"], datasets=[]),
+            dict(identifiers=["PGR5"], loci=[]),
+            dict(identifiers=["PGR5"], species=[]),
+            dict(identifiers=["unknown"]),
+            dict(identifiers=["PGRL1beta"], datasets=["nix2026_cl"], species=["Sv"]),
+            dict(identifiers=["PGR5", "PGR5"]),
+            dict(identifiers=["PGR5"], include_context_markers=True, excluded_loci=["Zm00001d031850"]),
+            dict(identifiers=["PGR5", "PGRL1alpha"], include_context_markers=True, include_plant_options=True),
+        ],
+    )
+    def test_php_bundle_and_availability_match_release(selection):
+        st = Store(RELEASE.resolve())
+        s = SelectionV2(**selection)
+        if s.datasets is not None and set(s.datasets) - {d["dataset_id"] for d in st.datasets}:
+            for endpoint in ("evidence", "measurements", "availability"):
+                assert httpx.post(f"{URL}/api/v2/{endpoint}", json=selection).status_code == 422
+            return
+        datasets = s.datasets if s.datasets is not None else st.default_datasets
+        base = st.evidence(s.identifiers, s.species, datasets, s.loci, s.related)
+        base["selection_provenance"] = dict(release_id=st.manifest["release_id"],
+                                            selection_revision=st.manifest.get("selection_revision"),
+                                            selection_mode="default" if s.datasets is None else "explicit",
+                                            datasets=sorted(set(datasets)))
+        expected = bundle(st, base, s, s.evidence_class)
+        actual = httpx.post(URL + "/api/v2/evidence", json=selection, timeout=60)
+        assert actual.status_code == 200, actual.text
+        actual_data = actual.json()
+        for actual_result, expected_result in zip(actual_data["results"], expected["evidence"]["results"], strict=True):
+            for field in ("mean", "se"):
+                value = expected_result["summary"][field]
+                if value is not None:
+                    assert actual_result["summary"][field] == pytest.approx(value, rel=0, abs=1e-12)
+                    actual_result["summary"][field] = value
+>       assert actual_data == expected["evidence"]
+E       AssertionError: assert {'schema_vers...2(BS/M)', ...} == {'schema_vers...', ...}], ...}
+E         
+E         Omitting 7 identical items, use -vv to show
+E         Differing items:
+E         {'results': [{'input': 'PGR5', 'status': 'resolved', 'genes': [{'gene_id': 'Sobic.007G161500', 'species': 'Sb', 'assem...est hit: PGR5', ...}], 'seed_genes': ['SEVIR.6G259600', 'Sobic.007G161500', 'Zm00001d031850', 'Zm00001d049883'], ...}]} != {'results': [{'input': 'PGR5', 'lookup_provenance': [{'requested_id': 'PGR5', 'selection_id': 'PGR5', 'resolved_wimp_i...e_ids': ['Zm00001eb038530', 'Zm00001eb175600'], ...}], 'evidence_policy': 'december-8020', 'status': 'resolved', ...}]}
+E         Use -v to get more diff
+
+tests/test_production_views.py:103: AssertionError
+_________ test_php_bundle_and_availability_match_release[selection10] __________
+
+selection = {'identifiers': ['PGR5', 'PGRL1alpha'], 'include_context_markers': True, 'include_plant_options': True}
+
+    @live
+    @pytest.mark.parametrize(
+        "selection",
+        [
+            dict(identifiers=["PGR5", "PGRL1alpha", "PGRL1beta"]),
+            dict(identifiers=["PEPC1", "rbcL"], include_plant_options=True),
+            dict(identifiers=["PGR5"], evidence_class="context"),
+            dict(identifiers=["PGR5"], datasets=[]),
+            dict(identifiers=["PGR5"], loci=[]),
+            dict(identifiers=["PGR5"], species=[]),
+            dict(identifiers=["unknown"]),
+            dict(identifiers=["PGRL1beta"], datasets=["nix2026_cl"], species=["Sv"]),
+            dict(identifiers=["PGR5", "PGR5"]),
+            dict(identifiers=["PGR5"], include_context_markers=True, excluded_loci=["Zm00001d031850"]),
+            dict(identifiers=["PGR5", "PGRL1alpha"], include_context_markers=True, include_plant_options=True),
+        ],
+    )
+    def test_php_bundle_and_availability_match_release(selection):
+        st = Store(RELEASE.resolve())
+        s = SelectionV2(**selection)
+        if s.datasets is not None and set(s.datasets) - {d["dataset_id"] for d in st.datasets}:
+            for endpoint in ("evidence", "measurements", "availability"):
+                assert httpx.post(f"{URL}/api/v2/{endpoint}", json=selection).status_code == 422
+            return
+        datasets = s.datasets if s.datasets is not None else st.default_datasets
+        base = st.evidence(s.identifiers, s.species, datasets, s.loci, s.related)
+        base["selection_provenance"] = dict(release_id=st.manifest["release_id"],
+                                            selection_revision=st.manifest.get("selection_revision"),
+                                            selection_mode="default" if s.datasets is None else "explicit",
+                                            datasets=sorted(set(datasets)))
+        expected = bundle(st, base, s, s.evidence_class)
+        actual = httpx.post(URL + "/api/v2/evidence", json=selection, timeout=60)
+        assert actual.status_code == 200, actual.text
+        actual_data = actual.json()
+        for actual_result, expected_result in zip(actual_data["results"], expected["evidence"]["results"], strict=True):
+            for field in ("mean", "se"):
+                value = expected_result["summary"][field]
+                if value is not None:
+                    assert actual_result["summary"][field] == pytest.approx(value, rel=0, abs=1e-12)
+                    actual_result["summary"][field] = value
+>       assert actual_data == expected["evidence"]
+E       AssertionError: assert {'schema_vers...2(BS/M)', ...} == {'schema_vers...', ...}], ...}
+E         
+E         Omitting 7 identical items, use -vv to show
+E         Differing items:
+E         {'results': [{'input': 'PGR5', 'status': 'resolved', 'genes': [{'gene_id': 'Sobic.007G161500', 'species': 'Sb', 'assem... thaliana best hit: PGR5-LIKE A', ...}], 'seed_genes': ['SEVIR.2G115600', 'Sobic.002G112400', 'Zm00001d019454'], ...}]} != {'results': [{'input': 'PGR5', 'lookup_provenance': [{'requested_id': 'PGR5', 'selection_id': 'PGR5', 'resolved_wimp_i...1d019454'], 'v5_gene_ids': ['Zm00001eb305640'], ...}], 'evidence_policy': 'december-8020', 'status': 'resolved', ...}]}
+E         Use -v to get more diff
+
+tests/test_production_views.py:103: AssertionError
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_mysql84.py:21: Dedicated MySQL 8.4 or newer service required
+9 failed, 528 passed, 1 skipped in 252.03s (0:04:12)

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "captured_on": "2026-12-07",
+  "endpoint": "https://wimp.plantenergy.com.au/api/v1/evidence",
+  "method": "POST",
+  "content_type": "application/json",
+  "request": {
+    "release_id": "2026-12-04-annotation-weissmann-07",
+    "identifiers": [
+      "SEVIR.1G016600"
+    ],
+    "species": [
+      "Zm",
+      "Sb",
+      "Sv"
+    ],
+    "datasets": [
+      "bez",
+      "borba_10h",
+      "calace",
+      "chote_ribo",
+      "chote_rna",
+      "denton",
+      "doring",
+      "emms",
+      "friso",
+      "john",
+      "majeran08",
+      "nix2026_ribaq_hl",
+      "nix2026_ribaq_ml",
+      "tausta_p9cm"
+    ],
+    "related": true
+  },
+  "selection_revision": "2026-12-05-all-public",
+  "response_sha256": "24ec2613708249a1761cdfc674e113f99279db4ba341edc6695555fdc506b748",
+  "response_bytes": 30056
+}

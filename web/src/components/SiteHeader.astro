@@ -1,0 +1,19 @@
+---
+interface Props { showExplorerLink?: boolean }
+const { showExplorerLink = false } = Astro.props;
+---
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap header site-bar">
+    <a class="brand" href="/">Ermakova Lab<span>PLANT ENERGY &amp; BIOTECHNOLOGY</span></a>
+    <div class="return-links">
+      {showExplorerLink && <a class="back" href="/"><span aria-hidden="true">←</span> Back to Explorer</a>}
+      <a class="back" href="https://plantenergy.com.au">Back to lab website <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</header>
+<style>
+  .return-links { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: .5rem 1.5rem; }
+  .return-links a { white-space: nowrap; }
+  .site-bar a:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+</style>

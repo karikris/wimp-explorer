@@ -1,0 +1,84 @@
+name: Verify WIMP
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:lts
+        env:
+          MYSQL_ALLOW_EMPTY_PASSWORD: 'yes'
+          MYSQL_ROOT_HOST: '%'
+        ports:
+          - 127.0.0.1:3307:3306
+        options: --health-cmd="mysqladmin ping" --health-interval=5s --health-timeout=3s --health-retries=24
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Install current Python dependencies
+        run: |
+          uv venv --python '>=3.14.5' .venv
+          uv pip install --upgrade --python .venv/bin/python -e '.[dev,paper]'
+          uv pip check --python .venv/bin/python
+          echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+      - name: Record installed Python dependencies
+        run: uv pip list --python .venv/bin/python --format json | tee "$RUNNER_TEMP/python-dependencies.json"
+      - run: python -m wimp.runtime
+      - run: python scripts/docs_routes.py
+      - run: python scripts/check_docs_excerpts.py
+      - run: ruff check src tests scripts
+      - run: ruff check --select S,B,BLE,PLW src scripts
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: latest
+          extensions: pdo_mysql, mbstring, zlib
+      - run: php -r 'exit((int) version_compare(PHP_VERSION, "8.5.0", "<"));'
+      - run: for file in hosting/shared/*.php hosting/live-public/api/index.php scripts/validation_hosted.php; do php -l "$file"; done
+      - run: sudo apt-get update && sudo apt-get install -y mariadb-server mariadb-client
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '>=22.23.4'
+          check-latest: true
+          cache: npm
+          cache-dependency-path: web/package.json
+      - run: python scripts/contract_fixture.py --output .local/ci
+      - run: python scripts/build_catalogue.py --release .local/ci
+      - name: Resolve and qualify web dependencies
+        run: python scripts/resolve_web_dependencies.py --output "$RUNNER_TEMP/wimp-web-dependencies"
+      - name: Record dependency resolution
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: resolved-dependencies-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/python-dependencies.json
+            ${{ runner.temp }}/wimp-web-dependencies
+          if-no-files-found: warn
+      - run: pytest -q tests/test_wheel_equivalence.py
+      - run: pytest -q tests/test_mysql84.py
+        env:
+          WIMP_MYSQL84_TEST_PORT: 3307
+          WIMP_MYSQL84_TEST_CONTAINER: ${{ job.services.mysql.id }}
+      - run: pytest -q
+        env:
+          WIMP_MARIADB_BASEDIR: /usr
+      - run: python -O -m pytest -q
+        env:
+          WIMP_MARIADB_BASEDIR: /usr
+          WIMP_MYSQL84_TEST_PORT: 3307
+          WIMP_MYSQL84_TEST_CONTAINER: ${{ job.services.mysql.id }}
+      - run: node scripts/validation_plot.mjs
+      - run: node scripts/validation_visible_csv.mjs
+      - run: python scripts/check_docs_excerpts.py --check-dist web/dist --http-check
+      - run: npm audit --prefix "$RUNNER_TEMP/wimp-web-dependencies" --omit=dev
+      - run: npx --prefix web playwright install --with-deps chromium firefox
+      - name: Qualify synthetic browser contract
+        run: python scripts/browser_suite.py --release .local/ci --output "$RUNNER_TEMP/wimp-browser-synthetic"
+      - name: Retain browser inventory, failures and server log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-synthetic-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/wimp-browser-synthetic
+          if-no-files-found: warn
+          retention-days: 14

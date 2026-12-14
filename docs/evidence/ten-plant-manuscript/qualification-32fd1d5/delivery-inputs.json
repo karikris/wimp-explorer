@@ -1,0 +1,57 @@
+{
+  "parent_sql": {
+    "local_path": "/home/toffe/wimp-data/recovery/pre-weissmann-20261204/pre-8022-and-december.sql.gz",
+    "bytes": 352051899,
+    "sha256": "0a173d9c3a977b42960d852e671a4cf2cc9aa6889713b4a62a255a0e5ac6adcb"
+  },
+  "annotation_sql": {
+    "local_path": "/home/toffe/wimp-data/recovery/pre-weissmann-20261204/weissmann-07.sql.gz",
+    "bytes": 27919711,
+    "sha256": "ad6534124bdba030ebbfacf7339260bdd325fe8f26814434bb28da888e59c4b6"
+  },
+  "support_sql": {
+    "local_path": "/home/toffe/wimp-data/maintenance/manuscript-f7e8801/cleanup-support.sql.gz",
+    "bytes": 87617,
+    "sha256": "a10933a6e78836edee71c98588bec5dc3c5838d71359798fc90b0f43b0679b57"
+  },
+  "science_archive": {
+    "local_path": "/home/toffe/wimp-data/maintenance/qualify-explorer-32fd1d5/artifacts/science.tar.gz",
+    "bytes": 138672941,
+    "sha256": "102b43b5fb1d7c82317e5f78126e8e30095b0f6220cda403099af69f046afff8"
+  },
+  "serving_archive": {
+    "local_path": "/home/toffe/wimp-data/maintenance/qualify-explorer-32fd1d5/artifacts/serving.tar.gz",
+    "bytes": 26713599,
+    "sha256": "24c315b063ec17526e1ca7c8b7664b335678b8f708d7f7298c9020607d225a8f"
+  },
+  "restore_receipt": {
+    "local_path": "/home/toffe/wimp-data/maintenance/qualify-explorer-32fd1d5/artifacts/restore.json",
+    "bytes": 138246,
+    "sha256": "3d845d0362fd652eb09068bb95afe0895114df4707c9443ebf507e63825feb77"
+  },
+  "router": {
+    "local_path": "/home/toffe/wimp-data/maintenance/qualify-explorer-32fd1d5/artifacts/candidate.routes.htaccess",
+    "bytes": 5100,
+    "sha256": "22352465fa4d1550dd67e5e36cff3a0e77caa955c8769a99de2ae2fb7fe8ffd8"
+  },
+  "prepare-php.py": {
+    "bytes": 3686,
+    "sha256": "64dd1e2e0780741dafcde944e1c9d2ea83806e4cd3a507241b82c2ee5bac45e7"
+  },
+  "run-php-qualification.py": {
+    "bytes": 2329,
+    "sha256": "ea4579d32945549096d229ec14252b565648cac4824d6c696db46700e3aeb6a5"
+  },
+  "independent-replays.py": {
+    "bytes": 4186,
+    "sha256": "6bfbd4bd2952205c66b19155a4d47cc2268a1e1a7c412bc9865f2415ea0c59e7"
+  },
+  "environment.sh": {
+    "bytes": 779,
+    "sha256": "50b8da8384c3c14ba47b10e1692d1fdadb95614b96f1a014619b1a07fcfb9d5e"
+  },
+  "bin/php": {
+    "bytes": 279,
+    "sha256": "b22123a14d20c25e397066f52c68415e0a2200539e1898f9849e7c10f83258a6"
+  }
+}

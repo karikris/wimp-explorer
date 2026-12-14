@@ -1,0 +1,790 @@
+{
+  "schema_version": 1,
+  "adapter_version": 1,
+  "naming_registry_sha256": "454e27c4c1f60e06882c7adf6237629ec861c05da21e7daec04f1c692e030154",
+  "software_versions": {
+    "wimp": "0.1.0",
+    "pandas": "2.3.3",
+    "pyarrow": "26.0.0",
+    "duckdb": "2.0.0",
+    "openpyxl": "3.1.5"
+  },
+  "source_inputs": {
+    "thylakoid_scan/work/Sb_genes.tsv": "6de48c5edf42b7bff85885d2c5d70474418a5a1f5f8562958abd5af971d5952b",
+    "thylakoid_scan/work/Zm_genes.tsv": "2fa4299bba26d35972748ff625dff4ff5dd8d7922dc34d69b89a97a06fd141d9",
+    "thylakoid_scan/work/Sv_genes.tsv": "01c1a1e1df219e6f8c7bc9ea62a8a4b2511124e7612327c7a196793c00cfe586",
+    "scripts/cache/B73v3_to_B73v4.tsv": "c23305f0860e25f63c60bb4417507d6c9000f8a97c81fc0d3ca14d44607869ca",
+    "scripts/cache/B73v4_to_B73v3.tsv": "348b4af20de19f97bb19e3d0291873a16112b742bee1530caa35ec0abc7b4d1e",
+    "Datasets/Bezrytczyk et al 2021/Bezrutczyk_2021_re-analysis.xlsx": "3e104f9ad60c9f2c2591785097b13e8cb44cf17396c50a0a2704e7abb5788a1d",
+    "Chowtewutmontri 2023.xlsx": "0f1988ed72921d841e28c08d24c64348e208c260f4d32a39566af09c5cae30a3",
+    "Denton 2017.xls": "350d47b47dec6f0517387cc6e11a8dee4ca618fc09cdba3a36590b2cc18232f0",
+    "Datasets/Borba et al 2023/Borba et al 2023.xlsx": "2b9f53eb649ce48cde78c35a07ddb4d9f69091b77f1c5667d66a6937c525c650",
+    "Majeran et al 2008/SupplementalTables1-2-3-4-5-6-7-8-revised.xls": "3f88a5d117bdfe0027c234f136011b677da02afe18908ae44a264bddbffd524b",
+    "Frisio et al 2010/152694supplemental_tables-submit.xls": "4f4f08dd9fba09b302c50691d68636a5994318e69b7519eef984a33373f219e5",
+    "Calace et al 2021.xlsx": "1e145e801e753a62a7d050aaec46c776868bf747db59a659ef5f8b74f17172d1",
+    "Doring et al 2016 Sorghum supplemental.xlsx": "0b355fd7911657ccc0a56785573a8281354bc2d7aca551fc4f4996dd186d5223",
+    "Datasets/Emms et al 2016/Emms et al 2016 .tpmss.tsv": "e7d384520d884f9a781d4d2f00694b55606e744774b2df6cb5370000e7b7faa3"
+  },
+  "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+  "staging": false,
+  "orthology_run": "deed24c3046dd8c8",
+  "dataset_count": 14,
+  "observation_count": 344746,
+  "gene_count": 118932,
+  "source_workbook_sha256": "6774430a0d23c9b34dbc83f6d9b465bc5d3a603ee01309aff57346e740d3edae",
+  "files": {
+    "aliases.parquet": "1db8b88878b64b733b3c14d7a96d0d5d8ba896e93f13a53b9426ce3c58527a34",
+    "annotations.sqlite": "7f86e824b71740913a4698c4b8e206a26308e5406922c3bc70b2b25a345210c8",
+    "curation.parquet": "525be790d9ffec4175f1c7c475cd5242b12490eb274d932debcc4001ddc1aae2",
+    "datasets.parquet": "f600b7f30665cbdc61cdb1128e6a9a40f704461f5f026f210cd5fa01e9bb53ec",
+    "evolution_groups.parquet": "0a9f93f7b5aa7471568aa7734c2f180f59e670b1f2cb7ee11abb8b15f7ef77a5",
+    "evolution_members.parquet": "3ccdfac84aa253dece17efbb89053727d24df12244b1bedd10660151c4445bb2",
+    "genes.parquet": "1fd75e0fc19c96065e83e201d18c0e6bb51a8ab51e6da8702e88d2dff0faf40d",
+    "inference/cohort.json": "d033092eebad53e1574d707e74509e6e390ac53fa22d79e4709bc40b8840cc2d",
+    "inference/release.json": "476c639d27bfc5572b0f01783a4f7dd1a4a9664ec061f9e2e42c59c6b3b6513b",
+    "links.parquet": "b1e37d6b4d16826af64d9cdb26ae4d6d6e0d8eb3ae4d7e66a4f8862fcab2abb9",
+    "nix-workbook/Supplementary_Tables_S1-S17.xlsx": "5466c3eec6a47e47b29581fb4ab3808648190c50e90e31e0d9175221fb6474af",
+    "nix-workbook/Table_S12.parquet": "e27412f8e33ba2453f9d479a7ccffa597f36cbef9a963b9e4cdd7b15d5caf9e1",
+    "nix-workbook/Table_S14.parquet": "3734506107a62801bf4fe0da6ada71f3a48c4285f6352c759c67bc5480b5a25d",
+    "nix-workbook/Table_S17.parquet": "42c08a6f63e03d05c1a045d2f8b8e4e95c0b1eab845e5223eb13dd41d1b1ad53",
+    "nix-workbook/aggregates.parquet": "50e91b23c28a133f7d64dba46b9643fc224c478570d81913de0c0ae50f8c9d84",
+    "nix-workbook/features.parquet": "276f4c6deb3e4faa3d9ea13477aa492f96b4f9590eacefe55f3ef584cc1c39bd",
+    "nix-workbook/links.parquet": "6e6287cc9d0c31c306df059bcbe8dbebd607d23b93342db4dd6e95f6def20a25",
+    "nix-workbook/mapping_audit.parquet": "af63695a27724d58ec17456755bafac2d0bb7f5c2dd5ba16760a0eea53776a73",
+    "nix-workbook/observations.parquet": "6691836f5c424bbd37cd3af1078f7e132aa3280fd41bcf6084b43b10d9251a70",
+    "nix-workbook/receipt.json": "8352f2f74f8808f6ef88348c5659f85c384bbc165bc53a9adf6f464954d869df",
+    "nix-workbook/sample_measurements.parquet": "7560c94f13857d189f6a30190b4e95871d6bf126fe3ce0bb2e02c1a4d0c9518a",
+    "nix-workbook/samples.parquet": "3b46a792b330bb67fe3f52857dfc60c2494cc59a265421d5f333459bbb483c77",
+    "observations/dataset=bez/part.parquet": "559f3449981515429ab1f5d3de242118734df856707803de52771c0d7fb9c9e6",
+    "observations/dataset=borba_10h/part.parquet": "55696181163b6a8159705522a933705eeaa670d53f31e5f41a7aaf4cd9451d7f",
+    "observations/dataset=borba_6h/part.parquet": "b6aac7c889cd829019f22b9894934b0ee54efc3b2da7a10bf0ce68fa585fd955",
+    "observations/dataset=calace/part.parquet": "ac6e6c1d463f035e9a4cbef40dedad6fcdad1157484ac70e32c64e79b79f558a",
+    "observations/dataset=chang_d/part.parquet": "f3abec49b6afc54fc9873a5b9ee83dd4cabef3178058fb64411aa275a7958984",
+    "observations/dataset=chang_j/part.parquet": "3cac7469cfb55f79de566354f0f9b8e7781c84bcef1e80b189f4c89add2d4448",
+    "observations/dataset=chote_ribo/part.parquet": "ef15e5141c65a5ac4b57832d97a89fc538acc0af90bf203ed17ad07b97eb7560",
+    "observations/dataset=chote_rna/part.parquet": "96bdc847acc1caf0d1cba6d30d96aab9e03ac985d1d25a807e19c1a340497813",
+    "observations/dataset=denton/part.parquet": "4eaf57560fcc4fa4bbf10c3766b8fbd5c53118d014c889bfae195d025e8e4b9f",
+    "observations/dataset=doring/part.parquet": "c93e64391c4b4ed33f334fd23ab2ae2d5b55ab1f7cec101fb92f13fe1519a84f",
+    "observations/dataset=emms/part.parquet": "7ccfbe6ce196b164fbdd6ed6f569e7195d9ec1786aab6a3765ad8110cc2f53f4",
+    "observations/dataset=friso/part.parquet": "4a8c4265007216943dc623f0ac32d60b6dcc597047d4e6994031e9cb1f4e3b27",
+    "observations/dataset=john/part.parquet": "dfc876073fd1c274c87345a1a6096345b90ccef16446decf411bd31685fa2434",
+    "observations/dataset=li/part.parquet": "a492f0339dc98f822016853fe9f8e72f4634b454827fbed2208e58ac3c60e218",
+    "observations/dataset=majeran05/part.parquet": "94524ac4e37f5f214e6db4e210a76ee20618e1884a6d21a5adf69f4674485ab3",
+    "observations/dataset=majeran08/part.parquet": "d61cb328e3f20a97539dbec73fb8206d7a2c3eb2b0b87d38035e9b9badcf4696",
+    "observations/dataset=manandhar/part.parquet": "02e6a9b79a4446cd5536cc6741fda9b87584e6f9b81def720d3b8de841a0ab62",
+    "observations/dataset=tausta_m1cm/part.parquet": "effcd3ff47787e711806d7ef1b390ff6a33f7da6788b663bc7d62aa23b64c0ba",
+    "observations/dataset=tausta_p4cm/part.parquet": "d739609bc13409f213610b82ba24749cfb7d5e21a3a7732673916ead0495609a",
+    "observations/dataset=tausta_p9cm/part.parquet": "15579a3d1baa50fe63cceeba3a257c1b935efa1c898b96f02b4ec39f4a0a4664",
+    "observations/nix2026_cl/part.parquet": "6f3b5efdbecf891ec6e05e4a7f24451d57113bd362393e0d78144f79f4f95a82",
+    "observations/nix2026_ribaq_hl/part.parquet": "e85f9ae4384a952944e4f4a7b6afc483ccf83d42e7c7c0acc6d33b5a530b5762",
+    "observations/nix2026_ribaq_ml/part.parquet": "48eb9d316073326e75abcb14be004fc478f159bd9bcd3d99dc9d877a851f6e6d",
+    "orthology/Gene_Duplication_Events/Duplications.tsv": "a7bfc16163ab8eefd80c137530e75c83531410b2b4525652b556d7102539aaa5",
+    "orthology/Gene_Duplication_Events/SpeciesTree_Gene_Duplications_0.5_Support.txt": "f85cfa6767ac19243989c2933aa2d5b66f98c17a08f494c0dc001ff3dffd4268",
+    "orthology/Phylogenetic_Hierarchical_Orthogroups/N1.tsv": "6ab154d9a9507e2c4526f7b50c5e367924f6529f029d45840574b73d3ee07b66",
+    "orthology/Species_Tree/SpeciesTree_rooted.txt": "3bd42e625404b86002e1a4eee1f0e6fd0174ef498de76977cb4e794afd3f34b2",
+    "orthology/Species_Tree/SpeciesTree_rooted_node_labels.txt": "f5414aee66a989d137ed3fd7f32f428dfe834923d19404d0290f9b57094b5e88",
+    "relationship-audit/memberships.csv": "2920f53f38b997b1b6684af097e80c9d4a700cc17bf58857cf48ebf567423d3d",
+    "relationship-audit/ortholog-pairs.csv": "f933d081e6e8d2e69bf6fff7a2c9cac6443947843a89d04bc562f0d8ffa09571",
+    "relationship-audit/summary.json": "56ce7c6375e7a9276b8d19fa362a304873dffbf661737b3290e5ba121c58c527",
+    "species.parquet": "a62c41ead4f754aa82649406d3aeb861d70bf9994f649f031dc95bb5032e050a",
+    "translation_effects.parquet": "0d54fa32de90d44d763cb7c614306c558f4e93f1ab2529691433f123d5f7c074",
+    "release_inventory.parquet": "23e19011b257c326331c7372b3e12db5a45f526a0d5eb07811f6fc8837ef0354"
+  },
+  "parent_release": "2026-12-04-annotation-weissmann-07",
+  "parent_manifest_sha256": "d9a40f412f6ce4152d426a3d9850bf9bf5b8cc18d7161dad1e1d7d0608712df4",
+  "nix": {
+    "source_rows": 3327,
+    "protein_groups": 3327,
+    "mapped_groups": 3282,
+    "missing_both": 814,
+    "contrasts_with_effect": 2087,
+    "measurements": 6654,
+    "source_sha256": "8d2e0b1f34a9e879e01b2ca40ef0dc1f6c8dead1ad87b2fcc8e47045ed87bd41",
+    "reference_manifest_sha256": "fd397eba9f9c35ea1b3b8b4c5058571989636dac8678b64894bd05cb9cdefb66",
+    "source_group_count": 3327,
+    "added_reference_genes": 50,
+    "admission": "User-authorized versioned Nix preprint; CL only; FL source unverified"
+  },
+  "translation_validation": {
+    "records": 9476,
+    "source_sha256": "0f1988ed72921d841e28c08d24c64348e208c260f4d32a39566af09c5cae30a3",
+    "cache_sha256": "8af4b62765da494dadb3c4b48c23ec0efd279cc6ff67dafe7549e437207c7f4d",
+    "orientation": "native XTAIL log2(BS/M TE); not computed by subtracting displayed effects"
+  },
+  "relationship_contract": {
+    "schema_version": 1,
+    "run_id": "deed24c3046dd8c8",
+    "species": [
+      "Sb",
+      "Sv",
+      "Zm"
+    ],
+    "inference_species_count": 10,
+    "inference_species": [
+      "Ag",
+      "Ca",
+      "Cp",
+      "Pn",
+      "Sb",
+      "Si",
+      "Ssp",
+      "Sv",
+      "Tt",
+      "Zm"
+    ],
+    "default_scope": "direct_orthologs",
+    "source_index_sha256": "d9af2897984d213ac0a5238276674d39d35486678db8b20e4a374ac6df6c9cae"
+  },
+  "relationship_audit": {
+    "ortholog_pairs": {
+      "shared": 98998
+    },
+    "denton_associations": {},
+    "genes": 111776,
+    "groups": 39353,
+    "same_species_paralog_pairs": 156556,
+    "expression_used_for_classification": false
+  },
+  "curated_name_review": {
+    "aox1a": {
+      "deed24c3046dd8c8:OG0004641": [
+        "SEVIR.7G235400",
+        "Sobic.006G202500",
+        "Zm00001d002436"
+      ],
+      "deed24c3046dd8c8:OG0013221": [
+        "SEVIR.1G291700",
+        "Sobic.004G270500",
+        "Zm00001d017727"
+      ]
+    },
+    "curt1a": {
+      "deed24c3046dd8c8:OG0003954": [
+        "SEVIR.1G314700",
+        "SEVIR.4G118700",
+        "Sobic.004G249800",
+        "Sobic.010G109500",
+        "Zm00001d037323",
+        "Zm00001d051785"
+      ],
+      "deed24c3046dd8c8:OG0009484": [
+        "Zm00001d032232"
+      ],
+      "deed24c3046dd8c8:OG0082211": [
+        "Zm00001d027456"
+      ]
+    },
+    "curt1b": {
+      "deed24c3046dd8c8:OG0010965": [
+        "Zm00001d029745"
+      ],
+      "deed24c3046dd8c8:OG0019190": [
+        "SEVIR.2G319600",
+        "Sobic.002G297300",
+        "Zm00001d021370"
+      ]
+    },
+    "curt1d": {
+      "deed24c3046dd8c8:OG0004244": [
+        "SEVIR.2G246000",
+        "Sobic.002G230800",
+        "Zm00001d005926"
+      ],
+      "deed24c3046dd8c8:OG0009208": [
+        "Zm00001d018130",
+        "Zm00001d052184"
+      ]
+    },
+    "deg2": {
+      "deed24c3046dd8c8:OG0009616": [
+        "SEVIR.3G040700",
+        "Sobic.009G042200",
+        "Zm00001d024830"
+      ],
+      "deed24c3046dd8c8:OG0011734": [
+        "Zm00001d000230"
+      ]
+    },
+    "dhar (cytosolic; former 'dhar3' rows)": {
+      "deed24c3046dd8c8:OG0002694": [
+        "Sobic.009G017800"
+      ],
+      "deed24c3046dd8c8:OG0010193": [
+        "SEVIR.3G061500",
+        "Sobic.009G017732",
+        "Zm00001d011034",
+        "Zm00001d011035",
+        "Zm00001d035595"
+      ]
+    },
+    "executer1": {
+      "deed24c3046dd8c8:OG0010896": [
+        "SEVIR.9G214500",
+        "Sobic.001G214300",
+        "Zm00001d013984",
+        "Zm00001d032659"
+      ],
+      "deed24c3046dd8c8:OG0011416": [
+        "SEVIR.2G450500"
+      ]
+    },
+    "executer2": {
+      "deed24c3046dd8c8:OG0006824": [
+        "Zm00001d018376",
+        "Zm00001d023672"
+      ],
+      "deed24c3046dd8c8:OG0007014": [
+        "SEVIR.5G071200",
+        "Sobic.003G102500",
+        "Zm00001d008422",
+        "Zm00001d040155"
+      ]
+    },
+    "gs2": {
+      "deed24c3046dd8c8:OG0015210": [
+        "Zm00001d026501"
+      ],
+      "deed24c3046dd8c8:OG0017862": [
+        "SEVIR.3G024800",
+        "Sobic.006G249400"
+      ]
+    },
+    "ndhm": {
+      "deed24c3046dd8c8:OG0020932": [
+        "SEVIR.7G193300",
+        "Sobic.006G162200",
+        "Zm00001d002815"
+      ],
+      "deed24c3046dd8c8:OG0082705": [
+        "Zm00001d025952"
+      ]
+    },
+    "nr1": {
+      "deed24c3046dd8c8:OG0006293": [
+        "SEVIR.6G184900",
+        "Sobic.007G153900",
+        "Zm00001d031769",
+        "Zm00001d049995"
+      ],
+      "deed24c3046dd8c8:OG0013089": [
+        "SEVIR.1G341300",
+        "Sobic.004G312500",
+        "Zm00001d018206",
+        "Zm00001d052139"
+      ],
+      "deed24c3046dd8c8:OG0022709": [
+        "SEVIR.1G216400",
+        "Sobic.004G196101",
+        "Zm00001d017025"
+      ]
+    },
+    "pht4;1": {
+      "deed24c3046dd8c8:OG0003310": [
+        "Zm00001d011147",
+        "Zm00001d044513"
+      ],
+      "deed24c3046dd8c8:OG0013169": [
+        "SEVIR.5G037100",
+        "Sobic.003G133700",
+        "Zm00001d008226"
+      ]
+    },
+    "roqh1": {
+      "deed24c3046dd8c8:OG0001957": [
+        "Zm00001d040325"
+      ],
+      "deed24c3046dd8c8:OG0010990": [
+        "SEVIR.9G404000",
+        "Sobic.001G368600",
+        "Zm00001d029200",
+        "Zm00001d047463"
+      ],
+      "deed24c3046dd8c8:OG0024867": [
+        "Zm00001d032783",
+        "Zm00001d037076",
+        "Zm00001d040326"
+      ]
+    },
+    "sal1/pap": {
+      "deed24c3046dd8c8:OG0010539": [
+        "SEVIR.7G291600",
+        "Sobic.008G062300",
+        "Zm00001d023695"
+      ],
+      "deed24c3046dd8c8:OG0011946": [
+        "SEVIR.1G364100",
+        "Sobic.004G337000",
+        "Zm00001d051988"
+      ],
+      "deed24c3046dd8c8:OG0013435": [
+        "SEVIR.7G291500",
+        "Sobic.008G062400",
+        "Zm00001d023698"
+      ]
+    },
+    "sod (not chloroplastic)": {
+      "deed24c3046dd8c8:OG0004079": [
+        "Zm00001d014632",
+        "Zm00001d025106",
+        "Zm00001d045384"
+      ],
+      "deed24c3046dd8c8:OG0004825": [
+        "Zm00001d007096"
+      ]
+    },
+    "sod (truncated)": {
+      "deed24c3046dd8c8:OG0004079": [
+        "Zm00001d024193"
+      ],
+      "deed24c3046dd8c8:OG0081568": [
+        "Zm00001d024101"
+      ]
+    },
+    "sod1": {
+      "deed24c3046dd8c8:OG0001760": [
+        "SEVIR.2G434700",
+        "Sobic.002G407900",
+        "Zm00001d022505"
+      ],
+      "deed24c3046dd8c8:OG0006261": [
+        "SEVIR.9G407100",
+        "Sobic.001G371900",
+        "Zm00001d047479"
+      ],
+      "deed24c3046dd8c8:OG0082272": [
+        "Zm00001d029170"
+      ]
+    },
+    "soq1": {
+      "deed24c3046dd8c8:OG0008529": [
+        "Zm00001d028915"
+      ],
+      "deed24c3046dd8c8:OG0016800": [
+        "SEVIR.9G431000",
+        "Sobic.001G393300"
+      ]
+    },
+    "zep": {
+      "deed24c3046dd8c8:OG0005883": [
+        "SEVIR.7G124500",
+        "Sobic.006G097500",
+        "Zm00001d003512",
+        "Zm00001d025545"
+      ],
+      "deed24c3046dd8c8:OG0024368": [
+        "Zm00001d003513",
+        "Zm00001d025544"
+      ]
+    }
+  },
+  "retired_datasets": [
+    "borba_6h",
+    "chang_d",
+    "chang_j",
+    "li",
+    "majeran05",
+    "manandhar",
+    "nix2026_cl",
+    "tausta_m1cm",
+    "tausta_p4cm"
+  ],
+  "homology_assets_release": "2026-12-09-all-maize-pub-v1-reconstructed",
+  "nix_workbook": {
+    "source_sha256": "5466c3eec6a47e47b29581fb4ab3808648190c50e90e31e0d9175221fb6474af",
+    "source_groups": 3284,
+    "comparison_groups": 3058,
+    "observations": 6568,
+    "raw_sample_slots": 59112,
+    "samples": 18,
+    "mean_checks": 19704,
+    "mapping_status": {
+      "exact_source_reference": 3284
+    },
+    "qc": {
+      "unflagged": 3045,
+      "T2": 219,
+      "T1": 18,
+      "T3": 2
+    },
+    "exact_old_group_overlap": 3265,
+    "old_only_keys": [
+      "A0A4U6SSI6",
+      "A0A4U6SUV4",
+      "A0A4U6SZU2",
+      "A0A4U6T1K8;A0A4U6SYS0",
+      "A0A4U6T2U9",
+      "A0A4U6T3N5",
+      "A0A4U6T558",
+      "A0A4U6TGK8",
+      "A0A4U6TH58",
+      "A0A4U6TQB9",
+      "A0A4U6TR14",
+      "A0A4U6U000",
+      "A0A4U6U0C2",
+      "A0A4U6U0F7",
+      "A0A4U6U3Q9",
+      "A0A4U6U9H1;A0A4U6UEI8;A0A4U6UD94;A0A4U6UBB2;A0A4V6D607;A0A4U6UCQ0",
+      "A0A4U6UA84",
+      "A0A4U6UEI9",
+      "A0A4U6UFX9",
+      "A0A4U6UHQ0",
+      "A0A4U6UKV6",
+      "A0A4U6URI7;A0A4U6T7B0",
+      "A0A4U6US69",
+      "A0A4U6UTZ8",
+      "A0A4U6UVN5",
+      "A0A4U6UYI3",
+      "A0A4U6V3L8",
+      "A0A4U6V3Q5",
+      "A0A4U6V5L8",
+      "A0A4U6V5N8",
+      "A0A4U6V5T2",
+      "A0A4U6V8P4;A0A4U6V8Q4",
+      "A0A4U6V9V9",
+      "A0A4U6VAS6;A0A4U6V8T6",
+      "A0A4U6VAT5",
+      "A0A4U6VBC6",
+      "A0A4U6VEK9",
+      "A0A4U6VJ68;A0A4U6STT8",
+      "A0A4U6VKM4",
+      "A0A4U6VNQ5",
+      "A0A4U6VPB1;A0A4U6VPR3",
+      "A0A4U6VPT7;A0A4V6DAX4;A0A4U6VSB5;A0A4U6VPY2",
+      "A0A4U6VQ48",
+      "A0A4U6VQI0;A0A4U6VC48",
+      "A0A4U6VXS2",
+      "A0A4U6W093",
+      "A0A4U6W4W3",
+      "A0A4U6W4W4;A0A4U6W6P9",
+      "A0A4U6W5M7",
+      "A0A4U6W651",
+      "A0A4U6W6C7",
+      "A0A4U6W732",
+      "A0A4U6W7I6",
+      "A0A4U6W865;A0A4U6WDD1;A0A4U6WCZ0",
+      "A0A4U6WDH3",
+      "A0A4U6WE15",
+      "A0A4U6WHV0",
+      "A0A4U6WIN3;A0A4V6Y8R9",
+      "A0A4U6WJA0",
+      "A0A4V6D7M5",
+      "A0A4V6D7Y7",
+      "A0A4V6Y8A5"
+    ],
+    "new_only_keys": [
+      "A0A4U6SV41",
+      "A0A4U6SY48",
+      "A0A4U6TBV2",
+      "A0A4U6TFQ8;A0A4U6TKI6",
+      "A0A4U6TW25;A0A4U6TTE0;A0A4U6TUY9",
+      "A0A4U6TYY4",
+      "A0A4U6U7T3",
+      "A0A4U6UD90;A0A4U6VDR0;A0A4U6V7X7;A0A4U6UK07;A0A4U6UK97;A0A4U6URN6",
+      "A0A4U6UVM6",
+      "A0A4U6VG20",
+      "A0A4U6VH97",
+      "A0A4U6VI21;A0A4U6VFU3",
+      "A0A4U6VIS0",
+      "A0A4U6WDW2",
+      "A0A4V6D8H1",
+      "A0A4V6Y8H4",
+      "B5QSJ9;A0A4U6TPS1",
+      "Q65C79",
+      "V9SBV7"
+    ],
+    "processing_version": "nix_ribaq_workbook_v1",
+    "active_datasets": [
+      "nix2026_ribaq_ml",
+      "nix2026_ribaq_hl"
+    ],
+    "citation_status": "supplied_workbook_unverified",
+    "source_authorization": "user_requested_workbook_replacement",
+    "inventory_file": "nix-workbook/features.parquet"
+  },
+  "bezrutczyk_reanalysis": {
+    "source_file": "Datasets/Bezrytczyk et al 2021/Bezrutczyk_2021_re-analysis.xlsx",
+    "source_sheet": "Data_BS_vs_M",
+    "source_sha256": "3e104f9ad60c9f2c2591785097b13e8cb44cf17396c50a0a2704e7abb5788a1d",
+    "effect_column": "log2_BS_over_M",
+    "effect_unit": "log2(BS/M)",
+    "gene_count": 46430,
+    "tested_gene_count": 20848,
+    "detected_not_tested_gene_count": 3732,
+    "not_detected_gene_count": 21850,
+    "significance_filter": false,
+    "attribution": "Reanalyzed from Bezrutczyk et al. (2021) raw data (GEO GSE157757) using the authors' published method.",
+    "reanalysis_caveat": "4042 retained cells versus 3763 reported; author cell set and p-values not reproduced",
+    "cell_level_statistics": "Provenance only; no biological-replicate significance claim"
+  },
+  "homology_build_sha256": "26e58058f1c3f30991c56989e33a7d33f9290f46fcb0ee4ac28e2edab07b63b5",
+  "public_datasets": [
+    "bez",
+    "borba_10h",
+    "calace",
+    "chote_ribo",
+    "chote_rna",
+    "denton",
+    "doring",
+    "emms",
+    "friso",
+    "john",
+    "majeran08",
+    "nix2026_ribaq_hl",
+    "nix2026_ribaq_ml",
+    "tausta_p9cm"
+  ],
+  "default_datasets": [
+    "bez",
+    "borba_10h",
+    "calace",
+    "chote_ribo",
+    "chote_rna",
+    "denton",
+    "doring",
+    "emms",
+    "friso",
+    "john",
+    "majeran08",
+    "nix2026_ribaq_ml",
+    "tausta_p9cm"
+  ],
+  "archive_dataset_count": 23,
+  "archive_observation_count": 559995,
+  "effect_orientation": "log2(BS/M)",
+  "annotation_index": 3,
+  "annotation_catalogue": {
+    "priority": {
+      "weissmann_annotation": "Weissmann 2021",
+      "nix_annotation": "Nix",
+      "refgen_5_annotation": "RefGen_5",
+      "maizegdb_v4_annotation": "MaizeGDB v4",
+      "arabidopsis_best_hit": "A. thaliana best hit",
+      "swiss_prot_name": "Swiss-Prot",
+      "mercator_family": "Mercator4",
+      "orthology_annotation": "OrthoFinder"
+    },
+    "search_fields": [
+      "id",
+      "symbol",
+      "alias",
+      "gene_name",
+      "arabidopsis_agi",
+      "arabidopsis_symbol",
+      "mercator_family",
+      "swiss_prot_name",
+      "arabidopsis_description",
+      "literature_name",
+      "assembly_description",
+      "mercator_term",
+      "orthology_name"
+    ],
+    "display_priority": [
+      "Weissmann 2021",
+      "Nix",
+      "RefGen_5",
+      "MaizeGDB v4",
+      "A. thaliana best hit",
+      "Swiss-Prot",
+      "Mercator4",
+      "OrthoFinder"
+    ],
+    "evidence_only": {},
+    "versions": {
+      "Nix": "5466c3eec6a47e47b29581fb4ab3808648190c50e90e31e0d9175221fb6474af",
+      "Weissmann 2021": "10.1093/gbe/evaa251",
+      "RefGen_5": "Zm00001eb.1",
+      "MaizeGDB v4": "Zm00001d.2",
+      "A. thaliana best hit": {
+        "reference_sha256": "084775e9ad341b0a133ff2d51c68f19a697f2d4a325cd8751ef548c418a3643d",
+        "species": {
+          "Sb": {
+            "api": "https://files.jgi.doe.gov/phytozome_file_list/?genome_id=454",
+            "download_sha256": "e7024e1a33ed6895dd9299ed4c3bbb8f50a44d9952b9d67ad31293257a35bf07",
+            "loci_with_hit": 25863,
+            "loci_with_joined_symbol": 12710,
+            "matched_loci": 34027,
+            "name": "Sbicolor_454_v3.1.1.P14.annotation_info.txt.gz",
+            "provider_md5": "5e0ae36c5f5355b2c0d97783eb8a256c",
+            "rows": 47121,
+            "unmatched_rows": 116,
+            "url": "https://portal.nersc.gov/cfs/plant/phytozome_bundle/Sbicolor/Sbicolor_454_v3.1.1.P14.annotation_info.txt.gz"
+          },
+          "Sv": {
+            "api": "https://files.jgi.doe.gov/phytozome_file_list/?genome_id=500",
+            "download_sha256": "abed8fd0ca6f70cb987d14d15cb82c41d13139ecf550fb22f69ca7ff13cc4c3f",
+            "loci_with_hit": 27516,
+            "loci_with_joined_symbol": 13246,
+            "matched_loci": 38330,
+            "name": "Sviridis_500_v2.1.P14.annotation_info.txt.gz",
+            "provider_md5": null,
+            "rows": 52459,
+            "unmatched_rows": 4,
+            "url": "https://portal.nersc.gov/cfs/plant/phytozome_bundle/Sviridis/Sviridis_500_v2.1.P14.annotation_info.txt.gz"
+          },
+          "Zm": {
+            "api": "https://files.jgi.doe.gov/phytozome_file_list/?genome_id=493",
+            "download_sha256": "260bafc2d46b78c8cd262add5efa9e602e9100af48fbf1bef32f6a5377ff072b",
+            "loci_with_hit": 34070,
+            "loci_with_joined_symbol": 17038,
+            "matched_loci": 39324,
+            "name": "Zmays_493_RefGen_V4.P14.annotation_info.txt.gz",
+            "provider_md5": "d4605cf3205155b67f9b2fe9ad1f14d6",
+            "rows": 131496,
+            "unmatched_rows": 178,
+            "url": "https://portal.nersc.gov/cfs/plant/phytozome_bundle/Zmays/Zmays_493_RefGen_V4.P14.annotation_info.txt.gz"
+          }
+        },
+        "status": "complete"
+      },
+      "Swiss-Prot": "Mercator4 v9.0 job snapshots",
+      "Mercator4": {
+        "Zm_table.zip": [
+          "Zea_mays_B73_RefGen_v4_pep_all_mercator_v9.0_table.tsv",
+          "63a58b19b9b5ab60cfdeaef10eb460e7551735e00497897790a9b6205874f3be"
+        ],
+        "Zm_mapping.zip": [
+          "Zea_mays_B73_RefGen_v4_pep_all_mercator_v9.0_mapping.txt",
+          "0c78b5acd46e04a3976f552c3314404caf6bd03bd0a20a83fc3e8802c4bfac21"
+        ],
+        "Zm_annotated.zip": [
+          "Zea_mays_B73_RefGen_v4_pep_all_mercator_v9.0_annotated.fa",
+          "12cdeb1393fa2dd9d071364c21fbb98f0363d5bb27b090b83676c207a1586f39"
+        ],
+        "Sb_table.zip": [
+          "Sorghum_bicolor_Sorghum_bicolor_NCBIv3_pep_all_mercator_v9.0_table.tsv",
+          "5c18e3a4a38e864f3147b9b91931c67faaf3a13765c2028fa844699cc68950c9"
+        ],
+        "Sb_mapping.zip": [
+          "Sorghum_bicolor_Sorghum_bicolor_NCBIv3_pep_all_mercator_v9.0_mapping.txt",
+          "85770fc59cdf8eb7fc07344ff93c3fb5794a82addbce8fcb192cbb30e95d67b6"
+        ],
+        "Sb_annotated.zip": [
+          "Sorghum_bicolor_Sorghum_bicolor_NCBIv3_pep_all_mercator_v9.0_annotated.fa",
+          "10232e990bfa070b74d74abf0595a7f04c3d09be0572293a2d6da093b95e1115"
+        ],
+        "Sv_table.zip": [
+          "Setaria_viridis_Setaria_viridis_v2_0_pep_all_mercator_v9.0_table.tsv",
+          "5fde8b41c5a191935d2378a05e1d249c276acd2ec78e142f2b6658f0a87dffbd"
+        ],
+        "Sv_mapping.zip": [
+          "Setaria_viridis_Setaria_viridis_v2_0_pep_all_mercator_v9.0_mapping.txt",
+          "e79329a98b3f736a5b8fa0df225f6d9a64b1d82510c730dd78f27bda8de8ca0d"
+        ],
+        "Sv_annotated.zip": [
+          "Setaria_viridis_Setaria_viridis_v2_0_pep_all_mercator_v9.0_annotated.fa",
+          "f2816332e2c9e3ae58ae3176c44720c82e355efc1e351f540e6df7eae9bdc8c7"
+        ]
+      },
+      "OrthoFinder": "deed24c3046dd8c8",
+      "reference_aliases": {
+        "AT3G01310": "VIH2",
+        "AT5G15070": "VIH1",
+        "study": "PMC4558690"
+      },
+      "maize_inputs": {
+        "B73v4_to_B73v5.tsv": {
+          "sha256": "7bd5ed2692235b1eec100022c35fdab17075db58515393c6d32ee53824924cee",
+          "url": "https://download.maizegdb.org/Pan-genes/B73_gene_xref/B73v4_to_B73v5.tsv"
+        },
+        "B73v5_to_B73v4.tsv": {
+          "sha256": "53fba09a655cb25c4c686c10b3c84eb6c8b481f40149cb0d8e07e931fcd406a4",
+          "url": "https://download.maizegdb.org/Pan-genes/B73_gene_xref/B73v5_to_B73v4.tsv"
+        },
+        "maizemine-aliases.tsv": {
+          "sha256": "60436010f145dfeac2724c7122f7cf25dc24d18c89e4fe946000e84b66e51f63",
+          "url": "https://maizemine.rnet.missouri.edu/maizemine/service/query/results?query=%3Cquery+model%3D%22genomic%22+view%3D%22Gene.primaryIdentifier+Gene.aliases.identifier+Gene.aliases.source%22+sortOrder%3D%22Gene.primaryIdentifier+asc+Gene.aliases.identifier+asc%22%3E%3Cconstraint+path%3D%22Gene.aliases.source%22+op%3D%22%3D%22+value%3D%22AGPv4_Zm00001d.2%22+code%3D%22A%22+%2F%3E%3C%2Fquery%3E&format=tab"
+        },
+        "v4GO.gz": {
+          "sha256": "77520c9bdfa7cf324a54ff4fab228f6f676e72cfb0a692aa5edc99011a2106ce",
+          "url": "https://download.maizegdb.org/Zm-B73-REFERENCE-GRAMENE-4.0/Zm-B73-REFERNECE-GRAMENE-4.0-GMs-GOTerms.csv.gz"
+        },
+        "v5GO.gz": {
+          "sha256": "8cb667c5113ede927655b2f24dd7c92e4ec031007b698191ae562b1aaee2fad9",
+          "url": "https://download.maizegdb.org/Zm-B73-REFERENCE-NAM-5.0/Zm-B73-REFERENCE-NAM-5.0-GMs-GOTerms.csv.gz"
+        },
+        "v5loci.gz": {
+          "sha256": "da37e3abadd6725c6f1a940207639dd54ae9324098558dfa60f3cf1ed01845ff",
+          "url": "https://download.maizegdb.org/Zm-B73-REFERENCE-NAM-5.0/Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1.genemodel_locus.txt.gz"
+        },
+        "v5protein.gz": {
+          "sha256": "0fc902a74b79af6c7f6d110b9843cf636a30392537852aad6ac31ce3457e82f2",
+          "url": "https://download.maizegdb.org/Zm-B73-REFERENCE-NAM-5.0/Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1.protein.fa.gz"
+        }
+      },
+      "mapping_release": "cf7b3b6db21954c62158bbc65568d1d469a9d94a4e5b7e3a5fd5ac7e1af7e881"
+    },
+    "counts": {
+      "mapping": {
+        "approved": 26308,
+        "mine_only": 94,
+        "conflicting_reciprocal": 55,
+        "maize_loci": 46430,
+        "candidate_pairs": 38844,
+        "v5_models": 44303
+      },
+      "phytozome": {
+        "loci_with_hit": 87449,
+        "loci_with_symbol": 42994
+      }
+    },
+    "winners": {
+      "Zm": {
+        "Unlabelled": 11995,
+        "Swiss-Prot": 338,
+        "Mercator4": 346,
+        "MaizeGDB v4": 2153,
+        "A. thaliana best hit": 22883,
+        "RefGen_5": 8665,
+        "OrthoFinder": 47,
+        "Weissmann 2021": 3
+      },
+      "Sv": {
+        "Nix": 3075,
+        "A. thaliana best hit": 23790,
+        "Unlabelled": 10869,
+        "Mercator4": 299,
+        "Swiss-Prot": 193,
+        "OrthoFinder": 158
+      },
+      "Sb": {
+        "Unlabelled": 8210,
+        "Swiss-Prot": 227,
+        "Mercator4": 325,
+        "OrthoFinder": 204,
+        "A. thaliana best hit": 25147,
+        "Weissmann 2021": 5
+      }
+    },
+    "review": {
+      "Zm": {
+        "not_compared": 12498,
+        "isoform_annotation_disagreement": 2040,
+        "flagged": 18808,
+        "evaluated_clear": 15124,
+        "v4_v5_mapping_ambiguous": 6356,
+        "protein_sequence_changed": 11686,
+        "mapping_sources_disagree": 3092,
+        "species_name_disagreement": 1
+      },
+      "Sv": {
+        "not_compared": 32021,
+        "evaluated_clear": 6036,
+        "isoform_annotation_disagreement": 286,
+        "flagged": 327,
+        "orthology_donors_disagree": 41
+      },
+      "Sb": {
+        "not_compared": 27974,
+        "evaluated_clear": 5832,
+        "isoform_annotation_disagreement": 279,
+        "flagged": 312,
+        "orthology_donors_disagree": 33
+      }
+    }
+  },
+  "evidence_policy": "december-8020",
+  "selection_revision": "2026-12-03-nix-600-opt-in",
+  "tausta_section14_unresolved": "exclude",
+  "science_policy_id": "publication-2026-12-07",
+  "science_policy_sha256": "9c32e927187d8279ef631d7d5f2a3a59bdc1b34b180e2d93c59bcab967448180"
+}

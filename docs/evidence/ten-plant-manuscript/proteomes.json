@@ -1,0 +1,72 @@
+[
+  {
+    "input": "Ag.fa",
+    "loci": 88435,
+    "expected_sha256": "d884a5a920bb752276bcc0e0e5896f49e2dab03d72146eceeb9143a0443096ca",
+    "observed_sha256": "d884a5a920bb752276bcc0e0e5896f49e2dab03d72146eceeb9143a0443096ca",
+    "verified": true
+  },
+  {
+    "input": "Ca.fa",
+    "loci": 36510,
+    "expected_sha256": "db6e2d8476772c31dd2a0f53098d2af1d94d431039bba66ffe554fb1f3217007",
+    "observed_sha256": "db6e2d8476772c31dd2a0f53098d2af1d94d431039bba66ffe554fb1f3217007",
+    "verified": true
+  },
+  {
+    "input": "Cp.fa",
+    "loci": 65485,
+    "expected_sha256": "368867579039353ab2a7806a4a0b6d02bd18b36b768c8a8bd448b954e00e4296",
+    "observed_sha256": "368867579039353ab2a7806a4a0b6d02bd18b36b768c8a8bd448b954e00e4296",
+    "verified": true
+  },
+  {
+    "input": "Pn.fa",
+    "loci": 45090,
+    "expected_sha256": "ac08ebd7e0cd47ae5aa215b1c8818916ff6f4eb1e02842365f034111ff742fb6",
+    "observed_sha256": "ac08ebd7e0cd47ae5aa215b1c8818916ff6f4eb1e02842365f034111ff742fb6",
+    "verified": true
+  },
+  {
+    "input": "Sb.fa",
+    "loci": 34118,
+    "expected_sha256": "7d7e94451079217e3ac56f14003753587a68de2a06c8a6daabce715076db4625",
+    "observed_sha256": "7d7e94451079217e3ac56f14003753587a68de2a06c8a6daabce715076db4625",
+    "verified": true
+  },
+  {
+    "input": "Si.fa",
+    "loci": 34584,
+    "expected_sha256": "1bc0b19e08f9883f0508ab3df2025a63acd5de9b215a8fcd89d05485c95219f6",
+    "observed_sha256": "1bc0b19e08f9883f0508ab3df2025a63acd5de9b215a8fcd89d05485c95219f6",
+    "verified": true
+  },
+  {
+    "input": "Ssp.fa",
+    "loci": 53284,
+    "expected_sha256": "61f3608cb58681006e28cb52f93e63c886a97d0e7e2aea19053abf8c4144f764",
+    "observed_sha256": "61f3608cb58681006e28cb52f93e63c886a97d0e7e2aea19053abf8c4144f764",
+    "verified": true
+  },
+  {
+    "input": "Sv.fa",
+    "loci": 38334,
+    "expected_sha256": "073d48955669923ad649d83db838506f9a44d14180ac1d18ba28971795d75e09",
+    "observed_sha256": "073d48955669923ad649d83db838506f9a44d14180ac1d18ba28971795d75e09",
+    "verified": true
+  },
+  {
+    "input": "Tt.fa",
+    "loci": 43880,
+    "expected_sha256": "61450306d132d3bce79b5851d03d47efcc3991b72318cc62280b0aa8000d3331",
+    "observed_sha256": "61450306d132d3bce79b5851d03d47efcc3991b72318cc62280b0aa8000d3331",
+    "verified": true
+  },
+  {
+    "input": "Zm.fa",
+    "loci": 39324,
+    "expected_sha256": "f0ca41203f49d896b8f696a811feba535786dce05a6752e4f5c578a140a66997",
+    "observed_sha256": "f0ca41203f49d896b8f696a811feba535786dce05a6752e4f5c578a140a66997",
+    "verified": true
+  }
+]

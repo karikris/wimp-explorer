@@ -1,0 +1,11 @@
+{
+  "TPM": "Transcripts per million, expressing a transcript’s share of the sample after length adjustment and normalisation to a total of one million.",
+  "RPKM": "Reads per kilobase of transcript per million mapped reads, accounting for both transcript length and sequencing depth.",
+  "Footprint RPKM": "Length- and depth-normalised counts of ribosome-protected fragments, reflecting both transcript abundance and ribosome loading.",
+  "CPM": "Counts per million reads in the library, permitting comparison of a given gene across samples without adjustment for transcript length.",
+  "SCT-corrected UMI per cell": "Mean SCTransform-corrected count of unique molecular identifiers per cell, within each cell population.",
+  "Spectral counts": "Number of mass spectra assigned to a protein or protein group in a given preparation.",
+  "nSAF × 1,000": "A protein’s contribution to total length-adjusted spectral counts, expressed as a normalised spectral abundance factor multiplied by 1,000.",
+  "Normalised abundance": "Precursor-ion intensity after between-sample normalisation, permitting comparison of protein abundance within the Calace study.",
+  "riBAQ (ppm)": "Relative intensity-based absolute quantification, expressing each protein’s intensity as parts per million of total iBAQ after adjustment for the number of theoretical peptides."
+}

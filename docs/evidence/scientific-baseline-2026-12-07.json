@@ -1,0 +1,1737 @@
+{
+  "schema_version": 1,
+  "captured_for": "Phases B-D scientific regression baseline (Steps 3-6)",
+  "release_id": "2026-12-02-expression-deed24c3046dd8c8",
+  "manifest_sha256": "bd844309bc0473449cea080b59b7f905da0f9315fe9bddd84b63451037caa7ea",
+  "pinned_historical_manifests": {
+    "2026-12-04-annotation-weissmann-07": "d9a40f412f6ce4152d426a3d9850bf9bf5b8cc18d7161dad1e1d7d0608712df4"
+  },
+  "counts": {
+    "all_datasets": 23,
+    "public_datasets": 14,
+    "archived_datasets": 9,
+    "observations": 559995,
+    "genes": 118932,
+    "links": 522418,
+    "aliases": 1161095
+  },
+  "public_datasets": [
+    "bez",
+    "borba_10h",
+    "calace",
+    "chote_ribo",
+    "chote_rna",
+    "denton",
+    "doring",
+    "emms",
+    "friso",
+    "john",
+    "majeran08",
+    "nix2026_ribaq_hl",
+    "nix2026_ribaq_ml",
+    "tausta_p9cm"
+  ],
+  "archived_datasets": [
+    "borba_6h",
+    "chang_d",
+    "chang_j",
+    "li",
+    "majeran05",
+    "manandhar",
+    "nix2026_cl",
+    "tausta_m1cm",
+    "tausta_p4cm"
+  ],
+  "dataset_coverage": {
+    "bez": {
+      "public": true,
+      "observations": 46430,
+      "exact_mapped": 46430,
+      "multi_locus_mapped": 0,
+      "unresolved": 0
+    },
+    "borba_10h": {
+      "public": true,
+      "observations": 39295,
+      "exact_mapped": 30119,
+      "multi_locus_mapped": 2333,
+      "unresolved": 6843
+    },
+    "borba_6h": {
+      "public": false,
+      "observations": 39295,
+      "exact_mapped": 30119,
+      "multi_locus_mapped": 2333,
+      "unresolved": 6843
+    },
+    "calace": {
+      "public": true,
+      "observations": 1376,
+      "exact_mapped": 1376,
+      "multi_locus_mapped": 0,
+      "unresolved": 0
+    },
+    "chang_d": {
+      "public": false,
+      "observations": 39475,
+      "exact_mapped": 30121,
+      "multi_locus_mapped": 2334,
+      "unresolved": 7020
+    },
+    "chang_j": {
+      "public": false,
+      "observations": 14338,
+      "exact_mapped": 11412,
+      "multi_locus_mapped": 750,
+      "unresolved": 2176
+    },
+    "chote_ribo": {
+      "public": true,
+      "observations": 39324,
+      "exact_mapped": 39324,
+      "multi_locus_mapped": 0,
+      "unresolved": 0
+    },
+    "chote_rna": {
+      "public": true,
+      "observations": 39324,
+      "exact_mapped": 39324,
+      "multi_locus_mapped": 0,
+      "unresolved": 0
+    },
+    "denton": {
+      "public": true,
+      "observations": 39475,
+      "exact_mapped": 30121,
+      "multi_locus_mapped": 2334,
+      "unresolved": 7020
+    },
+    "doring": {
+      "public": true,
+      "observations": 34211,
+      "exact_mapped": 34027,
+      "multi_locus_mapped": 0,
+      "unresolved": 184
+    },
+    "emms": {
+      "public": true,
+      "observations": 22541,
+      "exact_mapped": 22524,
+      "multi_locus_mapped": 0,
+      "unresolved": 17
+    },
+    "friso": {
+      "public": true,
+      "observations": 923,
+      "exact_mapped": 680,
+      "multi_locus_mapped": 136,
+      "unresolved": 107
+    },
+    "john": {
+      "public": true,
+      "observations": 35214,
+      "exact_mapped": 32229,
+      "multi_locus_mapped": 0,
+      "unresolved": 2985
+    },
+    "li": {
+      "public": false,
+      "observations": 39475,
+      "exact_mapped": 30121,
+      "multi_locus_mapped": 2334,
+      "unresolved": 7020
+    },
+    "majeran05": {
+      "public": false,
+      "observations": 111,
+      "exact_mapped": 6,
+      "multi_locus_mapped": 0,
+      "unresolved": 105
+    },
+    "majeran08": {
+      "public": true,
+      "observations": 590,
+      "exact_mapped": 17,
+      "multi_locus_mapped": 17,
+      "unresolved": 556
+    },
+    "manandhar": {
+      "public": false,
+      "observations": 278,
+      "exact_mapped": 4,
+      "multi_locus_mapped": 2,
+      "unresolved": 272
+    },
+    "nix2026_cl": {
+      "public": false,
+      "observations": 3327,
+      "exact_mapped": 3322,
+      "multi_locus_mapped": 5,
+      "unresolved": 0
+    },
+    "nix2026_ribaq_hl": {
+      "public": true,
+      "observations": 3284,
+      "exact_mapped": 3245,
+      "multi_locus_mapped": 39,
+      "unresolved": 0
+    },
+    "nix2026_ribaq_ml": {
+      "public": true,
+      "observations": 3284,
+      "exact_mapped": 3245,
+      "multi_locus_mapped": 39,
+      "unresolved": 0
+    },
+    "tausta_m1cm": {
+      "public": false,
+      "observations": 39475,
+      "exact_mapped": 30120,
+      "multi_locus_mapped": 2334,
+      "unresolved": 7021
+    },
+    "tausta_p4cm": {
+      "public": false,
+      "observations": 39475,
+      "exact_mapped": 30120,
+      "multi_locus_mapped": 2334,
+      "unresolved": 7021
+    },
+    "tausta_p9cm": {
+      "public": true,
+      "observations": 39475,
+      "exact_mapped": 30120,
+      "multi_locus_mapped": 2334,
+      "unresolved": 7021
+    }
+  },
+  "sentinels": {
+    "PEPC1": {
+      "status": "resolved",
+      "resolved_gene_ids": [],
+      "point_count": 6,
+      "december_summary": {
+        "mean": -3.197922622659378,
+        "n": 6,
+        "datasets": [],
+        "observation_ids": [
+          "bez:Zm00001d046170",
+          "borba_10h:13872",
+          "chote_ribo:37117",
+          "chote_rna:37117",
+          "denton:13873",
+          "tausta_p9cm:13873"
+        ]
+      },
+      "contributors_by_species": {
+        "Zm": [
+          {
+            "dataset_id": "bez",
+            "feature_id": "Zm00001d046170",
+            "gene_ids": [
+              "Zm00001d046170"
+            ],
+            "effect": -4.575385120431527,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "borba_10h",
+            "feature_id": "GRMZM2G083841",
+            "gene_ids": [
+              "Zm00001d046170"
+            ],
+            "effect": -2.94771878616342,
+            "q": 9.08625340731411e-66,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "chote_ribo",
+            "feature_id": "Zm00001d046170",
+            "gene_ids": [
+              "Zm00001d046170"
+            ],
+            "effect": -5.07,
+            "q": 0.0,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "chote_rna",
+            "feature_id": "Zm00001d046170",
+            "gene_ids": [
+              "Zm00001d046170"
+            ],
+            "effect": -2.76,
+            "q": 0.0,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "denton",
+            "feature_id": "GRMZM2G083841",
+            "gene_ids": [
+              "Zm00001d046170"
+            ],
+            "effect": -1.75,
+            "q": 0.0,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "tausta_p9cm",
+            "feature_id": "GRMZM2G083841",
+            "gene_ids": [
+              "Zm00001d046170"
+            ],
+            "effect": -2.08443182936132,
+            "q": 1.4217740866008702e-05,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          }
+        ]
+      }
+    },
+    "PEPC": {
+      "status": "unknown",
+      "resolved_gene_ids": [],
+      "point_count": 0,
+      "december_summary": {
+        "mean": null,
+        "n": 0,
+        "datasets": [],
+        "observation_ids": []
+      },
+      "contributors_by_species": {}
+    },
+    "RBCS": {
+      "status": "unknown",
+      "resolved_gene_ids": [],
+      "point_count": 0,
+      "december_summary": {
+        "mean": null,
+        "n": 0,
+        "datasets": [],
+        "observation_ids": []
+      },
+      "contributors_by_species": {}
+    },
+    "PetC": {
+      "status": "unknown",
+      "resolved_gene_ids": [],
+      "point_count": 0,
+      "december_summary": {
+        "mean": null,
+        "n": 0,
+        "datasets": [],
+        "observation_ids": []
+      },
+      "contributors_by_species": {}
+    },
+    "PGR5": {
+      "status": "resolved",
+      "resolved_gene_ids": [],
+      "point_count": 17,
+      "december_summary": {
+        "mean": -0.32906479216308376,
+        "n": 11,
+        "datasets": [],
+        "observation_ids": [
+          "bez:Zm00001d031850",
+          "bez:Zm00001d049883",
+          "borba_10h:18669",
+          "borba_10h:5256",
+          "chote_ribo:18505",
+          "chote_ribo:3453",
+          "chote_rna:18505",
+          "chote_rna:3453",
+          "denton:18670",
+          "denton:5256",
+          "doring:25694",
+          "emms:17102",
+          "friso:456",
+          "john:11928",
+          "nix2026_ribaq_ml:84007c3b4568ea62dafdb72c",
+          "tausta_p9cm:18670",
+          "tausta_p9cm:5256"
+        ]
+      },
+      "contributors_by_species": {
+        "Sb": [
+          {
+            "dataset_id": "doring",
+            "feature_id": "Sobic.007G161500",
+            "gene_ids": [
+              "Sobic.007G161500"
+            ],
+            "effect": 1.05,
+            "q": 0.497410927450248,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "emms",
+            "feature_id": "Sobic.007G161500",
+            "gene_ids": [
+              "Sobic.007G161500"
+            ],
+            "effect": -0.64,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          }
+        ],
+        "Sv": [
+          {
+            "dataset_id": "john",
+            "feature_id": "SEVIR.6G259600",
+            "gene_ids": [
+              "SEVIR.6G259600"
+            ],
+            "effect": -0.129202182265093,
+            "q": 0.7007011107220561,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "nix2026_ribaq_ml",
+            "feature_id": "nix_ribaq_workbook_v1:84007c3b4568ea62dafdb72c",
+            "gene_ids": [
+              "SEVIR.6G259600"
+            ],
+            "effect": 0.3781696334227635,
+            "q": 0.0581757416605773,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          }
+        ],
+        "Zm": [
+          {
+            "dataset_id": "bez",
+            "feature_id": "Zm00001d031850",
+            "gene_ids": [
+              "Zm00001d031850"
+            ],
+            "effect": -0.2395506343875353,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "bez",
+            "feature_id": "Zm00001d049883",
+            "gene_ids": [
+              "Zm00001d049883"
+            ],
+            "effect": 0.1208684438374435,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "borba_10h",
+            "feature_id": "GRMZM2G017045",
+            "gene_ids": [
+              "Zm00001d031850"
+            ],
+            "effect": -1.98951792280472,
+            "q": 3.37014945622805e-56,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "borba_10h",
+            "feature_id": "GRMZM2G121494",
+            "gene_ids": [
+              "Zm00001d049883"
+            ],
+            "effect": -2.01796786394518,
+            "q": 4.08827536597444e-58,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "chote_ribo",
+            "feature_id": "Zm00001d031850",
+            "gene_ids": [
+              "Zm00001d031850"
+            ],
+            "effect": -0.5,
+            "q": 0.0503,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "chote_ribo",
+            "feature_id": "Zm00001d049883",
+            "gene_ids": [
+              "Zm00001d049883"
+            ],
+            "effect": -0.14,
+            "q": 0.7464,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "chote_rna",
+            "feature_id": "Zm00001d031850",
+            "gene_ids": [
+              "Zm00001d031850"
+            ],
+            "effect": -1.79,
+            "q": 0.0,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "chote_rna",
+            "feature_id": "Zm00001d049883",
+            "gene_ids": [
+              "Zm00001d049883"
+            ],
+            "effect": -1.01,
+            "q": 0.0297,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "denton",
+            "feature_id": "GRMZM2G017045",
+            "gene_ids": [
+              "Zm00001d031850"
+            ],
+            "effect": -0.1,
+            "q": 2.3412511768694604e-05,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "denton",
+            "feature_id": "GRMZM2G121494",
+            "gene_ids": [
+              "Zm00001d049883"
+            ],
+            "effect": 0.09,
+            "q": 0.00224630971480858,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "friso",
+            "feature_id": "97.0",
+            "gene_ids": [
+              "Zm00001d031850",
+              "Zm00001d049883"
+            ],
+            "effect": -0.15115156720542186,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "tausta_p9cm",
+            "feature_id": "GRMZM2G017045",
+            "gene_ids": [
+              "Zm00001d031850"
+            ],
+            "effect": -0.6436039404278451,
+            "q": 0.0346588248149355,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "tausta_p9cm",
+            "feature_id": "GRMZM2G121494",
+            "gene_ids": [
+              "Zm00001d049883"
+            ],
+            "effect": -0.0352852777645039,
+            "q": 1.0,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          }
+        ]
+      }
+    },
+    "PGRL1alpha": {
+      "status": "resolved",
+      "resolved_gene_ids": [],
+      "point_count": 13,
+      "december_summary": {
+        "mean": -2.366737869027383,
+        "n": 13,
+        "datasets": [],
+        "observation_ids": [
+          "bez:Zm00001d019454",
+          "borba_10h:38589",
+          "calace:310",
+          "chote_ribo:30038",
+          "chote_rna:30038",
+          "denton:38742",
+          "doring:6870",
+          "emms:4688",
+          "friso:462",
+          "john:7397",
+          "majeran08:323",
+          "nix2026_ribaq_ml:1b306ba245143698735b5838",
+          "tausta_p9cm:38742"
+        ]
+      },
+      "contributors_by_species": {
+        "Sb": [
+          {
+            "dataset_id": "doring",
+            "feature_id": "Sobic.002G112400",
+            "gene_ids": [
+              "Sobic.002G112400"
+            ],
+            "effect": -3.75,
+            "q": 6.54021758119726e-48,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "emms",
+            "feature_id": "Sobic.002G112400",
+            "gene_ids": [
+              "Sobic.002G112400"
+            ],
+            "effect": -4.72,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          }
+        ],
+        "Sv": [
+          {
+            "dataset_id": "calace",
+            "feature_id": "Sevir.2G115600",
+            "gene_ids": [
+              "SEVIR.2G115600"
+            ],
+            "effect": -0.301400661468506,
+            "q": 0.0198666666666667,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "john",
+            "feature_id": "SEVIR.2G115600",
+            "gene_ids": [
+              "SEVIR.2G115600"
+            ],
+            "effect": -0.6759324148111261,
+            "q": 0.00036293416931744904,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "nix2026_ribaq_ml",
+            "feature_id": "nix_ribaq_workbook_v1:1b306ba245143698735b5838",
+            "gene_ids": [
+              "SEVIR.2G115600"
+            ],
+            "effect": 0.3732286986782374,
+            "q": 0.0730211792650714,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          }
+        ],
+        "Zm": [
+          {
+            "dataset_id": "bez",
+            "feature_id": "Zm00001d019454",
+            "gene_ids": [
+              "Zm00001d019454"
+            ],
+            "effect": -4.051207871957283,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "borba_10h",
+            "feature_id": "GRMZM5G885392",
+            "gene_ids": [
+              "Zm00001d019454"
+            ],
+            "effect": -3.37750303378271,
+            "q": 1.60808653278358e-178,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "chote_ribo",
+            "feature_id": "Zm00001d019454",
+            "gene_ids": [
+              "Zm00001d019454"
+            ],
+            "effect": -4.99,
+            "q": 0.0,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "chote_rna",
+            "feature_id": "Zm00001d019454",
+            "gene_ids": [
+              "Zm00001d019454"
+            ],
+            "effect": -2.99,
+            "q": 0.0,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "denton",
+            "feature_id": "GRMZM5G885392",
+            "gene_ids": [
+              "Zm00001d019454"
+            ],
+            "effect": -1.19,
+            "q": 0.0,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "friso",
+            "feature_id": "GRMZM2G174440_P01",
+            "gene_ids": [
+              "Zm00001d019454"
+            ],
+            "effect": -2.196554211624792,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "majeran08",
+            "feature_id": "TC312147",
+            "gene_ids": [
+              "Zm00001d019454"
+            ],
+            "effect": -1.03,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "tausta_p9cm",
+            "feature_id": "GRMZM5G885392",
+            "gene_ids": [
+              "Zm00001d019454"
+            ],
+            "effect": -1.8682228023898,
+            "q": 6.410025696320389e-07,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          }
+        ]
+      }
+    },
+    "PGRL1beta": {
+      "status": "resolved",
+      "resolved_gene_ids": [],
+      "point_count": 13,
+      "december_summary": {
+        "mean": 2.3679138002319196,
+        "n": 13,
+        "datasets": [],
+        "observation_ids": [
+          "bez:Zm00001d034900",
+          "borba_10h:38923",
+          "calace:169",
+          "chote_ribo:5861",
+          "chote_rna:5861",
+          "denton:39092",
+          "doring:53",
+          "emms:41",
+          "friso:458",
+          "john:29352",
+          "majeran08:342",
+          "nix2026_ribaq_ml:aad2a861b5cf37210b1b12ab",
+          "tausta_p9cm:39092"
+        ]
+      },
+      "contributors_by_species": {
+        "Sb": [
+          {
+            "dataset_id": "doring",
+            "feature_id": "Sobic.001G005200",
+            "gene_ids": [
+              "Sobic.001G005200"
+            ],
+            "effect": 5.94,
+            "q": 0.0,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "emms",
+            "feature_id": "Sobic.001G005200",
+            "gene_ids": [
+              "Sobic.001G005200"
+            ],
+            "effect": 4.84,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          }
+        ],
+        "Sv": [
+          {
+            "dataset_id": "calace",
+            "feature_id": "Sevir.9G004600",
+            "gene_ids": [
+              "SEVIR.9G004600"
+            ],
+            "effect": 0.190209865570068,
+            "q": 0.0569561157796452,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "john",
+            "feature_id": "SEVIR.9G004600",
+            "gene_ids": [
+              "SEVIR.9G004600"
+            ],
+            "effect": 1.54394140096793,
+            "q": 4.69281890048506e-17,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "nix2026_ribaq_ml",
+            "feature_id": "nix_ribaq_workbook_v1:aad2a861b5cf37210b1b12ab",
+            "gene_ids": [
+              "SEVIR.9G004600"
+            ],
+            "effect": 1.348077789604073,
+            "q": 0.0002752176146636,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          }
+        ],
+        "Zm": [
+          {
+            "dataset_id": "bez",
+            "feature_id": "Zm00001d034900",
+            "gene_ids": [
+              "Zm00001d034900"
+            ],
+            "effect": 2.909917039738521,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "borba_10h",
+            "feature_id": "GRMZM5G896082",
+            "gene_ids": [
+              "Zm00001d034900"
+            ],
+            "effect": 2.13499531583749,
+            "q": 4.61548635086775e-73,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "chote_ribo",
+            "feature_id": "Zm00001d034900",
+            "gene_ids": [
+              "Zm00001d034900"
+            ],
+            "effect": 2.18,
+            "q": 0.0,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "chote_rna",
+            "feature_id": "Zm00001d034900",
+            "gene_ids": [
+              "Zm00001d034900"
+            ],
+            "effect": 0.23,
+            "q": 0.3047,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "denton",
+            "feature_id": "GRMZM5G896082",
+            "gene_ids": [
+              "Zm00001d034900"
+            ],
+            "effect": 1.38,
+            "q": 0.0,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "friso",
+            "feature_id": "AC203966.5_FGP004",
+            "gene_ids": [
+              "Zm00001d034900"
+            ],
+            "effect": 2.6260778971745116,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "majeran08",
+            "feature_id": "TC305270",
+            "gene_ids": [
+              "Zm00001d034900"
+            ],
+            "effect": 2.72,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "tausta_p9cm",
+            "feature_id": "GRMZM5G896082",
+            "gene_ids": [
+              "Zm00001d034900"
+            ],
+            "effect": 2.73966009412236,
+            "q": 3.28912765572461e-27,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          }
+        ]
+      }
+    },
+    "rbcL": {
+      "status": "resolved",
+      "resolved_gene_ids": [],
+      "point_count": 3,
+      "december_summary": {
+        "mean": 1.3296606690208148,
+        "n": 2,
+        "datasets": [],
+        "observation_ids": [
+          "friso:501",
+          "majeran08:124"
+        ]
+      },
+      "contributors_by_species": {
+        "Zm": [
+          {
+            "dataset_id": "bez",
+            "feature_id": "ZemaCp032",
+            "gene_ids": [
+              "ZemaCp032"
+            ],
+            "effect": null,
+            "q": null,
+            "status": "detected_not_tested",
+            "summary_eligible": false,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "friso",
+            "feature_id": "8.0",
+            "gene_ids": [
+              "ZemaCp032"
+            ],
+            "effect": 1.2193213380416297,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "majeran08",
+            "feature_id": "NP_043033",
+            "gene_ids": [
+              "ZemaCp032"
+            ],
+            "effect": 1.44,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          }
+        ]
+      }
+    },
+    "NiR1": {
+      "status": "resolved",
+      "resolved_gene_ids": [],
+      "point_count": 21,
+      "december_summary": {
+        "mean": -2.489209577854668,
+        "n": 11,
+        "datasets": [],
+        "observation_ids": [
+          "bez:Zm00001d018161",
+          "bez:Zm00001d052165",
+          "borba_10h:13297",
+          "borba_10h:16282",
+          "calace:1007",
+          "chote_ribo:25727",
+          "denton:13298",
+          "denton:16283",
+          "doring:18070",
+          "emms:12554",
+          "friso:553",
+          "john:929",
+          "nix2026_ribaq_ml:cd2759ea09e35db97f5d61c2",
+          "tausta_p9cm:13298",
+          "tausta_p9cm:16283"
+        ]
+      },
+      "contributors_by_species": {
+        "Sb": [
+          {
+            "dataset_id": "doring",
+            "feature_id": "Sobic.004G309300",
+            "gene_ids": [
+              "Sobic.004G309300"
+            ],
+            "effect": -0.71,
+            "q": 0.941563613231087,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "emms",
+            "feature_id": "Sobic.004G309300",
+            "gene_ids": [
+              "Sobic.004G309300"
+            ],
+            "effect": -3.7,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          }
+        ],
+        "Sv": [
+          {
+            "dataset_id": "calace",
+            "feature_id": "Sevir.1G338000",
+            "gene_ids": [
+              "SEVIR.1G338000"
+            ],
+            "effect": -5.14764642715454,
+            "q": 0.0,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "john",
+            "feature_id": "SEVIR.1G338000",
+            "gene_ids": [
+              "SEVIR.1G338000"
+            ],
+            "effect": -3.66841318069867,
+            "q": 8.40642684169036e-26,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "nix2026_ribaq_ml",
+            "feature_id": "nix_ribaq_workbook_v1:cd2759ea09e35db97f5d61c2",
+            "gene_ids": [
+              "SEVIR.1G338000"
+            ],
+            "effect": -3.050686709977949,
+            "q": 1.093027648401716e-05,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          }
+        ],
+        "Zm": [
+          {
+            "dataset_id": "bez",
+            "feature_id": "Zm00001d018161",
+            "gene_ids": [
+              "Zm00001d018161"
+            ],
+            "effect": -0.1548942668392725,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "bez",
+            "feature_id": "Zm00001d052164",
+            "gene_ids": [
+              "Zm00001d052164"
+            ],
+            "effect": null,
+            "q": null,
+            "status": "detected_not_tested",
+            "summary_eligible": false,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "bez",
+            "feature_id": "Zm00001d052165",
+            "gene_ids": [
+              "Zm00001d052165"
+            ],
+            "effect": -0.5897429460054588,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "borba_10h",
+            "feature_id": "GRMZM2G079381",
+            "gene_ids": [
+              "Zm00001d052164",
+              "Zm00001d052165"
+            ],
+            "effect": -2.50842777878057,
+            "q": 5.92714268698313e-28,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "borba_10h",
+            "feature_id": "GRMZM2G102959",
+            "gene_ids": [
+              "Zm00001d018161"
+            ],
+            "effect": -2.65314355795707,
+            "q": 2.39173004576946e-22,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "chote_ribo",
+            "feature_id": "Zm00001d018161",
+            "gene_ids": [
+              "Zm00001d018161"
+            ],
+            "effect": -3.46,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "chote_ribo",
+            "feature_id": "Zm00001d052164",
+            "gene_ids": [
+              "Zm00001d052164"
+            ],
+            "effect": null,
+            "q": null,
+            "status": "zero_both",
+            "summary_eligible": false,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "chote_ribo",
+            "feature_id": "Zm00001d052165",
+            "gene_ids": [
+              "Zm00001d052165"
+            ],
+            "effect": null,
+            "q": null,
+            "status": "zero_both",
+            "summary_eligible": false,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "chote_rna",
+            "feature_id": "Zm00001d018161",
+            "gene_ids": [
+              "Zm00001d018161"
+            ],
+            "effect": null,
+            "q": null,
+            "status": "M_only",
+            "summary_eligible": false,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "chote_rna",
+            "feature_id": "Zm00001d052164",
+            "gene_ids": [
+              "Zm00001d052164"
+            ],
+            "effect": null,
+            "q": null,
+            "status": "zero_both",
+            "summary_eligible": false,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "chote_rna",
+            "feature_id": "Zm00001d052165",
+            "gene_ids": [
+              "Zm00001d052165"
+            ],
+            "effect": null,
+            "q": null,
+            "status": "zero_both",
+            "summary_eligible": false,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "denton",
+            "feature_id": "GRMZM2G079381",
+            "gene_ids": [
+              "Zm00001d052164",
+              "Zm00001d052165"
+            ],
+            "effect": -0.89,
+            "q": 0.0,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "denton",
+            "feature_id": "GRMZM2G102959",
+            "gene_ids": [
+              "Zm00001d018161"
+            ],
+            "effect": -0.74,
+            "q": 1.1673765135669599e-11,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "friso",
+            "feature_id": "93.0",
+            "gene_ids": [
+              "Zm00001d018161",
+              "Zm00001d052164",
+              "Zm00001d052165"
+            ],
+            "effect": -2.457528042019631,
+            "q": null,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "tausta_p9cm",
+            "feature_id": "GRMZM2G079381",
+            "gene_ids": [
+              "Zm00001d052164",
+              "Zm00001d052165"
+            ],
+            "effect": -1.82642712535469,
+            "q": 3.1113395659703995e-11,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          },
+          {
+            "dataset_id": "tausta_p9cm",
+            "feature_id": "GRMZM2G102959",
+            "gene_ids": [
+              "Zm00001d018161"
+            ],
+            "effect": -1.01142631816405,
+            "q": 0.0866317916142767,
+            "status": "observed",
+            "summary_eligible": true,
+            "effect_display_eligible": null
+          }
+        ]
+      }
+    },
+    "DCT2.1": {
+      "status": "unknown",
+      "resolved_gene_ids": [],
+      "point_count": 0,
+      "december_summary": {
+        "mean": null,
+        "n": 0,
+        "datasets": [],
+        "observation_ids": []
+      },
+      "contributors_by_species": {}
+    },
+    "DCT2.2": {
+      "status": "unknown",
+      "resolved_gene_ids": [],
+      "point_count": 0,
+      "december_summary": {
+        "mean": null,
+        "n": 0,
+        "datasets": [],
+        "observation_ids": []
+      },
+      "contributors_by_species": {}
+    }
+  },
+  "friso_numeric_audit": {
+    "dot_zero_observation_count": 131,
+    "bare_source_feature_dot_zero_aliases": 244,
+    "namespaced_friso_dot_zero_aliases": 244,
+    "samples": {
+      "8.0": {
+        "observation_id": "friso:501",
+        "feature_id": "8.0",
+        "effect": 1.2193213380416297,
+        "m": 13.140873127209913,
+        "bs": 30.59683604977493,
+        "linked_genes": [
+          "ZemaCp032",
+          "Zm00001d000279",
+          "Zm00001d006401",
+          "Zm00001d006402",
+          "Zm00001d006403",
+          "Zm00001d037514",
+          "Zm00001d045698",
+          "Zm00001d051485"
+        ]
+      },
+      "182.0": {
+        "observation_id": "friso:441",
+        "feature_id": "182.0",
+        "effect": 0.07024927463400871,
+        "m": 4.059057213479367,
+        "bs": 4.261596348865081,
+        "linked_genes": [
+          "Zm00001d016134",
+          "Zm00001d053432"
+        ]
+      }
+    }
+  },
+  "tausta_section14_audit": {
+    "affected_row_count": 23,
+    "rows": [
+      {
+        "observation_id": "tausta_p9cm:419",
+        "source_row": 419,
+        "feature_id": "AC190496.1_FG002",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [
+          "Zm00001d033783"
+        ],
+        "locus_impacts": [
+          {
+            "gene_id": "Zm00001d033783",
+            "mean_including_tausta": 0.645,
+            "n_datasets_including": 2,
+            "mean_excluding_tausta": 1.29,
+            "n_datasets_excluding": 1,
+            "mean_delta_excluding_minus_including": 0.645
+          }
+        ]
+      },
+      {
+        "observation_id": "tausta_p9cm:8862",
+        "source_row": 8862,
+        "feature_id": "GRMZM2G045650",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [],
+        "locus_impacts": []
+      },
+      {
+        "observation_id": "tausta_p9cm:25762",
+        "source_row": 25762,
+        "feature_id": "GRMZM2G176750",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [],
+        "locus_impacts": []
+      },
+      {
+        "observation_id": "tausta_p9cm:28046",
+        "source_row": 28046,
+        "feature_id": "GRMZM2G337534",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [
+          "Zm00001d020869"
+        ],
+        "locus_impacts": [
+          {
+            "gene_id": "Zm00001d020869",
+            "mean_including_tausta": 0.12333333333333334,
+            "n_datasets_including": 3,
+            "mean_excluding_tausta": 0.185,
+            "n_datasets_excluding": 2,
+            "mean_delta_excluding_minus_including": 0.061666666667
+          }
+        ]
+      },
+      {
+        "observation_id": "tausta_p9cm:30189",
+        "source_row": 30189,
+        "feature_id": "GRMZM2G386417",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [],
+        "locus_impacts": []
+      },
+      {
+        "observation_id": "tausta_p9cm:30687",
+        "source_row": 30687,
+        "feature_id": "GRMZM2G398922",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [],
+        "locus_impacts": []
+      },
+      {
+        "observation_id": "tausta_p9cm:32264",
+        "source_row": 32264,
+        "feature_id": "GRMZM2G432753",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [],
+        "locus_impacts": []
+      },
+      {
+        "observation_id": "tausta_p9cm:32423",
+        "source_row": 32423,
+        "feature_id": "GRMZM2G436295",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [
+          "Zm00001d042935"
+        ],
+        "locus_impacts": [
+          {
+            "gene_id": "Zm00001d042935",
+            "mean_including_tausta": 0.7026308782360583,
+            "n_datasets_including": 3,
+            "mean_excluding_tausta": 1.0539463173540875,
+            "n_datasets_excluding": 2,
+            "mean_delta_excluding_minus_including": 0.351315439118
+          }
+        ]
+      },
+      {
+        "observation_id": "tausta_p9cm:33330",
+        "source_row": 33330,
+        "feature_id": "GRMZM2G457262",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [],
+        "locus_impacts": []
+      },
+      {
+        "observation_id": "tausta_p9cm:33865",
+        "source_row": 33865,
+        "feature_id": "GRMZM2G469483",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [],
+        "locus_impacts": []
+      },
+      {
+        "observation_id": "tausta_p9cm:35112",
+        "source_row": 35112,
+        "feature_id": "GRMZM2G583640",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [],
+        "locus_impacts": []
+      },
+      {
+        "observation_id": "tausta_p9cm:36397",
+        "source_row": 36397,
+        "feature_id": "GRMZM5G814596",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [],
+        "locus_impacts": []
+      },
+      {
+        "observation_id": "tausta_p9cm:36615",
+        "source_row": 36615,
+        "feature_id": "GRMZM5G821437",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [],
+        "locus_impacts": []
+      },
+      {
+        "observation_id": "tausta_p9cm:36794",
+        "source_row": 36794,
+        "feature_id": "GRMZM5G827218",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [],
+        "locus_impacts": []
+      },
+      {
+        "observation_id": "tausta_p9cm:36912",
+        "source_row": 36912,
+        "feature_id": "GRMZM5G831135",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [
+          "Zm00001d003473"
+        ],
+        "locus_impacts": [
+          {
+            "gene_id": "Zm00001d003473",
+            "mean_including_tausta": 1.0633333333333332,
+            "n_datasets_including": 3,
+            "mean_excluding_tausta": 1.0633333333333332,
+            "n_datasets_excluding": 3,
+            "mean_delta_excluding_minus_including": 0.0
+          }
+        ]
+      },
+      {
+        "observation_id": "tausta_p9cm:36954",
+        "source_row": 36954,
+        "feature_id": "GRMZM5G832375",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [],
+        "locus_impacts": []
+      },
+      {
+        "observation_id": "tausta_p9cm:37230",
+        "source_row": 37230,
+        "feature_id": "GRMZM5G840225",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [
+          "Zm00001d005393"
+        ],
+        "locus_impacts": [
+          {
+            "gene_id": "Zm00001d005393",
+            "mean_including_tausta": 0.0002455834155539692,
+            "n_datasets_including": 6,
+            "mean_excluding_tausta": 0.0002455834155539692,
+            "n_datasets_excluding": 6,
+            "mean_delta_excluding_minus_including": 0.0
+          }
+        ]
+      },
+      {
+        "observation_id": "tausta_p9cm:37540",
+        "source_row": 37540,
+        "feature_id": "GRMZM5G849473",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [],
+        "locus_impacts": []
+      },
+      {
+        "observation_id": "tausta_p9cm:37766",
+        "source_row": 37766,
+        "feature_id": "GRMZM5G856095",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [],
+        "locus_impacts": []
+      },
+      {
+        "observation_id": "tausta_p9cm:38560",
+        "source_row": 38560,
+        "feature_id": "GRMZM5G879417",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [],
+        "locus_impacts": []
+      },
+      {
+        "observation_id": "tausta_p9cm:38808",
+        "source_row": 38808,
+        "feature_id": "GRMZM5G887594",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [],
+        "locus_impacts": []
+      },
+      {
+        "observation_id": "tausta_p9cm:39023",
+        "source_row": 39023,
+        "feature_id": "GRMZM5G893936",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [],
+        "locus_impacts": []
+      },
+      {
+        "observation_id": "tausta_p9cm:39233",
+        "source_row": 39233,
+        "feature_id": "GRMZM6G025093",
+        "status": "observed",
+        "summary_eligible": true,
+        "linked_genes": [
+          "Zm00001d011490"
+        ],
+        "locus_impacts": [
+          {
+            "gene_id": "Zm00001d011490",
+            "mean_including_tausta": 0.41923389859014054,
+            "n_datasets_including": 6,
+            "mean_excluding_tausta": 0.43733334625638437,
+            "n_datasets_excluding": 6,
+            "mean_delta_excluding_minus_including": 0.018099447666
+          }
+        ]
+      }
+    ]
+  },
+  "nix_audit": {
+    "nix2026_ribaq_ml": {
+      "observations": 3284,
+      "display_eligible": 0,
+      "summary_eligible": 1734,
+      "t1_count": 0,
+      "t1_protein_groups": []
+    },
+    "nix2026_ribaq_hl": {
+      "observations": 3284,
+      "display_eligible": 0,
+      "summary_eligible": 1932,
+      "t1_count": 0,
+      "t1_protein_groups": []
+    }
+  },
+  "five_documented_wimp_q_value_rescalings": {
+    "count": 5,
+    "rows": [
+      {
+        "observation_id": "calace:763",
+        "feature_id": "Sevir.1G068400",
+        "accession": "A0A4U6W5Q6",
+        "source_row": 763,
+        "raw_q": 2.0,
+        "rescaled_q": 0.002,
+        "p": 0.004464163991286407,
+        "effect": -0.799739837646484,
+        "significance": "not_significant"
+      },
+      {
+        "observation_id": "calace:934",
+        "feature_id": "Sevir.1G202400",
+        "accession": "A0A4U6WDF7",
+        "source_row": 934,
+        "raw_q": 8.0,
+        "rescaled_q": 0.008,
+        "p": 0.025989194303247948,
+        "effect": -0.799422740936279,
+        "significance": "not_significant"
+      },
+      {
+        "observation_id": "calace:340",
+        "feature_id": "Sevir.7G312801",
+        "accession": "A0A4U6U0I2",
+        "source_row": 340,
+        "raw_q": 76.0,
+        "rescaled_q": 0.076,
+        "p": 0.20463859534738538,
+        "effect": -0.244209289550781,
+        "significance": "not_significant"
+      },
+      {
+        "observation_id": "calace:1159",
+        "feature_id": "Sevir.2G375800",
+        "accession": "A0A4U6W1W4",
+        "source_row": 1159,
+        "raw_q": 105.0,
+        "rescaled_q": 0.105,
+        "p": 0.2647793958259558,
+        "effect": -0.53081242243449,
+        "significance": "not_significant"
+      },
+      {
+        "observation_id": "calace:782",
+        "feature_id": "Sevir.2G059700",
+        "accession": "A0A4V6DAU8",
+        "source_row": 782,
+        "raw_q": 952.0,
+        "rescaled_q": 0.952,
+        "p": 0.9828527439940337,
+        "effect": -0.00885820388793945,
+        "significance": "not_significant"
+      }
+    ]
+  },
+  "alias_audit": {
+    "by_method": {
+      "assembly_crosswalk": 41430,
+      "curated_symbol": 246,
+      "exact": 118882,
+      "namespaced_source_feature": 512438,
+      "protein_accession": 1376,
+      "protein_identifier": 231154,
+      "source_feature": 143426,
+      "source_gene_identifier": 112043,
+      "versioned_chloroplast_reference": 100
+    },
+    "identifier_key_baseline": {
+      "input": "A-alpha-beta",
+      "python_normalized": "aalphabeta",
+      "duckdb_alias_key_sql": "aalpha-beta"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+[
+  {"family":"OG0012283","code":"PGR5","evidence":"WIMP curated PGR5 loci and Nix SEVIR.6G259600","reference":"https://doi.org/10.1038/s41438-021-00460-y"},
+  {"family":"OG0015488","code":"PetC","evidence":"Nix A0A4U6W6A5;A0A4U6W5X2, row 26","reference":"https://doi.org/10.1038/s41438-021-00460-y"},
+  {"family":"OG0018424","code":"PEPC","evidence":"Nix A0A4U6V4J4, row 1381"},
+  {"family":"OG0001040","code":"RBCS","evidence":"Setaria assembly description for SEVIR.3G276100"},
+  {"family":"OG0008040","code":"PGRL1α","broad_code":"PGRL1","evidence":"WIMP curated PGRL1alpha assignments in OG0008040"},
+  {"family":"OG0010318","code":"PGRL1β","broad_code":"PGRL1","evidence":"WIMP curated PGRL1beta assignments in OG0010318"},
+  {"locus":"ZemaCp032","code":"rbcL","evidence":"WIMP curated primary symbol for maize plastid ZemaCp032 in curation/gene_names.json"}
+]

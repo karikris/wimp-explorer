@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "genes": 111776,
+  "families": 39353,
+  "native_index_parity": true,
+  "php_python_parity": true,
+  "preserved_source_artifacts": 49,
+  "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+  "manifest_sha256": "be91dd3f679153eb061797ac4ac653b41ef461a792afe3dde6ac7cb010f90e0c"
+}

@@ -1,0 +1,9 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "compilerOptions": {
+    "paths": {
+      "@wimp/viewer-navigator": ["./node_modules/react-msaview/dist/components/dialogs/goTo.d.ts"],
+      "@wimp/viewer-export": ["./node_modules/react-msaview/dist/components/dialogs/ExportSVGDialog.d.ts"]
+    }
+  }
+}

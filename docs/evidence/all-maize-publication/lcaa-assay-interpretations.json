@@ -1,0 +1,240 @@
+{
+  "binding_status": "Assay-defined interpretations; original author selector not recovered",
+  "method": "Offline calculation from both independently captured all-public API point inventories. Bulk RNA, and bulk RNA plus Ribo, are the two explicit assay interpretations; no arbitrary dataset-subset search.",
+  "fresh_subset_endpoint_requery": false,
+  "readers": {
+    "native": {
+      "input_sha256": "ba7b01855e666ef3daaa4c713e353636f92bcb4bb25da0fbd350176c99e5a0aa",
+      "interpretations": [
+        {
+          "interpretation": "bulk-RNA-only",
+          "datasets_selected": [
+            "borba_10h",
+            "chote_rna",
+            "denton",
+            "doring",
+            "emms",
+            "john",
+            "tausta_p9cm"
+          ],
+          "observation_ids": [
+            "borba_10h:4391",
+            "chote_rna:1436",
+            "denton:4391",
+            "doring:4026",
+            "emms:2768",
+            "john:3488",
+            "tausta_p9cm:4391"
+          ],
+          "calculated": {
+            "n": 7,
+            "mean": -1.2525177295848857,
+            "se": 0.4119649511757622,
+            "p": 0.02279261683447528,
+            "means": {
+              "borba_10h": -2.56841804273078,
+              "chote_rna": -1.76,
+              "denton": -0.15,
+              "doring": 0.55,
+              "emms": -1.86,
+              "john": -1.80011397656279,
+              "tausta_p9cm": -1.17909208780063
+            }
+          },
+          "printed_comparison": {
+            "status": "match_at_printed_precision",
+            "scope": "manuscript_numerical_consistency_only",
+            "checks": {
+              "mean": {
+                "printed": "-1.25",
+                "operator": "eq",
+                "calculated": -1.2525177295848857,
+                "matches": true
+              },
+              "p": {
+                "printed": "0.023",
+                "operator": "eq",
+                "calculated": 0.02279261683447528,
+                "matches": true
+              }
+            }
+          }
+        },
+        {
+          "interpretation": "bulk-RNA-plus-Ribo",
+          "datasets_selected": [
+            "borba_10h",
+            "chote_ribo",
+            "chote_rna",
+            "denton",
+            "doring",
+            "emms",
+            "john",
+            "tausta_p9cm"
+          ],
+          "observation_ids": [
+            "borba_10h:4391",
+            "chote_ribo:1436",
+            "chote_rna:1436",
+            "denton:4391",
+            "doring:4026",
+            "emms:2768",
+            "john:3488",
+            "tausta_p9cm:4391"
+          ],
+          "calculated": {
+            "n": 8,
+            "mean": -1.225953013386775,
+            "se": 0.35775973067775846,
+            "p": 0.01103379126377087,
+            "means": {
+              "borba_10h": -2.56841804273078,
+              "chote_ribo": -1.04,
+              "chote_rna": -1.76,
+              "denton": -0.15,
+              "doring": 0.55,
+              "emms": -1.86,
+              "john": -1.80011397656279,
+              "tausta_p9cm": -1.17909208780063
+            }
+          },
+          "printed_comparison": {
+            "status": "mismatch",
+            "scope": "manuscript_numerical_consistency_only",
+            "checks": {
+              "mean": {
+                "printed": "-1.25",
+                "operator": "eq",
+                "calculated": -1.225953013386775,
+                "matches": false
+              },
+              "p": {
+                "printed": "0.023",
+                "operator": "eq",
+                "calculated": 0.01103379126377087,
+                "matches": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    "php": {
+      "input_sha256": "288a5097b2d3e63c979a029ec8d692866fc0732d45841b5707a3e30d48d2d85f",
+      "interpretations": [
+        {
+          "interpretation": "bulk-RNA-only",
+          "datasets_selected": [
+            "borba_10h",
+            "chote_rna",
+            "denton",
+            "doring",
+            "emms",
+            "john",
+            "tausta_p9cm"
+          ],
+          "observation_ids": [
+            "borba_10h:4391",
+            "chote_rna:1436",
+            "denton:4391",
+            "doring:4026",
+            "emms:2768",
+            "john:3488",
+            "tausta_p9cm:4391"
+          ],
+          "calculated": {
+            "n": 7,
+            "mean": -1.2525177295848857,
+            "se": 0.4119649511757622,
+            "p": 0.02279261683447528,
+            "means": {
+              "borba_10h": -2.56841804273078,
+              "chote_rna": -1.76,
+              "denton": -0.15,
+              "doring": 0.55,
+              "emms": -1.86,
+              "john": -1.80011397656279,
+              "tausta_p9cm": -1.17909208780063
+            }
+          },
+          "printed_comparison": {
+            "status": "match_at_printed_precision",
+            "scope": "manuscript_numerical_consistency_only",
+            "checks": {
+              "mean": {
+                "printed": "-1.25",
+                "operator": "eq",
+                "calculated": -1.2525177295848857,
+                "matches": true
+              },
+              "p": {
+                "printed": "0.023",
+                "operator": "eq",
+                "calculated": 0.02279261683447528,
+                "matches": true
+              }
+            }
+          }
+        },
+        {
+          "interpretation": "bulk-RNA-plus-Ribo",
+          "datasets_selected": [
+            "borba_10h",
+            "chote_ribo",
+            "chote_rna",
+            "denton",
+            "doring",
+            "emms",
+            "john",
+            "tausta_p9cm"
+          ],
+          "observation_ids": [
+            "borba_10h:4391",
+            "chote_ribo:1436",
+            "chote_rna:1436",
+            "denton:4391",
+            "doring:4026",
+            "emms:2768",
+            "john:3488",
+            "tausta_p9cm:4391"
+          ],
+          "calculated": {
+            "n": 8,
+            "mean": -1.225953013386775,
+            "se": 0.35775973067775846,
+            "p": 0.01103379126377087,
+            "means": {
+              "borba_10h": -2.56841804273078,
+              "chote_ribo": -1.04,
+              "chote_rna": -1.76,
+              "denton": -0.15,
+              "doring": 0.55,
+              "emms": -1.86,
+              "john": -1.80011397656279,
+              "tausta_p9cm": -1.17909208780063
+            }
+          },
+          "printed_comparison": {
+            "status": "mismatch",
+            "scope": "manuscript_numerical_consistency_only",
+            "checks": {
+              "mean": {
+                "printed": "-1.25",
+                "operator": "eq",
+                "calculated": -1.225953013386775,
+                "matches": false
+              },
+              "p": {
+                "printed": "0.023",
+                "operator": "eq",
+                "calculated": 0.01103379126377087,
+                "matches": false
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "readers_match": true
+}

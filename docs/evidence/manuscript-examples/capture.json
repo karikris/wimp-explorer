@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "captured_on": "2026-12-07",
+  "release_id": "2026-12-04-annotation-weissmann-07",
+  "selection_revision": "2026-12-05-all-public",
+  "responses": {
+    "abundance-evidence.json": {
+      "endpoint": "https://wimp.plantenergy.com.au/api/v1/evidence",
+      "method": "POST",
+      "response_sha256": "4942c2a1b0a8d5875aed030a2f20eaade6103a9dd672c13d57a5ce2617776b21",
+      "response_bytes": 12663,
+      "content_type": "application/json",
+      "request": {
+        "release_id": "2026-12-04-annotation-weissmann-07",
+        "identifiers": [
+          "SEVIR.4G143500",
+          "SEVIR.3G276100",
+          "ZemaCp092"
+        ],
+        "species": [
+          "Zm",
+          "Sb",
+          "Sv"
+        ],
+        "datasets": [
+          "john",
+          "majeran08"
+        ],
+        "related": false
+      }
+    },
+    "orthology-gene.json": {
+      "endpoint": "https://wimp.plantenergy.com.au/api/v1/genes/SEVIR.1G000100",
+      "method": "GET",
+      "response_sha256": "d4139449539456be5c22466bd283ecf79c39655643c8c241b9c5a664d8a1beba",
+      "response_bytes": 2007
+    }
+  }
+}

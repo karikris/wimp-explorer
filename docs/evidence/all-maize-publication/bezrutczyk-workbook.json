@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "scope": "authenticated-workbook internal comparison",
+  "source": {
+    "repository": "karikris/wimp-explorer",
+    "commit": "d692a32c5368564a579fa8accf0907028f7bf871",
+    "path": "docs/bezrutczyk-reanalysis/Bezrutczyk_2021_re-analysis.xlsx",
+    "git_blob_sha": "fd19b62437c7bd2888ac0b61eb7e9e6e66d04d85",
+    "sha256": "3e104f9ad60c9f2c2591785097b13e8cb44cf17396c50a0a2704e7abb5788a1d",
+    "bytes": 4666049
+  },
+  "columns": {
+    "key": "Gene_ID_B73v4",
+    "Validation_published": [
+      "Published_marker_list",
+      "Published_log2_BS_over_M",
+      "Reanalysis_log2_BS_over_M"
+    ],
+    "Data_BS_vs_M": [
+      "log2_BS_over_M"
+    ]
+  },
+  "method": "Python statistics.correlation over all marker rows; signed direction and exact primary-sheet effect checks by gene identifier; cached workbook values, no formula execution",
+  "environment": {
+    "python": "3.14.5",
+    "openpyxl": "3.1.5"
+  },
+  "results": {
+    "marker_rows": 1618,
+    "marker_counts": {
+      "BS marker": 1402,
+      "M marker": 216
+    },
+    "matching_direction_counts": {
+      "BS marker": 1402,
+      "M marker": 216
+    },
+    "exact_primary_sheet_matches": 1618,
+    "pearson_r": 0.9997664350002508
+  },
+  "limits": [
+    "Published-reference columns were not independently authenticated against the authors' supplemental file.",
+    "This check does not rerun or authenticate raw-count processing, its software environment, or the workbook-generating workflow.",
+    "Original cell selection, original p-values and the abBS/adBS comparison are not claimed reproduced."
+  ]
+}

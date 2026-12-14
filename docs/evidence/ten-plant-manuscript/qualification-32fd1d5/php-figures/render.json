@@ -1,0 +1,185 @@
+{
+  "release_id": "2026-12-07-ten-plant-cleanup",
+  "origin": "http://127.0.0.1:38381",
+  "browser": "159.0.8154.6",
+  "files": {
+    "petc.svg": {
+      "checked": {
+        "selection": {
+          "release_id": "2026-12-07-ten-plant-cleanup",
+          "selection_revision": "2026-12-05-all-public",
+          "selection_mode": "default",
+          "datasets": [
+            "bez",
+            "borba_10h",
+            "calace",
+            "chote_ribo",
+            "chote_rna",
+            "denton",
+            "doring",
+            "emms",
+            "friso",
+            "john",
+            "majeran08",
+            "nix2026_ribaq_hl",
+            "nix2026_ribaq_ml",
+            "tausta_p9cm"
+          ]
+        },
+        "measurements": [],
+        "observations": [
+          [
+            "bez:Zm00001d016134",
+            "true"
+          ],
+          [
+            "bez:Zm00001d053432",
+            "true"
+          ],
+          [
+            "borba_10h:23999",
+            "true"
+          ],
+          [
+            "borba_10h:7919",
+            "true"
+          ],
+          [
+            "calace:80",
+            "true"
+          ],
+          [
+            "chote_ribo:21102",
+            "true"
+          ],
+          [
+            "chote_ribo:24157",
+            "true"
+          ],
+          [
+            "chote_rna:21102",
+            "true"
+          ],
+          [
+            "chote_rna:24157",
+            "true"
+          ],
+          [
+            "denton:24000",
+            "true"
+          ],
+          [
+            "denton:7920",
+            "true"
+          ],
+          [
+            "doring:29862",
+            "true"
+          ],
+          [
+            "emms:19719",
+            "true"
+          ],
+          [
+            "friso:441",
+            "true"
+          ],
+          [
+            "john:8022",
+            "true"
+          ],
+          [
+            "nix2026_ribaq_hl:573fb11ce9243b9ae0a694cd",
+            "true"
+          ],
+          [
+            "nix2026_ribaq_ml:573fb11ce9243b9ae0a694cd",
+            "true"
+          ],
+          [
+            "tausta_p9cm:24000",
+            "true"
+          ],
+          [
+            "tausta_p9cm:7920",
+            "true"
+          ]
+        ]
+      },
+      "bytes": 15806,
+      "sha256": "9aabf227d1b2faced340a23dfea87f4b5f6757b59e98c85db07af11c6d0110b9",
+      "matches_original_bytes": true
+    },
+    "john-abundances.svg": {
+      "checked": {
+        "selection": {
+          "release_id": "2026-12-07-ten-plant-cleanup",
+          "selection_revision": "2026-12-05-all-public",
+          "selection_mode": "explicit",
+          "datasets": [
+            "john"
+          ]
+        },
+        "measurements": [
+          "john:292:BS",
+          "john:292:M",
+          "john:34493:BS",
+          "john:34493:M"
+        ],
+        "observations": []
+      },
+      "bytes": 7087,
+      "sha256": "e29a79d1783293b8b0440a94ab44057c8cf67bb6598d1159970878289a90fa0c",
+      "matches_original_bytes": true
+    },
+    "majeran-ndhh.svg": {
+      "checked": {
+        "selection": {
+          "release_id": "2026-12-07-ten-plant-cleanup",
+          "selection_revision": "2026-12-05-all-public",
+          "selection_mode": "explicit",
+          "datasets": [
+            "majeran08"
+          ]
+        },
+        "measurements": [],
+        "observations": [
+          [
+            "majeran08:113",
+            "false"
+          ],
+          [
+            "majeran08:114",
+            "true"
+          ]
+        ]
+      },
+      "bytes": 5650,
+      "sha256": "94115b18d6fa202cabb7341589ca52cad5e414c136bc2675fb8f82d8ce656068",
+      "matches_original_bytes": true
+    },
+    "og0017354.png": {
+      "checked": {
+        "gene_id": "SEVIR.1G000100",
+        "related_gene_id": "Sobic.003G328100",
+        "orthogroup": "OG0017354",
+        "anchors": [
+          "SEVIR.1G000100",
+          "Zm00001d043168",
+          "Sobic.003G328100"
+        ],
+        "columns": "Columns 65–143",
+        "clip": {
+          "x": 60,
+          "y": 677,
+          "width": 1320,
+          "height": 361
+        }
+      },
+      "bytes": 80530,
+      "sha256": "e492a5ed05d098f5470b9b8b937dca6bf36fd7ba6d806b1c03503677c9b8f994",
+      "matches_original_bytes": false
+    }
+  },
+  "passed": true
+}

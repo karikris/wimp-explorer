@@ -1,0 +1,553 @@
+{
+  "release_id": "2026-12-07-ten-plant-cleanup",
+  "manifest_sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3",
+  "queries": {
+    "release.json": {
+      "path": "/api/v2/release",
+      "method": "GET",
+      "request": null,
+      "response_bytes": 47417,
+      "response_sha256": "2f6b445a5a66b6d4aaf3176018b4bdded76535ddc23f511cabd0c58aeb89af1f"
+    },
+    "abundance-evidence.json": {
+      "path": "/api/v1/evidence",
+      "method": "POST",
+      "request": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "species": [
+          "Zm",
+          "Sb",
+          "Sv"
+        ],
+        "identifiers": [
+          "SEVIR.4G143500",
+          "SEVIR.3G276100",
+          "ZemaCp092"
+        ],
+        "datasets": [
+          "john",
+          "majeran08"
+        ],
+        "related": false
+      },
+      "response_bytes": 12595,
+      "response_sha256": "e63197f66903d29fb11e49f670230a9343c062839f9ccc5530e4b52cf8e3247c"
+    },
+    "orthology-gene.json": {
+      "path": "/api/v1/genes/SEVIR.1G000100",
+      "method": "GET",
+      "request": null,
+      "response_bytes": 2001,
+      "response_sha256": "603606798377107c66196fd043566dd7fe422173484ba788f855efcaf83a3b14"
+    },
+    "petc-evidence.json": {
+      "path": "/api/v1/evidence",
+      "method": "POST",
+      "request": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "species": [
+          "Zm",
+          "Sb",
+          "Sv"
+        ],
+        "identifiers": [
+          "SEVIR.1G016600"
+        ],
+        "datasets": [
+          "bez",
+          "borba_10h",
+          "calace",
+          "chote_ribo",
+          "chote_rna",
+          "denton",
+          "doring",
+          "emms",
+          "friso",
+          "john",
+          "majeran08",
+          "nix2026_ribaq_hl",
+          "nix2026_ribaq_ml",
+          "tausta_p9cm"
+        ],
+        "related": true
+      },
+      "response_bytes": 29800,
+      "response_sha256": "1ae7ca77f2d36ed9f20035004a9a804002ca7faebb8af7d9e14aa05cdb6cd0d1"
+    }
+  },
+  "inputs": [
+    {
+      "filename": "Calace et al 2021.xlsx",
+      "expected_sha256": "1e145e801e753a62a7d050aaec46c776868bf747db59a659ef5f8b74f17172d1",
+      "observed_sha256": "1e145e801e753a62a7d050aaec46c776868bf747db59a659ef5f8b74f17172d1",
+      "status": "verified"
+    },
+    {
+      "filename": "Chowtewutmontri 2023.xlsx",
+      "expected_sha256": "0f1988ed72921d841e28c08d24c64348e208c260f4d32a39566af09c5cae30a3",
+      "observed_sha256": "0f1988ed72921d841e28c08d24c64348e208c260f4d32a39566af09c5cae30a3",
+      "status": "verified"
+    },
+    {
+      "filename": "Datasets/Bezrytczyk et al 2021/Bezrutczyk_2021_re-analysis.xlsx",
+      "expected_sha256": "3e104f9ad60c9f2c2591785097b13e8cb44cf17396c50a0a2704e7abb5788a1d",
+      "observed_sha256": "3e104f9ad60c9f2c2591785097b13e8cb44cf17396c50a0a2704e7abb5788a1d",
+      "status": "verified"
+    },
+    {
+      "filename": "Datasets/Borba et al 2023/Borba et al 2023.xlsx",
+      "expected_sha256": "2b9f53eb649ce48cde78c35a07ddb4d9f69091b77f1c5667d66a6937c525c650",
+      "observed_sha256": "2b9f53eb649ce48cde78c35a07ddb4d9f69091b77f1c5667d66a6937c525c650",
+      "status": "verified"
+    },
+    {
+      "filename": "Datasets/Emms et al 2016/Emms et al 2016 .tpmss.tsv",
+      "expected_sha256": "e7d384520d884f9a781d4d2f00694b55606e744774b2df6cb5370000e7b7faa3",
+      "observed_sha256": "e7d384520d884f9a781d4d2f00694b55606e744774b2df6cb5370000e7b7faa3",
+      "status": "verified"
+    },
+    {
+      "filename": "Denton 2017.xls",
+      "expected_sha256": "350d47b47dec6f0517387cc6e11a8dee4ca618fc09cdba3a36590b2cc18232f0",
+      "observed_sha256": "350d47b47dec6f0517387cc6e11a8dee4ca618fc09cdba3a36590b2cc18232f0",
+      "status": "verified"
+    },
+    {
+      "filename": "Doring et al 2016 Sorghum supplemental.xlsx",
+      "expected_sha256": "0b355fd7911657ccc0a56785573a8281354bc2d7aca551fc4f4996dd186d5223",
+      "observed_sha256": "0b355fd7911657ccc0a56785573a8281354bc2d7aca551fc4f4996dd186d5223",
+      "status": "verified"
+    },
+    {
+      "filename": "Frisio et al 2010/152694supplemental_tables-submit.xls",
+      "expected_sha256": "4f4f08dd9fba09b302c50691d68636a5994318e69b7519eef984a33373f219e5",
+      "observed_sha256": "4f4f08dd9fba09b302c50691d68636a5994318e69b7519eef984a33373f219e5",
+      "status": "verified"
+    },
+    {
+      "filename": "Majeran et al 2008/SupplementalTables1-2-3-4-5-6-7-8-revised.xls",
+      "expected_sha256": "3f88a5d117bdfe0027c234f136011b677da02afe18908ae44a264bddbffd524b",
+      "observed_sha256": "3f88a5d117bdfe0027c234f136011b677da02afe18908ae44a264bddbffd524b",
+      "status": "verified"
+    },
+    {
+      "filename": "scripts/cache/B73v3_to_B73v4.tsv",
+      "expected_sha256": "c23305f0860e25f63c60bb4417507d6c9000f8a97c81fc0d3ca14d44607869ca",
+      "observed_sha256": "c23305f0860e25f63c60bb4417507d6c9000f8a97c81fc0d3ca14d44607869ca",
+      "status": "verified"
+    },
+    {
+      "filename": "scripts/cache/B73v4_to_B73v3.tsv",
+      "expected_sha256": "348b4af20de19f97bb19e3d0291873a16112b742bee1530caa35ec0abc7b4d1e",
+      "observed_sha256": "348b4af20de19f97bb19e3d0291873a16112b742bee1530caa35ec0abc7b4d1e",
+      "status": "verified"
+    },
+    {
+      "filename": "thylakoid_scan/work/Sb_genes.tsv",
+      "expected_sha256": "6de48c5edf42b7bff85885d2c5d70474418a5a1f5f8562958abd5af971d5952b",
+      "observed_sha256": "6de48c5edf42b7bff85885d2c5d70474418a5a1f5f8562958abd5af971d5952b",
+      "status": "verified"
+    },
+    {
+      "filename": "thylakoid_scan/work/Sv_genes.tsv",
+      "expected_sha256": "01c1a1e1df219e6f8c7bc9ea62a8a4b2511124e7612327c7a196793c00cfe586",
+      "observed_sha256": "01c1a1e1df219e6f8c7bc9ea62a8a4b2511124e7612327c7a196793c00cfe586",
+      "status": "verified"
+    },
+    {
+      "filename": "thylakoid_scan/work/Zm_genes.tsv",
+      "expected_sha256": "2fa4299bba26d35972748ff625dff4ff5dd8d7922dc34d69b89a97a06fd141d9",
+      "observed_sha256": "2fa4299bba26d35972748ff625dff4ff5dd8d7922dc34d69b89a97a06fd141d9",
+      "status": "verified"
+    },
+    {
+      "filename": "nix-workbook/Supplementary_Tables_S1-S17.xlsx",
+      "expected_sha256": "5466c3eec6a47e47b29581fb4ab3808648190c50e90e31e0d9175221fb6474af",
+      "observed_sha256": "5466c3eec6a47e47b29581fb4ab3808648190c50e90e31e0d9175221fb6474af",
+      "status": "verified"
+    },
+    {
+      "filename": "relationship-audit/ortholog-pairs.csv",
+      "expected_sha256": "f933d081e6e8d2e69bf6fff7a2c9cac6443947843a89d04bc562f0d8ffa09571",
+      "observed_sha256": "f933d081e6e8d2e69bf6fff7a2c9cac6443947843a89d04bc562f0d8ffa09571",
+      "status": "verified"
+    },
+    {
+      "filename": "inference/cohort.json",
+      "expected_sha256": "d033092eebad53e1574d707e74509e6e390ac53fa22d79e4709bc40b8840cc2d",
+      "observed_sha256": "d033092eebad53e1574d707e74509e6e390ac53fa22d79e4709bc40b8840cc2d",
+      "status": "verified"
+    }
+  ],
+  "petc": {
+    "contributors": [
+      {
+        "dataset_id": "bez",
+        "observation_id": "bez:Zm00001d016134",
+        "feature_id": "Zm00001d016134",
+        "gene_ids": [
+          "Zm00001d016134"
+        ],
+        "effect": -0.0304620193741894
+      },
+      {
+        "dataset_id": "bez",
+        "observation_id": "bez:Zm00001d053432",
+        "feature_id": "Zm00001d053432",
+        "gene_ids": [
+          "Zm00001d053432"
+        ],
+        "effect": -1.015694153610048
+      },
+      {
+        "dataset_id": "borba_10h",
+        "observation_id": "borba_10h:7919",
+        "feature_id": "GRMZM2G038365",
+        "gene_ids": [
+          "Zm00001d053432"
+        ],
+        "effect": -2.53011993674075
+      },
+      {
+        "dataset_id": "borba_10h",
+        "observation_id": "borba_10h:23999",
+        "feature_id": "GRMZM2G162748",
+        "gene_ids": [
+          "Zm00001d016134"
+        ],
+        "effect": -2.40701182057441
+      },
+      {
+        "dataset_id": "calace",
+        "observation_id": "calace:80",
+        "feature_id": "Sevir.1G016600",
+        "gene_ids": [
+          "SEVIR.1G016600"
+        ],
+        "effect": 0.46778678894043
+      },
+      {
+        "dataset_id": "chote_ribo",
+        "observation_id": "chote_ribo:24157",
+        "feature_id": "Zm00001d016134",
+        "gene_ids": [
+          "Zm00001d016134"
+        ],
+        "effect": -0.14
+      },
+      {
+        "dataset_id": "chote_ribo",
+        "observation_id": "chote_ribo:21102",
+        "feature_id": "Zm00001d053432",
+        "gene_ids": [
+          "Zm00001d053432"
+        ],
+        "effect": 0.02
+      },
+      {
+        "dataset_id": "chote_rna",
+        "observation_id": "chote_rna:24157",
+        "feature_id": "Zm00001d016134",
+        "gene_ids": [
+          "Zm00001d016134"
+        ],
+        "effect": -2.57
+      },
+      {
+        "dataset_id": "chote_rna",
+        "observation_id": "chote_rna:21102",
+        "feature_id": "Zm00001d053432",
+        "gene_ids": [
+          "Zm00001d053432"
+        ],
+        "effect": -2.52
+      },
+      {
+        "dataset_id": "denton",
+        "observation_id": "denton:7920",
+        "feature_id": "GRMZM2G038365",
+        "gene_ids": [
+          "Zm00001d053432"
+        ],
+        "effect": -0.28
+      },
+      {
+        "dataset_id": "denton",
+        "observation_id": "denton:24000",
+        "feature_id": "GRMZM2G162748",
+        "gene_ids": [
+          "Zm00001d016134"
+        ],
+        "effect": -0.12
+      },
+      {
+        "dataset_id": "doring",
+        "observation_id": "doring:29862",
+        "feature_id": "Sobic.009G143100",
+        "gene_ids": [
+          "Sobic.009G143100"
+        ],
+        "effect": 0.96
+      },
+      {
+        "dataset_id": "emms",
+        "observation_id": "emms:19719",
+        "feature_id": "Sobic.009G143100",
+        "gene_ids": [
+          "Sobic.009G143100"
+        ],
+        "effect": -1.22
+      },
+      {
+        "dataset_id": "friso",
+        "observation_id": "friso:441",
+        "feature_id": "182.0",
+        "gene_ids": [
+          "Zm00001d016134",
+          "Zm00001d053432"
+        ],
+        "effect": 0.07024927463400871
+      },
+      {
+        "dataset_id": "john",
+        "observation_id": "john:8022",
+        "feature_id": "SEVIR.1G016600",
+        "gene_ids": [
+          "SEVIR.1G016600"
+        ],
+        "effect": -0.593627307179015
+      },
+      {
+        "dataset_id": "nix2026_ribaq_hl",
+        "observation_id": "nix2026_ribaq_hl:573fb11ce9243b9ae0a694cd",
+        "feature_id": "nix_ribaq_workbook_v1:573fb11ce9243b9ae0a694cd",
+        "gene_ids": [
+          "SEVIR.1G016600"
+        ],
+        "effect": 0.3549614215780992
+      },
+      {
+        "dataset_id": "nix2026_ribaq_ml",
+        "observation_id": "nix2026_ribaq_ml:573fb11ce9243b9ae0a694cd",
+        "feature_id": "nix_ribaq_workbook_v1:573fb11ce9243b9ae0a694cd",
+        "gene_ids": [
+          "SEVIR.1G016600"
+        ],
+        "effect": 0.3711069059597278
+      },
+      {
+        "dataset_id": "tausta_p9cm",
+        "observation_id": "tausta_p9cm:7920",
+        "feature_id": "GRMZM2G038365",
+        "gene_ids": [
+          "Zm00001d053432"
+        ],
+        "effect": -0.399926889794939
+      },
+      {
+        "dataset_id": "tausta_p9cm",
+        "observation_id": "tausta_p9cm:24000",
+        "feature_id": "GRMZM2G162748",
+        "gene_ids": [
+          "Zm00001d016134"
+        ],
+        "effect": -0.23644906261786602
+      }
+    ],
+    "datasets": {
+      "n": 13,
+      "mean": -0.4387965274940654,
+      "se": 0.29673562041277995,
+      "p": 0.16497244565636396,
+      "means": {
+        "bez": -0.5230780864921186,
+        "borba_10h": -2.46856587865758,
+        "calace": 0.46778678894043,
+        "chote_ribo": -0.060000000000000005,
+        "chote_rna": -2.545,
+        "denton": -0.2,
+        "doring": 0.96,
+        "emms": -1.22,
+        "friso": 0.07024927463400871,
+        "john": -0.593627307179015,
+        "nix2026_ribaq_hl": 0.3549614215780992,
+        "nix2026_ribaq_ml": 0.3711069059597278,
+        "tausta_p9cm": -0.3181879762064025
+      }
+    },
+    "study_groups": {
+      "n": 11,
+      "mean": -0.43317172919925123,
+      "se": 0.290127079173572,
+      "p": 0.16628934111400054,
+      "means": {
+        "bez": -0.5230780864921186,
+        "borba_10h": -2.46856587865758,
+        "calace": 0.46778678894043,
+        "Chotewutmontri and Barkan": -1.3025,
+        "denton": -0.2,
+        "doring": 0.96,
+        "emms": -1.22,
+        "friso": 0.07024927463400871,
+        "john": -0.593627307179015,
+        "Nix": 0.3630341637689135,
+        "tausta_p9cm": -0.3181879762064025
+      }
+    },
+    "visible_points": 19,
+    "excluded_points": [],
+    "datasets_without_contributors": [
+      "majeran08"
+    ],
+    "matches_printed_methods": true
+  },
+  "abundance": [
+    {
+      "locus": "SEVIR.4G143500",
+      "points": [
+        {
+          "observation_id": "john:292",
+          "dataset_id": "john",
+          "feature_id": "SEVIR.4G143500",
+          "gene_ids": [
+            "SEVIR.4G143500"
+          ],
+          "species": "Sv",
+          "m": 52132.296678134706,
+          "bs": 1819.169644514043,
+          "effect": -4.84082545231851,
+          "metric": "CPM",
+          "source_file": "john.csv",
+          "source_row": 292,
+          "summary_eligible": true,
+          "contributes_to_summary": true,
+          "effect_semantics": "direct"
+        }
+      ],
+      "summary": {
+        "n": 1,
+        "mean": -4.84082545231851,
+        "se": null,
+        "observation_ids": [
+          "john:292"
+        ]
+      }
+    },
+    {
+      "locus": "SEVIR.3G276100",
+      "points": [
+        {
+          "observation_id": "john:34493",
+          "dataset_id": "john",
+          "feature_id": "SEVIR.3G276100",
+          "gene_ids": [
+            "SEVIR.3G276100"
+          ],
+          "species": "Sv",
+          "m": 96.67509923719689,
+          "bs": 3986.676092724601,
+          "effect": 5.3653529983339,
+          "metric": "CPM",
+          "source_file": "john.csv",
+          "source_row": 34493,
+          "summary_eligible": true,
+          "contributes_to_summary": true,
+          "effect_semantics": "direct"
+        }
+      ],
+      "summary": {
+        "n": 1,
+        "mean": 5.3653529983339,
+        "se": null,
+        "observation_ids": [
+          "john:34493"
+        ]
+      }
+    },
+    {
+      "locus": "ZemaCp092",
+      "points": [
+        {
+          "observation_id": "majeran08:114",
+          "dataset_id": "majeran08",
+          "feature_id": "NP_043093",
+          "gene_ids": [
+            "ZemaCp092"
+          ],
+          "species": "Zm",
+          "m": 156,
+          "bs": 403,
+          "effect": 1.46,
+          "metric": "spectral counts",
+          "source_file": "majeran08.csv",
+          "source_row": 114,
+          "summary_eligible": true,
+          "contributes_to_summary": true,
+          "effect_semantics": "direct"
+        },
+        {
+          "observation_id": "majeran08:113",
+          "dataset_id": "majeran08",
+          "feature_id": "TC294644",
+          "gene_ids": [
+            "ZemaCp092"
+          ],
+          "species": "Zm",
+          "m": 310,
+          "bs": 784,
+          "effect": 1.43,
+          "metric": "spectral counts",
+          "source_file": "majeran08.csv",
+          "source_row": 113,
+          "summary_eligible": true,
+          "contributes_to_summary": false,
+          "effect_semantics": "direct"
+        }
+      ],
+      "summary": {
+        "n": 1,
+        "mean": 1.46,
+        "se": null,
+        "observation_ids": [
+          "majeran08:114"
+        ]
+      }
+    }
+  ],
+  "ortholog": {
+    "gene_id": "SEVIR.1G000100",
+    "related_gene_id": "Sobic.003G328100",
+    "relation": "1:1",
+    "group_id": "deed24c3046dd8c8:OG0017354"
+  },
+  "archive_files": {
+    "observations/dataset=bez/part.parquet": "559f3449981515429ab1f5d3de242118734df856707803de52771c0d7fb9c9e6",
+    "observations/dataset=borba_10h/part.parquet": "21efb28359d184787f8bcda35a152d53fe390623c808a1a7efcde4cd332b63ae",
+    "observations/dataset=borba_6h/part.parquet": "ee899d98dc29b72f3358d55011cfa4060f429ffa66660419fbcbc6a2f876a5d6",
+    "observations/dataset=calace/part.parquet": "ac6e6c1d463f035e9a4cbef40dedad6fcdad1157484ac70e32c64e79b79f558a",
+    "observations/dataset=chang_d/part.parquet": "58e75b10800d2c7ab177f45fbbcde4e5d6bec3b95de25093bf703ba116caf26f",
+    "observations/dataset=chang_j/part.parquet": "5c9e825007f1c116071f0127278df2e0e756a4cb5c90d7dc48a01649fd394f11",
+    "observations/dataset=chote_ribo/part.parquet": "ef15e5141c65a5ac4b57832d97a89fc538acc0af90bf203ed17ad07b97eb7560",
+    "observations/dataset=chote_rna/part.parquet": "96bdc847acc1caf0d1cba6d30d96aab9e03ac985d1d25a807e19c1a340497813",
+    "observations/dataset=denton/part.parquet": "f6f0bc41e8c2e0f0cb393f8fdab8c6d48078bab64f716baeffab48ad9870633d",
+    "observations/dataset=doring/part.parquet": "c93e64391c4b4ed33f334fd23ab2ae2d5b55ab1f7cec101fb92f13fe1519a84f",
+    "observations/dataset=emms/part.parquet": "7ccfbe6ce196b164fbdd6ed6f569e7195d9ec1786aab6a3765ad8110cc2f53f4",
+    "observations/dataset=friso/part.parquet": "a7ba34be2b2e2e836f80e0f0f0e6a9cdb93e7b1835cb4ffe368062c5b3112588",
+    "observations/dataset=john/part.parquet": "dfc876073fd1c274c87345a1a6096345b90ccef16446decf411bd31685fa2434",
+    "observations/dataset=li/part.parquet": "8df1560331fd122a47aaf707fdcac562378375f21919016daac738b97f48e029",
+    "observations/dataset=majeran05/part.parquet": "94524ac4e37f5f214e6db4e210a76ee20618e1884a6d21a5adf69f4674485ab3",
+    "observations/dataset=majeran08/part.parquet": "d61cb328e3f20a97539dbec73fb8206d7a2c3eb2b0b87d38035e9b9badcf4696",
+    "observations/dataset=manandhar/part.parquet": "02e6a9b79a4446cd5536cc6741fda9b87584e6f9b81def720d3b8de841a0ab62",
+    "observations/dataset=tausta_m1cm/part.parquet": "b1788a47cf8242b7f3850821d1a38b8803e9997d50ad9c031b619559111e2f40",
+    "observations/dataset=tausta_p4cm/part.parquet": "b2224e5908b85490af221f51f7ee4f24feddd073b0b14f8e2f40a95a187d9e08",
+    "observations/dataset=tausta_p9cm/part.parquet": "338424507384897c1d61d6dc7bbefdd18884b8ca6f7ccfc53b5065997c6cdb11",
+    "observations/nix2026_cl/part.parquet": "6f3b5efdbecf891ec6e05e4a7f24451d57113bd362393e0d78144f79f4f95a82",
+    "observations/nix2026_ribaq_hl/part.parquet": "e85f9ae4384a952944e4f4a7b6afc483ccf83d42e7c7c0acc6d33b5a530b5762",
+    "observations/nix2026_ribaq_ml/part.parquet": "48eb9d316073326e75abcb14be004fc478f159bd9bcd3d99dc9d877a851f6e6d",
+    "relationship-audit/memberships.csv": "2920f53f38b997b1b6684af097e80c9d4a700cc17bf58857cf48ebf567423d3d",
+    "relationship-audit/ortholog-pairs.csv": "f933d081e6e8d2e69bf6fff7a2c9cac6443947843a89d04bc562f0d8ffa09571",
+    "relationship-audit/summary.json": "56ce7c6375e7a9276b8d19fa362a304873dffbf661737b3290e5ba121c58c527",
+    "inference/release.json": "476c639d27bfc5572b0f01783a4f7dd1a4a9664ec061f9e2e42c59c6b3b6513b",
+    "inference/cohort.json": "d033092eebad53e1574d707e74509e6e390ac53fa22d79e4709bc40b8840cc2d"
+  }
+}

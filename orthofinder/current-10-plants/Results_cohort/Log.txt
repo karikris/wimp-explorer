@@ -1,0 +1,27 @@
+2026-11-30 20:32:29 : Started OrthoFinder version 3.2
+Command Line: /home/toffe/github/karikris/wimp/.local/orthofinder-env/bin/orthofinder -f /home/toffe/github/karikris/wimp-ten-plant/.local/ten-inference/deed24c3046dd8c8/input -M msa -A mafft -T fasttree -n cohort -t 12 -a 3
+
+Search program: diamond
+MSA program: mafft
+Tree program: fasttree
+Scoring matrix: BLOSUM62
+Gap extend: 1
+Gap open: 11
+
+WorkingDirectory_Base: /home/toffe/github/karikris/wimp-ten-plant/.local/ten-inference/deed24c3046dd8c8/input/OrthoFinder/Results_cohort/WorkingDirectory/
+
+Species used: 
+0: Ag.fa
+1: Ca.fa
+2: Cp.fa
+3: Pn.fa
+4: Sb.fa
+5: Si.fa
+6: Ssp.fa
+7: Sv.fa
+8: Tt.fa
+9: Zm.fa
+
+FN_Orthogroups: /home/toffe/github/karikris/wimp-ten-plant/.local/ten-inference/deed24c3046dd8c8/input/OrthoFinder/Results_cohort/WorkingDirectory/clusters_OrthoFinder_I1.2.txt_id_pairs.txt
+WorkingDirectory_Trees: /home/toffe/github/karikris/wimp-ten-plant/.local/ten-inference/deed24c3046dd8c8/input/OrthoFinder/Results_cohort/WorkingDirectory/
+2026-11-30 22:21:40 : OrthoFinder run completed

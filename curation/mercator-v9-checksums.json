@@ -1,0 +1,38 @@
+{
+  "Zm_table.zip": [
+    "Zea_mays_B73_RefGen_v4_pep_all_mercator_v9.0_table.tsv",
+    "63a58b19b9b5ab60cfdeaef10eb460e7551735e00497897790a9b6205874f3be"
+  ],
+  "Zm_mapping.zip": [
+    "Zea_mays_B73_RefGen_v4_pep_all_mercator_v9.0_mapping.txt",
+    "0c78b5acd46e04a3976f552c3314404caf6bd03bd0a20a83fc3e8802c4bfac21"
+  ],
+  "Zm_annotated.zip": [
+    "Zea_mays_B73_RefGen_v4_pep_all_mercator_v9.0_annotated.fa",
+    "12cdeb1393fa2dd9d071364c21fbb98f0363d5bb27b090b83676c207a1586f39"
+  ],
+  "Sb_table.zip": [
+    "Sorghum_bicolor_Sorghum_bicolor_NCBIv3_pep_all_mercator_v9.0_table.tsv",
+    "5c18e3a4a38e864f3147b9b91931c67faaf3a13765c2028fa844699cc68950c9"
+  ],
+  "Sb_mapping.zip": [
+    "Sorghum_bicolor_Sorghum_bicolor_NCBIv3_pep_all_mercator_v9.0_mapping.txt",
+    "85770fc59cdf8eb7fc07344ff93c3fb5794a82addbce8fcb192cbb30e95d67b6"
+  ],
+  "Sb_annotated.zip": [
+    "Sorghum_bicolor_Sorghum_bicolor_NCBIv3_pep_all_mercator_v9.0_annotated.fa",
+    "10232e990bfa070b74d74abf0595a7f04c3d09be0572293a2d6da093b95e1115"
+  ],
+  "Sv_table.zip": [
+    "Setaria_viridis_Setaria_viridis_v2_0_pep_all_mercator_v9.0_table.tsv",
+    "5fde8b41c5a191935d2378a05e1d249c276acd2ec78e142f2b6658f0a87dffbd"
+  ],
+  "Sv_mapping.zip": [
+    "Setaria_viridis_Setaria_viridis_v2_0_pep_all_mercator_v9.0_mapping.txt",
+    "e79329a98b3f736a5b8fa0df225f6d9a64b1d82510c730dd78f27bda8de8ca0d"
+  ],
+  "Sv_annotated.zip": [
+    "Setaria_viridis_Setaria_viridis_v2_0_pep_all_mercator_v9.0_annotated.fa",
+    "f2816332e2c9e3ae58ae3176c44720c82e355efc1e351f540e6df7eae9bdc8c7"
+  ]
+}

@@ -1,0 +1,155 @@
+scripts/build_annotation_catalogue.py (lines 132–153)
+        ps, ms = pan.get(g, set()), mine[g]
+        target_set = ps | ms
+        old_sym, old_names = old.get(g, (set(), set()))
+        native(g, "maizegdb_v4_annotation", old_sym, old_names)
+        if old_sym or old_names:
+            evidence(g, "MaizeGDB v4", g, old_sym, old_names)
+        ambiguous = len(target_set) > 1 or any(len(prev[t] | mrev[t]) > 1 for t in target_set)
+        if target_set:
+            compare(g, "v4_v5_mapping_ambiguous", ambiguous)
+        if ps and ms:
+            compare(g, "mapping_sources_disagree", ps != ms)
+        p_strict = len(ps) == 1 and prev[next(iter(ps))] == {g}
+        m_strict = len(ms) == 1 and mrev[next(iter(ms))] == {g}
+        approved = p_strict and m_strict and ps == ms
+        if approved != bool(int(r["both_sources_reciprocal_same_target"])):
+            raise ValueError(f"Frozen approval disagrees: {g}")
+        stats.update(
+            approved=int(approved),
+            mine_only=int(bool(ms) and not ps),
+            conflicting_reciprocal=int(p_strict and m_strict and ps != ms),
+            maize_loci=1,
+        )
+
+src/wimp/annotation_catalogue.py (lines 19–19)
+NATIVE_PRIORITY = ("weissmann_annotation", "nix_annotation", "refgen_5_annotation", "maizegdb_v4_annotation")
+
+src/wimp/annotation_catalogue.py (lines 20–20)
+NAME_COLUMNS = ("symbol", "symbol_source", "gene_name", "gene_name_source")
+
+src/wimp/annotation_catalogue.py (lines 21–27)
+DISPLAY_PRIORITY = (
+    *NATIVE_PRIORITY,
+    "arabidopsis_best_hit",
+    "swiss_prot_name",
+    "mercator_family",
+    "orthology_annotation",
+)
+
+src/wimp/annotation_catalogue.py (lines 94–106)
+def select_label(columns):
+    for column in DISPLAY_PRIORITY:
+        if value := columns.get(column):
+            if column == "arabidopsis_best_hit":
+                value = "A. thaliana best hit: " + value
+            elif column == "swiss_prot_name":
+                value = "Similar to " + value
+            elif column == "mercator_family" and not value.casefold().endswith("family"):
+                value += " family"
+            elif column == "orthology_annotation":
+                value = "Orthologue of " + value
+            return value, SOURCES[column]
+    return None, None
+
+scripts/build_annotation_catalogue.py (lines 243–253)
+    pair_file = "relationship-audit/ortholog-pairs.csv"
+    checked(release / pair_file, manifest["files"][pair_file])
+    with (release / pair_file).open() as f:
+        direct = {
+            (r["gene_a"], r["gene_b"])
+            for r in csv.DictReader(f)
+            if r["current_type"] == "ortholog" and r["gene_a"] in genes and r["gene_b"] in genes
+        }
+    direct.update({(b, a) for a, b in direct})
+    if direct != set(db.execute("SELECT a,b FROM ann_edge")):
+        raise ValueError("Direct orthologue edges do not match the frozen inference")
+
+scripts/build_annotation_catalogue.py (lines 516–516)
+        "OrthoFinder": manifest["relationship_contract"]["run_id"],
+
+scripts/build_annotation_catalogue.py (lines 427–449)
+    donors = {}
+    for g, cols in values.items():
+        comparable = [(col, cols[col]) for col in NATIVE_PRIORITY if cols.get(col)]
+        if comparable:
+            donors[g] = comparable[0]
+        for i, (c, a) in enumerate(comparable):
+            for d, b in comparable[i + 1 :]:
+                if {c, d} != {"refgen_5_annotation", "maizegdb_v4_annotation"}:
+                    compare(g, "species_name_disagreement", not agreement([a], [b], genes[g][2]))
+    adjacent = defaultdict(list)
+    for a, b in db.execute("SELECT a,b FROM ann_edge ORDER BY a,b"):
+        if b in donors and not select_label(values[a])[0] and genes[a][1] != genes[b][1]:
+            adjacent[a].append(b)
+    for g, group in adjacent.items():
+        labels = [donors[b][1] for b in group]
+        label = distinct(labels)
+        if len(group) > 1:
+            compare(g, "orthology_donors_disagree", label is None)
+        for b in group:
+            evidence(g, "OrthoFinder", b, [donors[b][1]], [SOURCES[donors[b][0]]])
+        put(g, "orthology_annotation", label)
+        if label:
+            term(g, label, "OrthoFinder", 0, "orthology_name")
+
+src/wimp/relationships.py (lines 64–99)
+def classify(payload, seed):
+    orthologs = {}
+    for row in payload["orthologs"]:
+        if seed in row["source_genes"]:
+            for gene in row["target_genes"]:
+                orthologs[gene] = row["relation"]
+    paralogs = {}
+    for event in payload["duplications"]:
+        others = event["right"] if seed in event["left"] else event["left"] if seed in event["right"] else []
+        for gene in others:
+            paralogs.setdefault(gene, []).append(dict(node=event["node"], support=event["support"], kind=event["kind"]))
+    out = []
+    for gene in payload["genes"]:
+        gid = gene["gene_id"]
+        kind = (
+            "query"
+            if gid == seed
+            else "ortholog"
+            if gid in orthologs
+            else "paralog"
+            if gid in paralogs
+            else "family_member_unresolved"
+        )
+        out.append(
+            dict(
+                gene,
+                source_gene=seed,
+                relationship_type=kind,
+                relationship="query / curated locus" if kind == "query" else LABELS[kind],
+                ortholog_types=[orthologs[gid]] if gid in orthologs else [],
+                duplication_evidence=paralogs.get(gid, []),
+                run_id=payload["run_id"],
+                group_id=payload["group_id"],
+            )
+        )
+    return out
+
+src/wimp/similar-genes.sql (lines 1–21)
+WITH reference_hits AS (
+    SELECT q.src,q.field,q.tid,
+           CASE WHEN MIN(n.term)=MAX(n.term) THEN MIN(n.term) END AS reference_symbol
+    FROM ann_gene g
+    JOIN ann_link q ON q.gid=g.gid AND q.src=? AND q.field=?
+    LEFT JOIN ann_link s ON s.gid=q.gid AND s.src=q.src AND s.field=?
+    LEFT JOIN ann_term n ON n.tid=s.tid
+    WHERE g.gene_id IN (__IDS__)
+      AND NOT EXISTS (SELECT 1 FROM ann_link other WHERE other.gid=q.gid
+                      AND other.src=q.src AND other.field=q.field AND other.tid<>q.tid)
+    GROUP BY q.src,q.field,q.tid
+)
+SELECT g.gene_id,g.species,t.term AS agi,r.reference_symbol
+FROM reference_hits r
+JOIN ann_term t ON t.tid=r.tid
+JOIN ann_link l ON l.tid=r.tid AND l.src=r.src AND l.field=r.field
+JOIN ann_gene g ON g.gid=l.gid
+WHERE g.species IN (__SPECIES__)
+  AND NOT EXISTS (SELECT 1 FROM ann_link other WHERE other.gid=l.gid
+                  AND other.src=l.src AND other.field=l.field AND other.tid<>l.tid)
+ORDER BY g.gene_id

@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "verified_utc": "2026-12-07T10:03:21.868041+00:00",
+  "base_commit": "5db422e434a8172bdc0adf385f815b3a896875bc",
+  "python": "3.14.5",
+  "policy": "Python requirements use lower bounds. CI and isolated wheel installations resolve online with upgrades enabled.",
+  "cold_cache": {
+    "directory": ".local/python-range-ci/cold-cache",
+    "initial_state": "absent before run",
+    "command": "UV_CACHE_DIR=$PWD/.local/python-range-ci/cold-cache .local/python-range-ci/environment/bin/python -m pytest -q -ra tests/test_wheel_equivalence.py tests/test_wheel_environment.py",
+    "passed": 6,
+    "skipped": 0,
+    "scientific_equivalence_executed": true
+  },
+  "regressions": {
+    "passed": 16,
+    "skipped": 0,
+    "files": [
+      "tests/test_wheel_equivalence.py",
+      "tests/test_wheel_environment.py",
+      "tests/test_candidate_qualification.py",
+      "tests/test_p2_guards.py"
+    ]
+  },
+  "dependencies": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0"
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0"
+    },
+    {
+      "name": "click",
+      "version": "8.5.1"
+    },
+    {
+      "name": "duckdb",
+      "version": "2.0.1"
+    },
+    {
+      "name": "et-xmlfile",
+      "version": "2.0.0"
+    },
+    {
+      "name": "fastapi",
+      "version": "0.165.2"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0"
+    },
+    {
+      "name": "httpcore2",
+      "version": "2.18.0"
+    },
+    {
+      "name": "httpx2",
+      "version": "2.18.0"
+    },
+    {
+      "name": "idna",
+      "version": "3.21"
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.1"
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5"
+    },
+    {
+      "name": "openpyxl",
+      "version": "3.1.5"
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.46.1"
+    },
+    {
+      "name": "packaging",
+      "version": "26.4"
+    },
+    {
+      "name": "pandas",
+      "version": "3.1.2"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.7.0"
+    },
+    {
+      "name": "pyarrow",
+      "version": "26.0.1"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4"
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.50.5"
+    },
+    {
+      "name": "pygments",
+      "version": "2.21.0"
+    },
+    {
+      "name": "pytest",
+      "version": "9.2.0"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "4.0.0"
+    },
+    {
+      "name": "ruff",
+      "version": "0.17.6"
+    },
+    {
+      "name": "starlette",
+      "version": "1.10.0"
+    },
+    {
+      "name": "truststore",
+      "version": "0.10.5"
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.55.0"
+    },
+    {
+      "name": "wimp",
+      "version": "0.1.0",
+      "editable_project_location": "/home/toffe/github/karikris/wimp-all-datasets-8022"
+    },
+    {
+      "name": "xlrd",
+      "version": "2.0.2"
+    }
+  ],
+  "static_checks": [
+    "ruff check src scripts tests",
+    "scripts/docs_routes.py",
+    "scripts/check_docs_excerpts.py",
+    "git diff --check"
+  ],
+  "source_sha256": {
+    "pyproject.toml": "9722c84ebeba7fed6adef63db3f967ce81fef43fd1b469c711b0ee5bdc033be2",
+    ".github/workflows/verify.yml": "928df9385266a1d1a63010cf08f3c2ec1d84334fbf0ce1fb2ea92ac083ae8e60",
+    "src/wimp/wheel_environment.py": "cf367adf3067463e39b7002a74d68d41e938f89da05a9e5b45ca5f0eb1b75078",
+    "scripts/qualify_native_release.py": "370df3e89927ffda8631d19517f88367addbdf843be59e7f994c104fa7a7cc6a",
+    "tests/test_wheel_equivalence.py": "276940b71d3bbb9a8d4396d0976f5a21c81fb33abd1b6faed905a2cb83c9926e",
+    "web/playwright.config.ts": "e71d23ab65bd9273859b875f9b9f4b9361f2a699992959838aeefde72083c4f2"
+  },
+  "ci_status": "Local verification complete. Hosted CI requires the pushed revision."
+}

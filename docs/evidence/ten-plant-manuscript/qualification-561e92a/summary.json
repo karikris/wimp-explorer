@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "commit": "561e92a900da7097d17c230cbc1af536e846ca18",
+  "release_id": "2026-12-07-ten-plant-cleanup",
+  "manifest_sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3",
+  "passed": true,
+  "finished_utc": "2026-12-08T13:11:09.831533+00:00",
+  "native_browser": {
+    "commit": "561e92a900da7097d17c230cbc1af536e846ca18",
+    "target": "prepared",
+    "selected": 149,
+    "expected_matrix_executions": 150,
+    "passed": 150,
+    "skipped": 0,
+    "failed": 0,
+    "flaky": 0,
+    "release_id": "2026-12-07-ten-plant-cleanup"
+  },
+  "php_browser": {
+    "commit": "561e92a900da7097d17c230cbc1af536e846ca18",
+    "target": "prepared",
+    "selected": 149,
+    "expected_matrix_executions": 150,
+    "passed": 150,
+    "skipped": 0,
+    "failed": 0,
+    "flaky": 0,
+    "release_id": "2026-12-07-ten-plant-cleanup"
+  },
+  "strict_landing": {
+    "native_bundle": "landing-332e1b1846561780.json.gz",
+    "php_bundle": "landing-0849e8d6713f3eef.json.gz",
+    "release_id": "2026-12-07-ten-plant-cleanup",
+    "same_metadata_and_query": true
+  },
+  "scientific_api_passed": true,
+  "panel_replays_passed": true,
+  "unit_tests": {
+    "normal": {
+      "passed": 418,
+      "skipped": 84,
+      "failed": 0
+    },
+    "optimized": {
+      "passed": 418,
+      "skipped": 84,
+      "failed": 0
+    }
+  },
+  "citation_schema": "CFF 1.2.0 valid",
+  "render_byte_identity": {
+    "native-figures": {
+      "petc.svg": false,
+      "john-abundances.svg": true,
+      "majeran-ndhh.svg": false,
+      "og0017354.png": false
+    },
+    "php-figures": {
+      "petc.svg": false,
+      "john-abundances.svg": true,
+      "majeran-ndhh.svg": false,
+      "og0017354.png": false
+    }
+  },
+  "notes": [
+    "Scientific and marker checks passed. PetC and Majeran SVG bytes reflect updated interface wording. The fresh alignment PNG bytes differ from the historical capture.",
+    "MySQL 8.4 parity was skipped. Prepared PHP qualification used MariaDB 11.8.6.",
+    "An initial optimized run preceded web dependency installation. Its missing-module failures are retained in pytest-before-web-install.log. The completed-environment rerun passed."
+  ]
+}

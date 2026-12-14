@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "description": "External policy bindings for frozen historical WIMP releases. Frozen manifest.json bytes are never mutated to inject science_policy_id.",
+  "releases": {
+    "2026-12-02-expression-deed24c3046dd8c8": {
+      "manifest_sha256": "bd844309bc0473449cea080b59b7f905da0f9315fe9bddd84b63451037caa7ea",
+      "policy_id": "december-2026-12-02",
+      "lineage": "december-expression"
+    },
+    "2026-12-04-annotation-weissmann-07": {
+      "manifest_sha256": "d9a40f412f6ce4152d426a3d9850bf9bf5b8cc18d7161dad1e1d7d0608712df4",
+      "policy_id": "weissmann-2026-12-04",
+      "lineage": "weissmann-annotation"
+    },
+    "2026-12-07-ten-plant-cleanup": {
+      "manifest_sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3",
+      "policy_id": "weissmann-2026-12-04",
+      "lineage": "weissmann-annotation"
+    }
+  }
+}

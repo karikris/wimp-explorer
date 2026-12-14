@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "software_version": "0.1.0",
+  "qualified_commit": "9b5e5805f2fd92b4a495605683314b81bb9cfe23",
+  "designated_original": {
+    "release_id": "2026-12-07-all-maize-pub-v1",
+    "manifest_sha256": "0e29d0e3b8bbfdd16b1977aba27c2be8f525e07efec8bd4452c5fd28d8411969",
+    "exact_delivery_recovered": false
+  },
+  "qualified_reconstruction": {
+    "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+    "manifest_sha256": "be91dd3f679153eb061797ac4ac653b41ef461a792afe3dde6ac7cb010f90e0c",
+    "scientific_files": 56,
+    "equivalence_scope": "Source-policy and row-level scientific equivalence to the historical audit; original full delivery bytes unavailable.",
+    "historical_audit_fields_equal": {
+      "source_sha256": true,
+      "addition_counts": true,
+      "rebuilt_additions": true,
+      "removed_parent_links": true,
+      "unsupported_additions": true,
+      "missing_expected_additions": true,
+      "tausta": true,
+      "borba_orientation": true,
+      "policy": true
+    }
+  },
+  "qualification_passed": true,
+  "publication_ready": false,
+  "publication_status": "Software/data qualification complete; manuscript clarification, redistribution review and public archival actions remain.",
+  "native_browser": {
+    "commit": "9b5e5805f2fd92b4a495605683314b81bb9cfe23",
+    "target": "prepared",
+    "selected": 149,
+    "expected_matrix_executions": 150,
+    "passed": 150,
+    "skipped": 0,
+    "failed": 0,
+    "flaky": 0,
+    "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+  },
+  "php_browser": {
+    "commit": "9b5e5805f2fd92b4a495605683314b81bb9cfe23",
+    "target": "prepared",
+    "selected": 149,
+    "expected_matrix_executions": 150,
+    "passed": 150,
+    "skipped": 0,
+    "failed": 0,
+    "flaky": 0,
+    "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+  },
+  "strict_backend_and_landing_parity": true,
+  "canonical_php_relationship_tables": {
+    "passed": true,
+    "members": 111776,
+    "families": 39353,
+    "all_family_payload_bytes_match_scientific_parquet": true
+  },
+  "python_normal": {
+    "total": 540,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 1,
+    "passed": 539
+  },
+  "python_optimized": {
+    "total": 540,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 1,
+    "passed": 539
+  },
+  "python_skip_reason": "Dedicated MySQL 8.4 service unavailable; MariaDB 11.8.6 was exercised independently.",
+  "restore": {
+    "observations": 344746,
+    "blocks": 1379,
+    "links": 329121,
+    "prepared_loci": 118932,
+    "prepared_locations": 918729
+  },
+  "recovery_byte_identical_responses": 117,
+  "scientific_inputs_verified": 17,
+  "calace": {
+    "total_observations": 1376,
+    "incomplete_replicate_observations": 233,
+    "partition_bytes_preserved": true
+  },
+  "bezrutczyk": {
+    "workbook_sha256": "3e104f9ad60c9f2c2591785097b13e8cb44cf17396c50a0a2704e7abb5788a1d",
+    "partition_bytes_preserved": true
+  },
+  "frontend": {
+    "base_commit": "ef7bb94b01f6a33a563dd87e24d50daa563229ff",
+    "qualified_commit": "9b5e5805f2fd92b4a495605683314b81bb9cfe23",
+    "frontend_source_unchanged": true,
+    "complete_web_tree": "68e62b326376d328b75b35fbd53c6c5d1deb1d10",
+    "base_web_tree": "68e62b326376d328b75b35fbd53c6c5d1deb1d10",
+    "python": "3.14.5 (main, Jun  2 2026, 22:25:17) [Clang 22.1.3 ]",
+    "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43"
+  },
+  "manuscript": {
+    "fixed_claims": 11,
+    "fixed_claims_matching": 10,
+    "mismatched_fixed_claims": [
+      {
+        "locus": "SEVIR.1G220000",
+        "printed": {
+          "scope": "all-public-direct-orthologues",
+          "n": 10,
+          "mean": "3.26",
+          "p": {
+            "operator": "lt",
+            "value": "0.001"
+          }
+        },
+        "calculated": {
+          "n": 11,
+          "mean": 3.260411501695799,
+          "se": 0.43229745607123565,
+          "p": 1.9657248027016567e-05,
+          "means": {
+            "bez": 0.996747836977749,
+            "borba_10h": 3.23623401379061,
+            "chote_ribo": 2.8,
+            "chote_rna": 1.59,
+            "denton": 1.53,
+            "doring": 4.76,
+            "emms": 5.38,
+            "john": 4.79645048784153,
+            "nix2026_ribaq_hl": 3.531489454530452,
+            "nix2026_ribaq_ml": 3.6271930985645,
+            "tausta_p9cm": 3.61641162694895
+          }
+        }
+      }
+    ],
+    "explicit_subsets_matching": 6,
+    "unique_detection_bindings": 4,
+    "figure1_record_count": {
+      "passed": true,
+      "readers": {
+        "native": {
+          "origin": "http://127.0.0.1:51735",
+          "status": "3 of 3 requests resolved \u00b7 153 records found",
+          "matches_printed_153_records": true
+        },
+        "php": {
+          "origin": "http://127.0.0.1:47351",
+          "status": "3 of 3 requests resolved \u00b7 153 records found",
+          "matches_printed_153_records": true
+        }
+      },
+      "interpretation": "The interface counts evidence points plus M/BS measurement records; 153 is not the t-test sample size."
+    },
+    "lcaa_original_selector_recovered": false,
+    "lcaa_bulk_rna_only_matches_printed": true,
+    "source_document_reauthenticated_in_this_run": false
+  },
+  "environment": {
+    "python": "3.14.5 (main, Jun  2 2026, 22:25:17) [Clang 22.1.3 ]",
+    "php": "8.5.4",
+    "database": "11.8.6-MariaDB-5ubuntu0.1 from Ubuntu",
+    "node": "v24.23.0",
+    "npm": "12.2.3",
+    "react_msaview": "11.3.0"
+  },
+  "offline_native_install_verified": true,
+  "offline_orchestration_install_verified": true,
+  "native_archive_restore": {
+    "passed": true,
+    "manifest_sha256": "be91dd3f679153eb061797ac4ac653b41ef461a792afe3dde6ac7cb010f90e0c",
+    "all_scientific_files_validated": true,
+    "serving_assets_verified": 206,
+    "all_optional_native_assets_equal_qualified_receipt": true
+  },
+  "hosting_storage": {
+    "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+    "schema": "wimp_annotations_8022_weissmann_07",
+    "data_and_indexes_bytes": 130043904,
+    "data_indexes_free_bytes": 158093312,
+    "database_filesystem_allocated_bytes": 178421760,
+    "largest_table_filesystem_allocated_bytes": 54525952,
+    "within_documented_hosting_bounds": true
+  },
+  "historical_cleanup_role": "Historical comparison baseline and authenticated canonical ten-plant projection donor only.",
+  "prior_failed_run_preserved": "../artifacts and ../provenance-initial in the parent maintenance directory",
+  "full_artifacts": "/home/toffe/wimp-data/maintenance/qualify-explorer-all-maize-20261209/final-run/artifacts",
+  "run_inventory": "../provenance/run.json"
+}

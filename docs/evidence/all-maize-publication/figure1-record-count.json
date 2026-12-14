@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "readers": {
+    "native": {
+      "origin": "http://127.0.0.1:51735",
+      "status": "3 of 3 requests resolved · 153 records found",
+      "matches_printed_153_records": true
+    },
+    "php": {
+      "origin": "http://127.0.0.1:47351",
+      "status": "3 of 3 requests resolved · 153 records found",
+      "matches_printed_153_records": true
+    }
+  },
+  "interpretation": "The interface counts evidence points plus M/BS measurement records; 153 is not the t-test sample size."
+}

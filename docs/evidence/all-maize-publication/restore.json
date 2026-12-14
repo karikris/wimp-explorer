@@ -1,0 +1,4932 @@
+{
+  "passed": true,
+  "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+  "schema": "wimp_annotations_8022_weissmann_07",
+  "requests": [
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6481,
+      "sha256": "a97ab70ef6f843a143941f86483de6555475d59b6afddc1710731246076caabf"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10585,
+      "sha256": "3e49a415b26dac3c3bc4afc7ed9e876dd3440b4e8d7b5b83e388b70417fc88db"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6275,
+      "sha256": "88c26b096e43f2be0d4a8f3bd7cadb45c0b6d5527e00848813a141453e42afaf"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6456,
+      "sha256": "c051b23a168bcf5e47be6aaa899e65d5326bb5fc9dd2df84fa2b8d06c6c1dfcf"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6468,
+      "sha256": "9cc8788e26f934cf512a65ca9f3521d88c4432dbfbee2f632e4790ddddede953"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10572,
+      "sha256": "75e12a607db905601c43672c074368e56477244d87c5558f32bd63761bd318d9"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6196,
+      "sha256": "6cad5ed2edfe831776401059dcb76902797597a5a5b263f4b6d72ef317c98ab3"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6377,
+      "sha256": "375752d0c230b8e564e18201c4007ae7697a3c9393533ed37d2bd89958347b7d"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "NdhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6468,
+      "sha256": "eb7dbb714a2d0aecee42851c85db1ecd5ae186496198654d4544f469691c516e"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "NdhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10572,
+      "sha256": "31a5f7a65bce7b2047f8fcc345f31ab83f6dbc99872fa7037c69e8c064d174da"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "NdhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6196,
+      "sha256": "4119c15f04c150f0fe21a0bbe933f67348dabc4c7e0732b172c6bd03787851d1"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "NdhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6377,
+      "sha256": "599c8b141aa6a81119fef679752fa7c9e7f51d84517d4bea4aece7019028caae"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "NP_043093"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6481,
+      "sha256": "2876f988d76b4f31307950ca337cdac01489000d0469b39730d7f1630a551662"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "NP_043093"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10585,
+      "sha256": "6667353d91372354d134a26d1972a6e48e858d0c50ad943c28b5c30cbbc40a8e"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "NP_043093"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6275,
+      "sha256": "d06f276e6891f80cfc17fa9568001bb0e57d19676f37847ed36aab5ddc0d1635"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "NP_043093"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6456,
+      "sha256": "94b84aa015650215af277c54d38a55db24b30cfb0f0528e75779fe549f308709"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "TC294644"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6478,
+      "sha256": "129ff824d5777e510633c6a8356f21111acade9f55c3c465b5e4e5209a8ec64b"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "TC294644"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10582,
+      "sha256": "4299c684dd49ccb23b8e8ea834db89373f8690a4682b4f6024a87af76ce349f1"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "TC294644"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6256,
+      "sha256": "6b212c2e7aa300edeb477d1b97d23bbd5cdefaf68558a6bf23a1948153fb8406"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "TC294644"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6437,
+      "sha256": "4f4691c52073a2936a010ee5692d7c0afe058bd91f75a4a898f689147e7bd5ad"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "GRMZM5G853723"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6493,
+      "sha256": "09642ba0db68222aca955c1d402c273e5549e682cff59edc2e2433d72eda6099"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "GRMZM5G853723"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10597,
+      "sha256": "fc8e7dfb73ad15523c661a72ef646948ed9bddd00ffb46233c5d9f105df40e18"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "GRMZM5G853723"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6351,
+      "sha256": "26efe43362e86622357a54d4f8ca9ba02b2d2f48208c9cef62d59ffdad61a8e3"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "GRMZM5G853723"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6532,
+      "sha256": "92c69d31652c7395c0addbea43b80707f5dedeff4e0ecd93f9dd06c8e850dddf"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ndhH",
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6673,
+      "sha256": "d9f57292ea4a8fa5d7247bf8fb9b52daf0191f721f9965e76ebec2f902e26f46"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ndhH",
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10777,
+      "sha256": "dc19e0753f4e1bb1f9d18b55f65c5cfe688186654e6f45f055f21ca7008875d3"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ndhH",
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 7168,
+      "sha256": "eda800d0b1ef96477e4237d372bd923454b54313e351792f2f477345225f0fe8"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ndhH",
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 7349,
+      "sha256": "f8be2c3a02b360757e008197060a98589620258ef28d15b8b0fe8d8ff65bd7d1"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092",
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6678,
+      "sha256": "6a47087434aa66246d8016ceb97bba83d1549aafaf7629ac0d5b7b999a059739"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092",
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10782,
+      "sha256": "43e86ed5e17974372464132a24fca960534aa4a2f7b222b5c04aedb3f1def5ea"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092",
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 7203,
+      "sha256": "46dc53a78ec3b848306302a4dbe64624b43d72cfe43ef09aa1d834086a5c278c"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092",
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 7384,
+      "sha256": "d17b67b54719be5de859906cc5beb86b39f6d5b208f66758d0c9e07b3380a241"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": [
+          "denton",
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4296,
+      "sha256": "481e598240d6e68048de8aa853e4404c89180102fac5ee94c278e4e8a5f51fd7"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": [
+          "denton",
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5370,
+      "sha256": "68b04692c79871e3a5c76539d7faecbb8fbed374e001633e0359d3026e013a12"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": [
+          "denton",
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 4013,
+      "sha256": "939a9542875e6bd7783b9d24561f6318b35c2fdfdb1773ce248ee96be8478004"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": [
+          "denton",
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 4183,
+      "sha256": "c92566c322ca8d1b4b008ab78432949703c955750eaa98caa624fcdcec829edd"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": [
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 3200,
+      "sha256": "64de87451e89be75ec50c7e8f96637c48a09bad5ee3a44d10b8ec5d1d30fafa1"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": [
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4114,
+      "sha256": "6b935c7350300a127c1658fbd07d2adb3e6ef32b87fcabe045151b3549cf424a"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": [
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2691,
+      "sha256": "20d3b49300a0fadd743f6356261a718cda6cc4d495f1c154de10155443c32821"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": [
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2850,
+      "sha256": "b69cda105c770b24fd7e4c9b92f30bf445df57913a3941b480221ecb76f16636"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": []
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 1420,
+      "sha256": "d0e7588beb1fe8121da613a3d0782f6f81d745314cd42bc50ce16fbec6c8a0b7"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": []
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 2114,
+      "sha256": "518aee07ea03d24e0761bb8d25ba26991879b6a5528b76d0d94115f5dfbfecf3"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": []
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 441,
+      "sha256": "1e1f7fa0915d205de3b006e87c1f90ef943500dc9e5d32a92363e59d285e78ac"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": []
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 578,
+      "sha256": "22b65e42d315351d8236178c49f6b4ca0d53bb9f8887b6f8936dc95af23c6fc1"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10585,
+      "sha256": "3e49a415b26dac3c3bc4afc7ed9e876dd3440b4e8d7b5b83e388b70417fc88db"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10585,
+      "sha256": "3e49a415b26dac3c3bc4afc7ed9e876dd3440b4e8d7b5b83e388b70417fc88db",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "include"
+      }
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10585,
+      "sha256": "3e49a415b26dac3c3bc4afc7ed9e876dd3440b4e8d7b5b83e388b70417fc88db",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "exclude"
+      }
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/availability",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 27524,
+      "sha256": "e62f03f7742bfb255b173934d6791dc6ac3c1c8302e0332d0bf5741cf3e0b658"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/availability",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 27524,
+      "sha256": "e62f03f7742bfb255b173934d6791dc6ac3c1c8302e0332d0bf5741cf3e0b658",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "include"
+      }
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/availability",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 27524,
+      "sha256": "e62f03f7742bfb255b173934d6791dc6ac3c1c8302e0332d0bf5741cf3e0b658",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "exclude"
+      }
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6456,
+      "sha256": "c051b23a168bcf5e47be6aaa899e65d5326bb5fc9dd2df84fa2b8d06c6c1dfcf"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6456,
+      "sha256": "c051b23a168bcf5e47be6aaa899e65d5326bb5fc9dd2df84fa2b8d06c6c1dfcf",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "include"
+      }
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6456,
+      "sha256": "c051b23a168bcf5e47be6aaa899e65d5326bb5fc9dd2df84fa2b8d06c6c1dfcf",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "exclude"
+      }
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 15341,
+      "sha256": "85bab0d84ef0acc402f8e7e964873590cded368c5603db6a50ffda308b8a7769"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 16993,
+      "sha256": "762acdf6ccf9290d643f548dba25d35896e220682307b0730030e0e04562abfa"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1742,
+      "sha256": "a227eb559eadf3aacf5833a36bad8aa199e38948ee4367139dd020fa1a3cab1c"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2388,
+      "sha256": "8a13840505b3700e2ca6758f38a8ff9035bc50d431099d6c788ba8a7ed0c3b80"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2536,
+      "sha256": "2a4621f8a8f0223b62aa255ceec3abef0b24d2d55a6a03827447435e62e2c0c0"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5346,
+      "sha256": "958908ef5e8c005442c54486d2b241925206a900f9c404613ebbae14456bef3b"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 3218,
+      "sha256": "339a8e50b0680e3c0dd0b4ced40b21e1a542a551159fdcafac667557c416959b"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 15341,
+      "sha256": "64a160131c9c6766aaaf6b4841d77496d9b0dccb95d68881c458c058e55ce3b8"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 16993,
+      "sha256": "0be65e470d8845a79972c1c9a5ac1942e68e84eb90bf6f30c4c9737430fc7b5c"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1742,
+      "sha256": "29c20e4c950ac4ed5f8579143a3c15fa333b03d93a4e5678005d137eb6ea65c2"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2388,
+      "sha256": "8101b4b6d889aa27cad4abf8f930f45dc4deed78bb4cd13e49c991ec0c24d716"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2536,
+      "sha256": "38d28966cb08e96489a264726954c2656a6dcf319a3c57f9b23019dfbd3b31a7"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5346,
+      "sha256": "bcb2f4db710eeb2fb21b6d452a160ecb65d5ec3727e34b05c3659a37a1ec3324"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 3218,
+      "sha256": "48227d07000b9dc3c6df2810a5065bbda65dd3c80b8d06624fa6ae8b12b74285"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 7785,
+      "sha256": "5cd1a5e5683446d9fd07b47ab4906c16798e4147218e02bc67836c1c8ccec3bb"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 8648,
+      "sha256": "96963f01ba971b1978e1f77e339b00a6d3621f6b4c668bacb4bbf52d0a8c00eb"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1305,
+      "sha256": "fa75c074a6e567c650c1b2a0c8e9d50154f3e88515f986ab069269fe0ed645df"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1913,
+      "sha256": "10e235d96f48eb51774bc82ebde0c5a64fba0a966e2f16a1f13b97ce0694f2c4"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2061,
+      "sha256": "f658a5e5203cffeb8afbe880f29650955a199921811f8e708818b4d46206320d"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4564,
+      "sha256": "c766b7e28cd1f62ac3caa8df524fe956db41138f2d06267ba5c87a1961c953cc"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 2344,
+      "sha256": "d936fccee80f955ed298d59ff3ab0b8db17754b52024f08aa26f621cac50e7c5"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 7871,
+      "sha256": "d2815ce4712bd6adf832b08caa76ca016165001e5edef14ba954ae7fbe97ecb6"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 8734,
+      "sha256": "7c81884c5caccf10f6a70718fd43e4eb924f73d8d650740cc2f3eb78ad18f34b"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1305,
+      "sha256": "8d7c8b0ae249696a1f9dd25a837597936f977e48d63148a224bbb3b1e4fe2df5"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1913,
+      "sha256": "3591c78cd75c72ce2acdfdc4b8c92bc0d54ba7425c829e4371c4a777ff292ee3"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2061,
+      "sha256": "2187d84197fcfe17cf9e1095972b151bdcaa5e09ab429099ff63960d80c8d6d7"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4564,
+      "sha256": "6614f25338601df660f0c17c7fbc67013e623cc3a7130b3e12af0dfebd717d56"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 2344,
+      "sha256": "a23b3bf1b52e40a3421f82d406aae3669fcdc717efc16877d37dbf5b7842c187"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 15663,
+      "sha256": "62d2bf2967d42eafc0d3ee138de40dfad99dca622c51d186fb28708853c7dc0c"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 17315,
+      "sha256": "28f571691dd62f806bb3888758af4f3b22b48a0a52949ee17929d7d8aea96405"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1742,
+      "sha256": "a227eb559eadf3aacf5833a36bad8aa199e38948ee4367139dd020fa1a3cab1c"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2388,
+      "sha256": "8a13840505b3700e2ca6758f38a8ff9035bc50d431099d6c788ba8a7ed0c3b80"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2536,
+      "sha256": "2a4621f8a8f0223b62aa255ceec3abef0b24d2d55a6a03827447435e62e2c0c0"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5346,
+      "sha256": "958908ef5e8c005442c54486d2b241925206a900f9c404613ebbae14456bef3b"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 3218,
+      "sha256": "339a8e50b0680e3c0dd0b4ced40b21e1a542a551159fdcafac667557c416959b"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 15602,
+      "sha256": "425e268095e193c8a65b5d16dab8230bd5eb7edfd61f894fda4ace54efacae5c"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 17254,
+      "sha256": "365a20743b699126930bf8b29bc923cf8fd346a8a3b44436feae1feaa3944618"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2066,
+      "sha256": "e8f1585dd7b99ff92e8a6181d5ecf562404d46b4859a6083908539c834886b24"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2712,
+      "sha256": "dba50e0bdec55cd44e710b78607539460f840987f74b1e96b77ba8ac3f4b9b06"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2860,
+      "sha256": "474f4fb18b3db5f368d5b49787038f4c255a7abdc71558d222bd1a183d2028ca"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5926,
+      "sha256": "86d4a073a38aed56bb90299fbad433530bea3c770110514d919b177c16beb321"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 3866,
+      "sha256": "33bb3a9f86fba6af565bcc075f8a406c15650d9f3de9068944390aef4256554e"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 7446,
+      "sha256": "1133c07b2bc48eb0d063ae5a47b4f7eea885f92f80e7be6b0a59c63082148168"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "SEVIR.1G338000"
+        ],
+        "related": true,
+        "include_context_markers": true,
+        "include_comparison_support": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 123108,
+      "sha256": "a354dea5d7d46d0f5bc6531c234da28890c5ad630bd4f25bc79f15b2c5a2963e"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 7785,
+      "sha256": "5cd1a5e5683446d9fd07b47ab4906c16798e4147218e02bc67836c1c8ccec3bb"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?format=json",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 7785,
+      "sha256": "5cd1a5e5683446d9fd07b47ab4906c16798e4147218e02bc67836c1c8ccec3bb"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1913,
+      "sha256": "10e235d96f48eb51774bc82ebde0c5a64fba0a966e2f16a1f13b97ce0694f2c4"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 8648,
+      "sha256": "96963f01ba971b1978e1f77e339b00a6d3621f6b4c668bacb4bbf52d0a8c00eb"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4564,
+      "sha256": "c766b7e28cd1f62ac3caa8df524fe956db41138f2d06267ba5c87a1961c953cc"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 7456,
+      "sha256": "7ab017544fd6267c517027fa562969d2e2e997da846fb76e9a39a43978851b73"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/availability",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 14519,
+      "sha256": "5b1ee1043f2d67622fed25fff931e9c48ffeafa189ab3607f810e8dd766dae0e"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2061,
+      "sha256": "f658a5e5203cffeb8afbe880f29650955a199921811f8e708818b4d46206320d"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 2344,
+      "sha256": "d936fccee80f955ed298d59ff3ab0b8db17754b52024f08aa26f621cac50e7c5"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=translation",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-translation.csv\"",
+      "bytes": 410,
+      "sha256": "9ba1c7016e527c19b56c157639fb0a4ba0c507b811f697fe689b6bbeb588bbbe"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10613,
+      "sha256": "5909add7238f0efb9d34d51d132402c6482dc999f1ef0a2c7389cfe086bb1025"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?format=json",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10613,
+      "sha256": "5909add7238f0efb9d34d51d132402c6482dc999f1ef0a2c7389cfe086bb1025"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1913,
+      "sha256": "10e235d96f48eb51774bc82ebde0c5a64fba0a966e2f16a1f13b97ce0694f2c4"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 11510,
+      "sha256": "a5206215584b959ee7657da4e424f894a0ba6d509e3d94ec48e8969c9eefa8de"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4564,
+      "sha256": "c766b7e28cd1f62ac3caa8df524fe956db41138f2d06267ba5c87a1961c953cc"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 9193,
+      "sha256": "96844537ab4250926b2da9c61fca8f5ffef6bd71dd06e70efb40af3763445db2"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/availability",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 17503,
+      "sha256": "6401b036660096a2e0fdf0958f5c2b3f98ea0f2253a73e6930e0091a64309052"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2061,
+      "sha256": "f658a5e5203cffeb8afbe880f29650955a199921811f8e708818b4d46206320d"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 2344,
+      "sha256": "d936fccee80f955ed298d59ff3ab0b8db17754b52024f08aa26f621cac50e7c5"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=translation",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-translation.csv\"",
+      "bytes": 410,
+      "sha256": "9ba1c7016e527c19b56c157639fb0a4ba0c507b811f697fe689b6bbeb588bbbe"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v1/export?format=json",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/availability",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/export?kind=translation",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v1/export?format=json",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/availability",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/export?kind=translation",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6481,
+      "sha256": "a97ab70ef6f843a143941f86483de6555475d59b6afddc1710731246076caabf"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10585,
+      "sha256": "3e49a415b26dac3c3bc4afc7ed9e876dd3440b4e8d7b5b83e388b70417fc88db"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6275,
+      "sha256": "88c26b096e43f2be0d4a8f3bd7cadb45c0b6d5527e00848813a141453e42afaf"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6456,
+      "sha256": "c051b23a168bcf5e47be6aaa899e65d5326bb5fc9dd2df84fa2b8d06c6c1dfcf"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6468,
+      "sha256": "9cc8788e26f934cf512a65ca9f3521d88c4432dbfbee2f632e4790ddddede953"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10572,
+      "sha256": "75e12a607db905601c43672c074368e56477244d87c5558f32bd63761bd318d9"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6196,
+      "sha256": "6cad5ed2edfe831776401059dcb76902797597a5a5b263f4b6d72ef317c98ab3"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6377,
+      "sha256": "375752d0c230b8e564e18201c4007ae7697a3c9393533ed37d2bd89958347b7d"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "NdhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6468,
+      "sha256": "eb7dbb714a2d0aecee42851c85db1ecd5ae186496198654d4544f469691c516e"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "NdhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10572,
+      "sha256": "31a5f7a65bce7b2047f8fcc345f31ab83f6dbc99872fa7037c69e8c064d174da"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "NdhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6196,
+      "sha256": "4119c15f04c150f0fe21a0bbe933f67348dabc4c7e0732b172c6bd03787851d1"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "NdhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6377,
+      "sha256": "599c8b141aa6a81119fef679752fa7c9e7f51d84517d4bea4aece7019028caae"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "NP_043093"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6481,
+      "sha256": "2876f988d76b4f31307950ca337cdac01489000d0469b39730d7f1630a551662"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "NP_043093"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10585,
+      "sha256": "6667353d91372354d134a26d1972a6e48e858d0c50ad943c28b5c30cbbc40a8e"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "NP_043093"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6275,
+      "sha256": "d06f276e6891f80cfc17fa9568001bb0e57d19676f37847ed36aab5ddc0d1635"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "NP_043093"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6456,
+      "sha256": "94b84aa015650215af277c54d38a55db24b30cfb0f0528e75779fe549f308709"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "TC294644"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6478,
+      "sha256": "129ff824d5777e510633c6a8356f21111acade9f55c3c465b5e4e5209a8ec64b"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "TC294644"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10582,
+      "sha256": "4299c684dd49ccb23b8e8ea834db89373f8690a4682b4f6024a87af76ce349f1"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "TC294644"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6256,
+      "sha256": "6b212c2e7aa300edeb477d1b97d23bbd5cdefaf68558a6bf23a1948153fb8406"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "TC294644"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6437,
+      "sha256": "4f4691c52073a2936a010ee5692d7c0afe058bd91f75a4a898f689147e7bd5ad"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "GRMZM5G853723"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6493,
+      "sha256": "09642ba0db68222aca955c1d402c273e5549e682cff59edc2e2433d72eda6099"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "GRMZM5G853723"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10597,
+      "sha256": "fc8e7dfb73ad15523c661a72ef646948ed9bddd00ffb46233c5d9f105df40e18"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "GRMZM5G853723"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6351,
+      "sha256": "26efe43362e86622357a54d4f8ca9ba02b2d2f48208c9cef62d59ffdad61a8e3"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "GRMZM5G853723"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6532,
+      "sha256": "92c69d31652c7395c0addbea43b80707f5dedeff4e0ecd93f9dd06c8e850dddf"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ndhH",
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6673,
+      "sha256": "d9f57292ea4a8fa5d7247bf8fb9b52daf0191f721f9965e76ebec2f902e26f46"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ndhH",
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10777,
+      "sha256": "dc19e0753f4e1bb1f9d18b55f65c5cfe688186654e6f45f055f21ca7008875d3"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ndhH",
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 7168,
+      "sha256": "eda800d0b1ef96477e4237d372bd923454b54313e351792f2f477345225f0fe8"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ndhH",
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 7349,
+      "sha256": "f8be2c3a02b360757e008197060a98589620258ef28d15b8b0fe8d8ff65bd7d1"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092",
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6678,
+      "sha256": "6a47087434aa66246d8016ceb97bba83d1549aafaf7629ac0d5b7b999a059739"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092",
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10782,
+      "sha256": "43e86ed5e17974372464132a24fca960534aa4a2f7b222b5c04aedb3f1def5ea"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092",
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 7203,
+      "sha256": "46dc53a78ec3b848306302a4dbe64624b43d72cfe43ef09aa1d834086a5c278c"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092",
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 7384,
+      "sha256": "d17b67b54719be5de859906cc5beb86b39f6d5b208f66758d0c9e07b3380a241"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": [
+          "denton",
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4296,
+      "sha256": "481e598240d6e68048de8aa853e4404c89180102fac5ee94c278e4e8a5f51fd7"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": [
+          "denton",
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5370,
+      "sha256": "68b04692c79871e3a5c76539d7faecbb8fbed374e001633e0359d3026e013a12"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": [
+          "denton",
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 4013,
+      "sha256": "939a9542875e6bd7783b9d24561f6318b35c2fdfdb1773ce248ee96be8478004"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": [
+          "denton",
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 4183,
+      "sha256": "c92566c322ca8d1b4b008ab78432949703c955750eaa98caa624fcdcec829edd"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": [
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 3200,
+      "sha256": "64de87451e89be75ec50c7e8f96637c48a09bad5ee3a44d10b8ec5d1d30fafa1"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": [
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4114,
+      "sha256": "6b935c7350300a127c1658fbd07d2adb3e6ef32b87fcabe045151b3549cf424a"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": [
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2691,
+      "sha256": "20d3b49300a0fadd743f6356261a718cda6cc4d495f1c154de10155443c32821"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": [
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2850,
+      "sha256": "b69cda105c770b24fd7e4c9b92f30bf445df57913a3941b480221ecb76f16636"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": []
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 1420,
+      "sha256": "d0e7588beb1fe8121da613a3d0782f6f81d745314cd42bc50ce16fbec6c8a0b7"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": []
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 2114,
+      "sha256": "518aee07ea03d24e0761bb8d25ba26991879b6a5528b76d0d94115f5dfbfecf3"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": []
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 441,
+      "sha256": "1e1f7fa0915d205de3b006e87c1f90ef943500dc9e5d32a92363e59d285e78ac"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "datasets": []
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 578,
+      "sha256": "22b65e42d315351d8236178c49f6b4ca0d53bb9f8887b6f8936dc95af23c6fc1"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10585,
+      "sha256": "3e49a415b26dac3c3bc4afc7ed9e876dd3440b4e8d7b5b83e388b70417fc88db"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10585,
+      "sha256": "3e49a415b26dac3c3bc4afc7ed9e876dd3440b4e8d7b5b83e388b70417fc88db",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "include"
+      }
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10585,
+      "sha256": "3e49a415b26dac3c3bc4afc7ed9e876dd3440b4e8d7b5b83e388b70417fc88db",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "exclude"
+      }
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/availability",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 27524,
+      "sha256": "e62f03f7742bfb255b173934d6791dc6ac3c1c8302e0332d0bf5741cf3e0b658"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/availability",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 27524,
+      "sha256": "e62f03f7742bfb255b173934d6791dc6ac3c1c8302e0332d0bf5741cf3e0b658",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "include"
+      }
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/availability",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 27524,
+      "sha256": "e62f03f7742bfb255b173934d6791dc6ac3c1c8302e0332d0bf5741cf3e0b658",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "exclude"
+      }
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6456,
+      "sha256": "c051b23a168bcf5e47be6aaa899e65d5326bb5fc9dd2df84fa2b8d06c6c1dfcf"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6456,
+      "sha256": "c051b23a168bcf5e47be6aaa899e65d5326bb5fc9dd2df84fa2b8d06c6c1dfcf",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "include"
+      }
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6456,
+      "sha256": "c051b23a168bcf5e47be6aaa899e65d5326bb5fc9dd2df84fa2b8d06c6c1dfcf",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "exclude"
+      }
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 15341,
+      "sha256": "85bab0d84ef0acc402f8e7e964873590cded368c5603db6a50ffda308b8a7769"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 16993,
+      "sha256": "762acdf6ccf9290d643f548dba25d35896e220682307b0730030e0e04562abfa"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1742,
+      "sha256": "a227eb559eadf3aacf5833a36bad8aa199e38948ee4367139dd020fa1a3cab1c"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2388,
+      "sha256": "8a13840505b3700e2ca6758f38a8ff9035bc50d431099d6c788ba8a7ed0c3b80"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2536,
+      "sha256": "2a4621f8a8f0223b62aa255ceec3abef0b24d2d55a6a03827447435e62e2c0c0"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5346,
+      "sha256": "958908ef5e8c005442c54486d2b241925206a900f9c404613ebbae14456bef3b"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 3218,
+      "sha256": "339a8e50b0680e3c0dd0b4ced40b21e1a542a551159fdcafac667557c416959b"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 15341,
+      "sha256": "64a160131c9c6766aaaf6b4841d77496d9b0dccb95d68881c458c058e55ce3b8"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 16993,
+      "sha256": "0be65e470d8845a79972c1c9a5ac1942e68e84eb90bf6f30c4c9737430fc7b5c"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1742,
+      "sha256": "29c20e4c950ac4ed5f8579143a3c15fa333b03d93a4e5678005d137eb6ea65c2"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2388,
+      "sha256": "8101b4b6d889aa27cad4abf8f930f45dc4deed78bb4cd13e49c991ec0c24d716"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2536,
+      "sha256": "38d28966cb08e96489a264726954c2656a6dcf319a3c57f9b23019dfbd3b31a7"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5346,
+      "sha256": "bcb2f4db710eeb2fb21b6d452a160ecb65d5ec3727e34b05c3659a37a1ec3324"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 3218,
+      "sha256": "48227d07000b9dc3c6df2810a5065bbda65dd3c80b8d06624fa6ae8b12b74285"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 7785,
+      "sha256": "5cd1a5e5683446d9fd07b47ab4906c16798e4147218e02bc67836c1c8ccec3bb"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 8648,
+      "sha256": "96963f01ba971b1978e1f77e339b00a6d3621f6b4c668bacb4bbf52d0a8c00eb"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1305,
+      "sha256": "fa75c074a6e567c650c1b2a0c8e9d50154f3e88515f986ab069269fe0ed645df"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1913,
+      "sha256": "10e235d96f48eb51774bc82ebde0c5a64fba0a966e2f16a1f13b97ce0694f2c4"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2061,
+      "sha256": "f658a5e5203cffeb8afbe880f29650955a199921811f8e708818b4d46206320d"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4564,
+      "sha256": "c766b7e28cd1f62ac3caa8df524fe956db41138f2d06267ba5c87a1961c953cc"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 2344,
+      "sha256": "d936fccee80f955ed298d59ff3ab0b8db17754b52024f08aa26f621cac50e7c5"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 7871,
+      "sha256": "d2815ce4712bd6adf832b08caa76ca016165001e5edef14ba954ae7fbe97ecb6"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 8734,
+      "sha256": "7c81884c5caccf10f6a70718fd43e4eb924f73d8d650740cc2f3eb78ad18f34b"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1305,
+      "sha256": "8d7c8b0ae249696a1f9dd25a837597936f977e48d63148a224bbb3b1e4fe2df5"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1913,
+      "sha256": "3591c78cd75c72ce2acdfdc4b8c92bc0d54ba7425c829e4371c4a777ff292ee3"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2061,
+      "sha256": "2187d84197fcfe17cf9e1095972b151bdcaa5e09ab429099ff63960d80c8d6d7"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4564,
+      "sha256": "6614f25338601df660f0c17c7fbc67013e623cc3a7130b3e12af0dfebd717d56"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 2344,
+      "sha256": "a23b3bf1b52e40a3421f82d406aae3669fcdc717efc16877d37dbf5b7842c187"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 15663,
+      "sha256": "62d2bf2967d42eafc0d3ee138de40dfad99dca622c51d186fb28708853c7dc0c"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 17315,
+      "sha256": "28f571691dd62f806bb3888758af4f3b22b48a0a52949ee17929d7d8aea96405"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1742,
+      "sha256": "a227eb559eadf3aacf5833a36bad8aa199e38948ee4367139dd020fa1a3cab1c"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2388,
+      "sha256": "8a13840505b3700e2ca6758f38a8ff9035bc50d431099d6c788ba8a7ed0c3b80"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2536,
+      "sha256": "2a4621f8a8f0223b62aa255ceec3abef0b24d2d55a6a03827447435e62e2c0c0"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5346,
+      "sha256": "958908ef5e8c005442c54486d2b241925206a900f9c404613ebbae14456bef3b"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 3218,
+      "sha256": "339a8e50b0680e3c0dd0b4ced40b21e1a542a551159fdcafac667557c416959b"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 15602,
+      "sha256": "425e268095e193c8a65b5d16dab8230bd5eb7edfd61f894fda4ace54efacae5c"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 17254,
+      "sha256": "365a20743b699126930bf8b29bc923cf8fd346a8a3b44436feae1feaa3944618"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2066,
+      "sha256": "e8f1585dd7b99ff92e8a6181d5ecf562404d46b4859a6083908539c834886b24"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2712,
+      "sha256": "dba50e0bdec55cd44e710b78607539460f840987f74b1e96b77ba8ac3f4b9b06"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2860,
+      "sha256": "474f4fb18b3db5f368d5b49787038f4c255a7abdc71558d222bd1a183d2028ca"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5926,
+      "sha256": "86d4a073a38aed56bb90299fbad433530bea3c770110514d919b177c16beb321"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 3866,
+      "sha256": "33bb3a9f86fba6af565bcc075f8a406c15650d9f3de9068944390aef4256554e"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 7446,
+      "sha256": "1133c07b2bc48eb0d063ae5a47b4f7eea885f92f80e7be6b0a59c63082148168"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "SEVIR.1G338000"
+        ],
+        "related": true,
+        "include_context_markers": true,
+        "include_comparison_support": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 123108,
+      "sha256": "a354dea5d7d46d0f5bc6531c234da28890c5ad630bd4f25bc79f15b2c5a2963e"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 7785,
+      "sha256": "5cd1a5e5683446d9fd07b47ab4906c16798e4147218e02bc67836c1c8ccec3bb"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?format=json",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 7785,
+      "sha256": "5cd1a5e5683446d9fd07b47ab4906c16798e4147218e02bc67836c1c8ccec3bb"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1913,
+      "sha256": "10e235d96f48eb51774bc82ebde0c5a64fba0a966e2f16a1f13b97ce0694f2c4"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 8648,
+      "sha256": "96963f01ba971b1978e1f77e339b00a6d3621f6b4c668bacb4bbf52d0a8c00eb"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4564,
+      "sha256": "c766b7e28cd1f62ac3caa8df524fe956db41138f2d06267ba5c87a1961c953cc"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 7456,
+      "sha256": "7ab017544fd6267c517027fa562969d2e2e997da846fb76e9a39a43978851b73"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/availability",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 14519,
+      "sha256": "5b1ee1043f2d67622fed25fff931e9c48ffeafa189ab3607f810e8dd766dae0e"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2061,
+      "sha256": "f658a5e5203cffeb8afbe880f29650955a199921811f8e708818b4d46206320d"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 2344,
+      "sha256": "d936fccee80f955ed298d59ff3ab0b8db17754b52024f08aa26f621cac50e7c5"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=translation",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-translation.csv\"",
+      "bytes": 410,
+      "sha256": "9ba1c7016e527c19b56c157639fb0a4ba0c507b811f697fe689b6bbeb588bbbe"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10613,
+      "sha256": "5909add7238f0efb9d34d51d132402c6482dc999f1ef0a2c7389cfe086bb1025"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?format=json",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10613,
+      "sha256": "5909add7238f0efb9d34d51d132402c6482dc999f1ef0a2c7389cfe086bb1025"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1913,
+      "sha256": "10e235d96f48eb51774bc82ebde0c5a64fba0a966e2f16a1f13b97ce0694f2c4"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 11510,
+      "sha256": "a5206215584b959ee7657da4e424f894a0ba6d509e3d94ec48e8969c9eefa8de"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4564,
+      "sha256": "c766b7e28cd1f62ac3caa8df524fe956db41138f2d06267ba5c87a1961c953cc"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 9193,
+      "sha256": "96844537ab4250926b2da9c61fca8f5ffef6bd71dd06e70efb40af3763445db2"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/availability",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 17503,
+      "sha256": "6401b036660096a2e0fdf0958f5c2b3f98ea0f2253a73e6930e0091a64309052"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2061,
+      "sha256": "f658a5e5203cffeb8afbe880f29650955a199921811f8e708818b4d46206320d"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 2344,
+      "sha256": "d936fccee80f955ed298d59ff3ab0b8db17754b52024f08aa26f621cac50e7c5"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=translation",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-translation.csv\"",
+      "bytes": 410,
+      "sha256": "9ba1c7016e527c19b56c157639fb0a4ba0c507b811f697fe689b6bbeb588bbbe"
+    },
+    {
+      "phase": "comparison_support",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "SEVIR.1G338000"
+        ],
+        "related": true,
+        "include_context_markers": true,
+        "include_comparison_support": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 123108,
+      "sha256": "a354dea5d7d46d0f5bc6531c234da28890c5ad630bd4f25bc79f15b2c5a2963e"
+    },
+    {
+      "phase": "comparison_support",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "SEVIR.1G338000"
+        ],
+        "related": true,
+        "include_context_markers": true,
+        "include_comparison_support": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 123108,
+      "sha256": "a354dea5d7d46d0f5bc6531c234da28890c5ad630bd4f25bc79f15b2c5a2963e"
+    },
+    {
+      "phase": "comparison_support",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "SEVIR.1G338000"
+        ],
+        "related": true,
+        "include_context_markers": true,
+        "include_comparison_support": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 118821,
+      "sha256": "a09a742a787685831744fef4e1681f3cebf172f6e3f5d7fb4a63af6ac79c264b"
+    },
+    {
+      "phase": "comparison_support",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+        "identifiers": [
+          "SEVIR.1G338000"
+        ],
+        "related": true,
+        "include_context_markers": true,
+        "include_comparison_support": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    }
+  ],
+  "started_utc": "2026-12-09T12:32:33.694928+00:00",
+  "python_optimization": 0,
+  "verifier_sha256": {
+    "qualify_observation_restore.py": "cb1c16f5a6595fb46e5a4c6b78d171717b7843ffe82b381426aa3494e742285f",
+    "observation_restore.py": "fc3769b3d27297a0bf5468ec96dfcfee11c15e7f9f3ebea1530fb6ab813f3013",
+    "package.py": "bb74e7c9d921ffd1d0f9648ff9b0ee8ed49d4682ffaa03c4c3cc14050fbc34db",
+    "release_archive.py": "c044095bdf8db1be38702fdaf7d59e95dfe15c3a668c3654f9b856927362b325",
+    "build.py": "d5638ee1f3f14309ae9b9dbb3ccede43943c6575c54a840b70351e9485ff82b0"
+  },
+  "artifacts": {
+    "science": {
+      "file": "science.tar.gz",
+      "sha256": "edf26ae556536dc3b5ecd94e972bfa8c9eecaf8be772e1b0ccfe0e66c4d0275e"
+    },
+    "serving": {
+      "file": "serving.tar.gz",
+      "sha256": "fbdc6b172d10cefaf9a45a97c223ed267d69c487cbb8e753a1faeb0909033b32"
+    },
+    "parent_sql": {
+      "file": "pre-8022-and-december.sql.gz",
+      "sha256": "0a173d9c3a977b42960d852e671a4cf2cc9aa6889713b4a62a255a0e5ac6adcb"
+    },
+    "annotation_sql": {
+      "file": "weissmann-07.sql.gz",
+      "sha256": "ad6534124bdba030ebbfacf7339260bdd325fe8f26814434bb28da888e59c4b6"
+    },
+    "support_sql": {
+      "file": "support.sql.gz",
+      "sha256": "878b9c772d79d921e7267cce03cf78aadf2b0755cf3b5f559d1ff8412678a356"
+    }
+  },
+  "science_manifest_sha256": "be91dd3f679153eb061797ac4ac653b41ef461a792afe3dde6ac7cb010f90e0c",
+  "scientific_files": 56,
+  "runtime_sha256": {
+    "index.php": "ce2b808901db745b2e6e9059f51a2ff8b6524e9d2bcdb0f74c922fb32c286f1f",
+    "alias-index.php": "c889bff85f7b970a95863661234403e6b1c66b8d457ed1ecf6c040e2e49c8f38",
+    "annotation-search.php": "ee6d0455669a35405f7eb7600e8ae288af242a475f2bf0831db4fd7ef8f992ef",
+    "assembly.php": "c8f5e8984c6cb0849720afd425d87e044516132a78ccf9ab01fadcd0ca35bdad",
+    "backend.php": "4f20aea5dac0d8d991375874dc0d4bcb04057fc826307caad17932ecbda4203b",
+    "bezrutczyk.php": "a4be0454ddf80901500065a7a427cc33402744acc0b7796be89e504c1f92eb7b",
+    "config.example.php": "7aacf1586e56c50a03a5eaa632e2e58f28384ea7cf8c9fbaefc304221e7e2d75",
+    "december-evidence.php": "b04c1d9fcd2756baca20555449743477b3fe670499eb68e259613b7302a62c22",
+    "homology.php": "f06ca89c9a636c413175c0798ef10c7ed3bc14e3626835e3370c65462ab844c2",
+    "plot-labels.php": "014d06044c231d390868a0ac5b2251d37552321d0943249dca7508089cb3cda2",
+    "relationships.php": "c20c814afa188ecf56b1bd7b92696b4e8573593c9db9df471d606e3eecff9a5f",
+    "views.php": "f3defbb363b6f7cbdd0e133f84d4a5cffaa7ee417965e0d78279baf39c6fb94d"
+  },
+  "php_version": "8.5.4",
+  "database_version": "11.8.6-MariaDB-5ubuntu0.1 from Ubuntu",
+  "reconciliation": {
+    "observations": 344746,
+    "blocks": 1379,
+    "links": 329121,
+    "prepared_loci": 118932,
+    "prepared_locations": 918729
+  },
+  "readiness": {
+    "ok": true,
+    "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+  },
+  "ndhh": {
+    "canonical": "ZemaCp092",
+    "source": {
+      "majeran08:113": [
+        "TC294644",
+        1.43
+      ],
+      "majeran08:114": [
+        "NP_043093",
+        1.46
+      ],
+      "bez:ZemaCp092": [
+        "ZemaCp092",
+        0.7378587226556121
+      ],
+      "denton:37673": [
+        "GRMZM5G853723",
+        -0.38
+      ]
+    },
+    "selected": {
+      "observation_ids": [
+        "bez:ZemaCp092",
+        "denton:37673",
+        "majeran08:114"
+      ],
+      "n": 3,
+      "mean": 0.6059529075518707,
+      "se": 0.535241178673576
+    },
+    "without_bez": {
+      "observation_ids": [
+        "denton:37673",
+        "majeran08:114"
+      ],
+      "n": 2,
+      "mean": 0.54,
+      "se": 0.9199999999999999
+    }
+  },
+  "healthy": {
+    "observation_id": "friso:456",
+    "source_row": 456,
+    "feature_id": "97",
+    "effect": -0.15115156720542186,
+    "m": 1.0349267064906462,
+    "bs": 0.9319839612342905,
+    "summary_by_locus": {
+      "Zm00001d049883": -0.15115156720542186,
+      "Zm00001d031850": -0.15115156720542186
+    }
+  },
+  "removed_block": 1050,
+  "recovery": {
+    "science_manifest_sha256": "be91dd3f679153eb061797ac4ac653b41ef461a792afe3dde6ac7cb010f90e0c",
+    "scientific_files": 56,
+    "runtime_sha256": {
+      "index.php": "ce2b808901db745b2e6e9059f51a2ff8b6524e9d2bcdb0f74c922fb32c286f1f",
+      "alias-index.php": "c889bff85f7b970a95863661234403e6b1c66b8d457ed1ecf6c040e2e49c8f38",
+      "annotation-search.php": "ee6d0455669a35405f7eb7600e8ae288af242a475f2bf0831db4fd7ef8f992ef",
+      "assembly.php": "c8f5e8984c6cb0849720afd425d87e044516132a78ccf9ab01fadcd0ca35bdad",
+      "backend.php": "4f20aea5dac0d8d991375874dc0d4bcb04057fc826307caad17932ecbda4203b",
+      "bezrutczyk.php": "a4be0454ddf80901500065a7a427cc33402744acc0b7796be89e504c1f92eb7b",
+      "config.example.php": "7aacf1586e56c50a03a5eaa632e2e58f28384ea7cf8c9fbaefc304221e7e2d75",
+      "december-evidence.php": "b04c1d9fcd2756baca20555449743477b3fe670499eb68e259613b7302a62c22",
+      "homology.php": "f06ca89c9a636c413175c0798ef10c7ed3bc14e3626835e3370c65462ab844c2",
+      "plot-labels.php": "014d06044c231d390868a0ac5b2251d37552321d0943249dca7508089cb3cda2",
+      "relationships.php": "c20c814afa188ecf56b1bd7b92696b4e8573593c9db9df471d606e3eecff9a5f",
+      "views.php": "f3defbb363b6f7cbdd0e133f84d4a5cffaa7ee417965e0d78279baf39c6fb94d"
+    },
+    "php_version": "8.5.4",
+    "database_version": "11.8.6-MariaDB-5ubuntu0.1 from Ubuntu",
+    "reconciliation": {
+      "observations": 344746,
+      "blocks": 1379,
+      "links": 329121,
+      "prepared_loci": 118932,
+      "prepared_locations": 918729
+    },
+    "readiness": {
+      "ok": true,
+      "release_id": "2026-12-09-all-maize-pub-v1-reconstructed"
+    },
+    "byte_identical_responses": 117,
+    "summaries": {
+      "Zm00001d031850": {
+        "n": 1,
+        "mean": -0.15115156720542186,
+        "se": null,
+        "observation_ids": [
+          "friso:456"
+        ]
+      },
+      "Zm00001d049883": {
+        "n": 1,
+        "mean": -0.15115156720542186,
+        "se": null,
+        "observation_ids": [
+          "friso:456"
+        ]
+      }
+    }
+  },
+  "comparison_fallback": {
+    "seed": "SEVIR.1G338000",
+    "peer_observation": "bez:Zm00001d013211",
+    "block": 53
+  },
+  "finished_utc": "2026-12-09T12:36:26.029574+00:00"
+}

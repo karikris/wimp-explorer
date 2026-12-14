@@ -1,0 +1,4932 @@
+{
+  "passed": true,
+  "release_id": "2026-12-07-ten-plant-cleanup",
+  "schema": "wimp_annotations_8022_weissmann_07",
+  "requests": [
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6455,
+      "sha256": "a29decc4366b58b36625fdb93c43b1dddcc6c6258e30187e26de431176296d25"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10559,
+      "sha256": "ad966dff069760d12a08f9604516549cf3d90f4e86c196a40e7c11cc3219e8dd"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6223,
+      "sha256": "589a683ba56b5aa9e8f170b1a541c4c613ff513ba5d84b5c43a9b96bf54659dd"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6404,
+      "sha256": "93fce0b97b631b5e5e713f43883c6624e9b51f69e61198e81ab13f458d52dd80"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6442,
+      "sha256": "069ee390b7ea749d1a3d7f39e70c5d50c0a7021b6c8770f51872197bb5066064"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10546,
+      "sha256": "9de26fdc6cee7515baa3a66cccce28791337f53986d0b9de29aaf44d4c5bb4a1"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6144,
+      "sha256": "96597154ae21e2524064837076980842d24117bb6ee5b8f305c7e0d6f085b5d0"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6325,
+      "sha256": "c8bd87d0028080031f6264d2ac6a2347e365d3d726161a2a484c0efac3d0846a"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "NdhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6442,
+      "sha256": "62179656205468a478040038f6348f1f333d59ba068124dd1ec95b728abb6dbf"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "NdhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10546,
+      "sha256": "dbf995c38973dcf361cd41c6b2f93c5d1e1cb0f7a5201ddc7cd6ed30183483cd"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "NdhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6144,
+      "sha256": "2f6a9ddbd604df569ccfdfc2216de6c3896e1b2f20002926ef5f87e9da98bc89"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "NdhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6325,
+      "sha256": "0a73d1f6350caf0d8171017437c873ec41175eab64a37396a48483d20fa7dfe5"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "NP_043093"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6455,
+      "sha256": "74458896717d64932174f0335efcc98423ad83296cda6df3fe15be1bdb640e14"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "NP_043093"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10559,
+      "sha256": "e5319fe073858657605d26cc53fd8357024202a0457ce512908d7fc294f9d439"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "NP_043093"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6223,
+      "sha256": "56d1d2bb852d0f07066357e9f1d35f96a7de2a2ba5c624c1ebd633e325204fcc"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "NP_043093"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6404,
+      "sha256": "87c3382b9fa43733585b236c17ab175a75635142d435f9ec704c14b18fc98c72"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "TC294644"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6452,
+      "sha256": "4ad15e3ee109af0f782f0455f7a5822477b42cf103602cf928f104ae3ba25ce5"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "TC294644"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10556,
+      "sha256": "8b2d12df2a777bad36c51f47effd24dda1a0d81113c24c1e0feb8b6ac1bad176"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "TC294644"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6204,
+      "sha256": "02dddf4b8ce9fed3f109acd5c921c815063084518cdc7bbda0d4cb55ead9255f"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "TC294644"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6385,
+      "sha256": "3c67f02eeafca2d4324b08363dc85e4ade071d2d796766e82fb7397481505ef8"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "GRMZM5G853723"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6467,
+      "sha256": "fc27ec8751b809b2666e2836ff54a0cbece5cc88e80b7bcf15ade166a2b7d1ad"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "GRMZM5G853723"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10571,
+      "sha256": "e037eeb5568868e9c078bcc2052f91c2599373754a556966dd3f67ed330d3ec0"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "GRMZM5G853723"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6299,
+      "sha256": "d9efde5480bd8299ff82f69a18300c7a9a8354ac674e32aa99de4d9dec608194"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "GRMZM5G853723"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6480,
+      "sha256": "55a9065df63bbf2c5085abf58beb7e3e3e956d1bb315b746affcfe9c843dc8ce"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ndhH",
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6647,
+      "sha256": "fb303711291f5875135cea8aae50a28ec6aa5ab53a8766dad48dfd51508eb950"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ndhH",
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10751,
+      "sha256": "d9887f86f59eb35cf31a8cc0eae6a42ba5a1caee96ae6470cbc0af30d7b7462c"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ndhH",
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 7116,
+      "sha256": "7a56efac31d76ac10a5a38a6521e7e6b62bd4a0134d26a724ddb2a5247a86026"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ndhH",
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 7297,
+      "sha256": "0327ec5a54844004e8782678f0ec3bd9c94d69529fd218643d5a3d9bcbdd7b44"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092",
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6652,
+      "sha256": "69b9d75c9d3618ec4841c72957787f5d1cb8a47624832697ac56a6a444e4a557"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092",
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10756,
+      "sha256": "6a73ce84359967cf724f9ffa4f539786cc38e94a47bd73a7aa771fe070cf461a"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092",
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 7151,
+      "sha256": "e034421a2e7b0dbd2542fcb1fcef95271e467117519c90d1301377cc93564414"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092",
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 7332,
+      "sha256": "980b222f75e48907a3ee0bff28f1011647a043ecd45abfe9c75800143b39e62e"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": [
+          "denton",
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4270,
+      "sha256": "712d23d320578cc83b72efbd807d74c4207016c88c4d651e9c9824ed38ce4b7a"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": [
+          "denton",
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5344,
+      "sha256": "e7fb8b96b9c92453a332b739de0b55d26931a0ed1f57039852b5a912c41f5e80"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": [
+          "denton",
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 3974,
+      "sha256": "624d2f269e379c743cc7ef4c9b5ee24d9ed4b7f76363f2ed5bb77e3e1c5245a1"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": [
+          "denton",
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 4144,
+      "sha256": "c06647022583716aa494e1d9b7ddd34d1a56df23ed4795ff4fa1b797d469ed48"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": [
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 3174,
+      "sha256": "1bb04f1cbd9db79f94c9aa42ee191013a350c89551d3fcc62afbb60ae0d45f61"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": [
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4088,
+      "sha256": "799e56f4a8d762bd30b0a868d623394f796060522b5d887b5e591eec4adbbed3"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": [
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2665,
+      "sha256": "dfb07f1e63c7753044f8b3b96b60c80e889d710d2953afccc53f57454f1a97c0"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": [
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2824,
+      "sha256": "02274a3497fd21a19904c0ba41397e45a4feb83f3219f4e06391fda68a58ebf8"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": []
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 1394,
+      "sha256": "1c049bdce0bbb05b3af5eca87e6cbfcb09851d690f5391b5cf67d0978ad885ca"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": []
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 2088,
+      "sha256": "b5428e4c978952c97655bbad11065b788d51de1873277ab213f4973fa59b23fc"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": []
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 441,
+      "sha256": "1e1f7fa0915d205de3b006e87c1f90ef943500dc9e5d32a92363e59d285e78ac"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": []
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 578,
+      "sha256": "22b65e42d315351d8236178c49f6b4ca0d53bb9f8887b6f8936dc95af23c6fc1"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10559,
+      "sha256": "ad966dff069760d12a08f9604516549cf3d90f4e86c196a40e7c11cc3219e8dd"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10559,
+      "sha256": "ad966dff069760d12a08f9604516549cf3d90f4e86c196a40e7c11cc3219e8dd",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "include"
+      }
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10559,
+      "sha256": "ad966dff069760d12a08f9604516549cf3d90f4e86c196a40e7c11cc3219e8dd",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "exclude"
+      }
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/availability",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 27472,
+      "sha256": "64f1adee11c141c3edf3275cdf107240777feecb51b628181aaf9839ad2edf5b"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/availability",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 27472,
+      "sha256": "64f1adee11c141c3edf3275cdf107240777feecb51b628181aaf9839ad2edf5b",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "include"
+      }
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/availability",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 27472,
+      "sha256": "64f1adee11c141c3edf3275cdf107240777feecb51b628181aaf9839ad2edf5b",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "exclude"
+      }
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6404,
+      "sha256": "93fce0b97b631b5e5e713f43883c6624e9b51f69e61198e81ab13f458d52dd80"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6404,
+      "sha256": "93fce0b97b631b5e5e713f43883c6624e9b51f69e61198e81ab13f458d52dd80",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "include"
+      }
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6404,
+      "sha256": "93fce0b97b631b5e5e713f43883c6624e9b51f69e61198e81ab13f458d52dd80",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "exclude"
+      }
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 8697,
+      "sha256": "cb286742aaf1fdf797f4290d64438e26a8809f7185669ec99df9dbacd1811e52"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10349,
+      "sha256": "6543ace27e239615f3934b86095e8ab137657f4fe757554a184deae0eeb0fdbb"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1733,
+      "sha256": "54bc3e643b7b6a8dc7ddc549aa56e37bd5e84c5728a4d7c497933b023c1edb64"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2379,
+      "sha256": "38fcc5707b84145a8c38d38b424976a04b90f76d994e94e8c15f20539fdd2c81"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2527,
+      "sha256": "e83a22d1003180fd8b0bd9db5ed7b4dcf13ca33b227674f9582102d594905319"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5328,
+      "sha256": "a608da4ad98e62356d8b427a897cfe340367418216da36007fa835617483b04d"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 3196,
+      "sha256": "b2b8d666e4532e9d09c16c18f6cf698d56a80a91bbdfef16a762b28e8a20e17d"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 8697,
+      "sha256": "3846da3e2a7447cd6914c4489b1ccb2cdaf8973b225cca44eca05743535cd059"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10349,
+      "sha256": "ff9e72c979aa65969bfe8f64742c0830f2ddadd4b1137165866868bdc60e1e0c"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1733,
+      "sha256": "384f45121190e741ff17d47241b62136723f3d81caa6ab982c03078dfa20f633"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2379,
+      "sha256": "0cf2d08dc3232aaed243ef4ff9771ea82d4cb85e2d25763903195a1a777c0e77"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2527,
+      "sha256": "9839f425876d9cec7d8540cda59226eb4cc25cf10cfe96772c526f4619f6f0e0"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5328,
+      "sha256": "74e4a483276d653c7a1e0c11a423949477b1a7b918b1531fe81fba90215dd343"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 3196,
+      "sha256": "f835e825f790c80592f0d82c552193039f8ec91f4625b9c9738697f331955e94"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4463,
+      "sha256": "df7794af8b2386d06ae2714cb39925e3f1770a8b720001896d6542b84aefa69e"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5326,
+      "sha256": "fe183126936f226cd3afdf4067d4de2d0ad8d1b2bfa0ba389e39a303d19c1a84"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1296,
+      "sha256": "f283f98cc0bd3f45b398214ac0a7cc345f87c5e5b257d5ad5b33b90fb73e7853"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1904,
+      "sha256": "e8cbf75ae470b5290aa2513861636b4d34d64bd26744740f75b639c86033c46d"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2052,
+      "sha256": "6aef1c41cf36b75756a5cdb905eb621364ebfc119717805ec84dcf852ac40242"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4546,
+      "sha256": "2bda63ca3992acf56349132d3a107b3bc572f426f60725dced8ce1d0a43e04a0"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 2322,
+      "sha256": "dde9530a85497f333706e23beca323be322299c6d004c5975f99b544f8c7eb9c"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4523,
+      "sha256": "d9d4852ad37977d5a3cc91fe8025ba2757e845559688a415fd851a230ad60d68"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5386,
+      "sha256": "a4cc7d0283e13aecc0f7ce2b07249aac0003fa0c51878d315c27580aab169a79"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1296,
+      "sha256": "fc52557e9e0c6af200c38f50c7919aa07d29b82f2c63d19dd46c9d2d8eb63091"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1904,
+      "sha256": "4e2b28f3b95b039887a09ddddb63f093c92a72611014e197b6cfa4fc9521fc77"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2052,
+      "sha256": "6d80b1c1331ce435a7147f9da9571b6d61e164f1c283f640898de58209cc5354"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4546,
+      "sha256": "a55064d2b6969cd7ae045cd505bc62c413a8d25e7e72fc1b61c795e3a723ee08"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 2322,
+      "sha256": "d4e7899f0ab1c4fde01b4b520dfe29c545a574dcc9c48328e4577c315969b5b2"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 9019,
+      "sha256": "3c25869ef380f71c2db5696c862662031b0a30e9f20a4cdc99d2afbaee4a3785"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10671,
+      "sha256": "5e59191d964d1c130fe273c1af70cc1d1e76337589221dddd1a563e3ca1b9102"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1733,
+      "sha256": "54bc3e643b7b6a8dc7ddc549aa56e37bd5e84c5728a4d7c497933b023c1edb64"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2379,
+      "sha256": "38fcc5707b84145a8c38d38b424976a04b90f76d994e94e8c15f20539fdd2c81"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2527,
+      "sha256": "e83a22d1003180fd8b0bd9db5ed7b4dcf13ca33b227674f9582102d594905319"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5328,
+      "sha256": "a608da4ad98e62356d8b427a897cfe340367418216da36007fa835617483b04d"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 3196,
+      "sha256": "b2b8d666e4532e9d09c16c18f6cf698d56a80a91bbdfef16a762b28e8a20e17d"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 8958,
+      "sha256": "37864fa4b80ff081db6a5dca782d52a4654ad45b939b0f20e48155c7b120ab15"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10610,
+      "sha256": "bf4e215ddb689a688cdb2e078c948cda69df9f071ae887f6cf93e29a99c82544"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2057,
+      "sha256": "d597c32289c72e375bd4f3ee33e0ee8c7293166510cd223beff0d38ac33a5963"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2703,
+      "sha256": "93550d92d178ac582b79b6759f36d169f3372a6d12d84c1a47a298dd1d8be180"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2851,
+      "sha256": "489c3a4f533d4e52b9dcb6d862a970177e7b3a4ddba0bad7ebae44a0e79427b9"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5908,
+      "sha256": "b6912a61c7124f18f1e25ec50bf35ec087a630204b473a78bd5e540eb73a8023"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 3844,
+      "sha256": "5bbc65ff1dd6eaa8bd1d6c370dc51d85f81a28108a33028eae36dc2e69d4b022"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4122,
+      "sha256": "5ca6549b84c2d6bb843fb5b3c7724a2c875e5ec31aa3f2d917a2f526169f1921"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "SEVIR.1G338000"
+        ],
+        "related": true,
+        "include_context_markers": true,
+        "include_comparison_support": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 123081,
+      "sha256": "b542726b063187a6b05a974e613bf6b7c20f33cfd795fc9a4258f476a1d97919"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4463,
+      "sha256": "df7794af8b2386d06ae2714cb39925e3f1770a8b720001896d6542b84aefa69e"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?format=json",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4463,
+      "sha256": "df7794af8b2386d06ae2714cb39925e3f1770a8b720001896d6542b84aefa69e"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1904,
+      "sha256": "e8cbf75ae470b5290aa2513861636b4d34d64bd26744740f75b639c86033c46d"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5326,
+      "sha256": "fe183126936f226cd3afdf4067d4de2d0ad8d1b2bfa0ba389e39a303d19c1a84"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4546,
+      "sha256": "2bda63ca3992acf56349132d3a107b3bc572f426f60725dced8ce1d0a43e04a0"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 7427,
+      "sha256": "bdc17dbe64d09f1549d78ca0832a16df94a398f1406aea7d8f603ac98f26dc8f"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/availability",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 11179,
+      "sha256": "c056a38f40adba4695923b38332ce4585c9883f869b23eb5b5b75ee726a3eb8c"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2052,
+      "sha256": "6aef1c41cf36b75756a5cdb905eb621364ebfc119717805ec84dcf852ac40242"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 2322,
+      "sha256": "dde9530a85497f333706e23beca323be322299c6d004c5975f99b544f8c7eb9c"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=translation",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-translation.csv\"",
+      "bytes": 410,
+      "sha256": "9ba1c7016e527c19b56c157639fb0a4ba0c507b811f697fe689b6bbeb588bbbe"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6047,
+      "sha256": "b4638507831aa7e759e01bd2d785fe9c3c9f8523f20450eda391c8475eccb114"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?format=json",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6047,
+      "sha256": "b4638507831aa7e759e01bd2d785fe9c3c9f8523f20450eda391c8475eccb114"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1904,
+      "sha256": "e8cbf75ae470b5290aa2513861636b4d34d64bd26744740f75b639c86033c46d"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6944,
+      "sha256": "2534224074297a1bc65963cce38c5868899b43eaf9f6d26afac4393bbadb2648"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4546,
+      "sha256": "2bda63ca3992acf56349132d3a107b3bc572f426f60725dced8ce1d0a43e04a0"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 9164,
+      "sha256": "56d13c04e50f82b1d7c51340713caf30d22dcca2d12fe851fb63997e648d3000"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/availability",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 12919,
+      "sha256": "fb23ba33fe26b414e2a87dab19a63aa8d79f7a56c6ef5f5e58b5febdd30fa659"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2052,
+      "sha256": "6aef1c41cf36b75756a5cdb905eb621364ebfc119717805ec84dcf852ac40242"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 2322,
+      "sha256": "dde9530a85497f333706e23beca323be322299c6d004c5975f99b544f8c7eb9c"
+    },
+    {
+      "phase": "healthy",
+      "path": "/api/v2/export?kind=translation",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-translation.csv\"",
+      "bytes": 410,
+      "sha256": "9ba1c7016e527c19b56c157639fb0a4ba0c507b811f697fe689b6bbeb588bbbe"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v1/export?format=json",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/availability",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/export?kind=translation",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v1/export?format=json",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/availability",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "damaged",
+      "path": "/api/v2/export?kind=translation",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6455,
+      "sha256": "a29decc4366b58b36625fdb93c43b1dddcc6c6258e30187e26de431176296d25"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10559,
+      "sha256": "ad966dff069760d12a08f9604516549cf3d90f4e86c196a40e7c11cc3219e8dd"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6223,
+      "sha256": "589a683ba56b5aa9e8f170b1a541c4c613ff513ba5d84b5c43a9b96bf54659dd"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6404,
+      "sha256": "93fce0b97b631b5e5e713f43883c6624e9b51f69e61198e81ab13f458d52dd80"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6442,
+      "sha256": "069ee390b7ea749d1a3d7f39e70c5d50c0a7021b6c8770f51872197bb5066064"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10546,
+      "sha256": "9de26fdc6cee7515baa3a66cccce28791337f53986d0b9de29aaf44d4c5bb4a1"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6144,
+      "sha256": "96597154ae21e2524064837076980842d24117bb6ee5b8f305c7e0d6f085b5d0"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6325,
+      "sha256": "c8bd87d0028080031f6264d2ac6a2347e365d3d726161a2a484c0efac3d0846a"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "NdhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6442,
+      "sha256": "62179656205468a478040038f6348f1f333d59ba068124dd1ec95b728abb6dbf"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "NdhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10546,
+      "sha256": "dbf995c38973dcf361cd41c6b2f93c5d1e1cb0f7a5201ddc7cd6ed30183483cd"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "NdhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6144,
+      "sha256": "2f6a9ddbd604df569ccfdfc2216de6c3896e1b2f20002926ef5f87e9da98bc89"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "NdhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6325,
+      "sha256": "0a73d1f6350caf0d8171017437c873ec41175eab64a37396a48483d20fa7dfe5"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "NP_043093"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6455,
+      "sha256": "74458896717d64932174f0335efcc98423ad83296cda6df3fe15be1bdb640e14"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "NP_043093"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10559,
+      "sha256": "e5319fe073858657605d26cc53fd8357024202a0457ce512908d7fc294f9d439"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "NP_043093"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6223,
+      "sha256": "56d1d2bb852d0f07066357e9f1d35f96a7de2a2ba5c624c1ebd633e325204fcc"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "NP_043093"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6404,
+      "sha256": "87c3382b9fa43733585b236c17ab175a75635142d435f9ec704c14b18fc98c72"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "TC294644"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6452,
+      "sha256": "4ad15e3ee109af0f782f0455f7a5822477b42cf103602cf928f104ae3ba25ce5"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "TC294644"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10556,
+      "sha256": "8b2d12df2a777bad36c51f47effd24dda1a0d81113c24c1e0feb8b6ac1bad176"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "TC294644"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6204,
+      "sha256": "02dddf4b8ce9fed3f109acd5c921c815063084518cdc7bbda0d4cb55ead9255f"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "TC294644"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6385,
+      "sha256": "3c67f02eeafca2d4324b08363dc85e4ade071d2d796766e82fb7397481505ef8"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "GRMZM5G853723"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6467,
+      "sha256": "fc27ec8751b809b2666e2836ff54a0cbece5cc88e80b7bcf15ade166a2b7d1ad"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "GRMZM5G853723"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10571,
+      "sha256": "e037eeb5568868e9c078bcc2052f91c2599373754a556966dd3f67ed330d3ec0"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "GRMZM5G853723"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6299,
+      "sha256": "d9efde5480bd8299ff82f69a18300c7a9a8354ac674e32aa99de4d9dec608194"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "GRMZM5G853723"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6480,
+      "sha256": "55a9065df63bbf2c5085abf58beb7e3e3e956d1bb315b746affcfe9c843dc8ce"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ndhH",
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6647,
+      "sha256": "fb303711291f5875135cea8aae50a28ec6aa5ab53a8766dad48dfd51508eb950"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ndhH",
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10751,
+      "sha256": "d9887f86f59eb35cf31a8cc0eae6a42ba5a1caee96ae6470cbc0af30d7b7462c"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ndhH",
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 7116,
+      "sha256": "7a56efac31d76ac10a5a38a6521e7e6b62bd4a0134d26a724ddb2a5247a86026"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ndhH",
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 7297,
+      "sha256": "0327ec5a54844004e8782678f0ec3bd9c94d69529fd218643d5a3d9bcbdd7b44"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092",
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6652,
+      "sha256": "69b9d75c9d3618ec4841c72957787f5d1cb8a47624832697ac56a6a444e4a557"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092",
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10756,
+      "sha256": "6a73ce84359967cf724f9ffa4f539786cc38e94a47bd73a7aa771fe070cf461a"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092",
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 7151,
+      "sha256": "e034421a2e7b0dbd2542fcb1fcef95271e467117519c90d1301377cc93564414"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092",
+          "ndhH"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 7332,
+      "sha256": "980b222f75e48907a3ee0bff28f1011647a043ecd45abfe9c75800143b39e62e"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": [
+          "denton",
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4270,
+      "sha256": "712d23d320578cc83b72efbd807d74c4207016c88c4d651e9c9824ed38ce4b7a"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": [
+          "denton",
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5344,
+      "sha256": "e7fb8b96b9c92453a332b739de0b55d26931a0ed1f57039852b5a912c41f5e80"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": [
+          "denton",
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 3974,
+      "sha256": "624d2f269e379c743cc7ef4c9b5ee24d9ed4b7f76363f2ed5bb77e3e1c5245a1"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": [
+          "denton",
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 4144,
+      "sha256": "c06647022583716aa494e1d9b7ddd34d1a56df23ed4795ff4fa1b797d469ed48"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": [
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 3174,
+      "sha256": "1bb04f1cbd9db79f94c9aa42ee191013a350c89551d3fcc62afbb60ae0d45f61"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": [
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4088,
+      "sha256": "799e56f4a8d762bd30b0a868d623394f796060522b5d887b5e591eec4adbbed3"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": [
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2665,
+      "sha256": "dfb07f1e63c7753044f8b3b96b60c80e889d710d2953afccc53f57454f1a97c0"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": [
+          "majeran08"
+        ]
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2824,
+      "sha256": "02274a3497fd21a19904c0ba41397e45a4feb83f3219f4e06391fda68a58ebf8"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": []
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 1394,
+      "sha256": "1c049bdce0bbb05b3af5eca87e6cbfcb09851d690f5391b5cf67d0978ad885ca"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": []
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 2088,
+      "sha256": "b5428e4c978952c97655bbad11065b788d51de1873277ab213f4973fa59b23fc"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": []
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 441,
+      "sha256": "1e1f7fa0915d205de3b006e87c1f90ef943500dc9e5d32a92363e59d285e78ac"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "related": false,
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "datasets": []
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 578,
+      "sha256": "22b65e42d315351d8236178c49f6b4ca0d53bb9f8887b6f8936dc95af23c6fc1"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10559,
+      "sha256": "ad966dff069760d12a08f9604516549cf3d90f4e86c196a40e7c11cc3219e8dd"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10559,
+      "sha256": "ad966dff069760d12a08f9604516549cf3d90f4e86c196a40e7c11cc3219e8dd",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "include"
+      }
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10559,
+      "sha256": "ad966dff069760d12a08f9604516549cf3d90f4e86c196a40e7c11cc3219e8dd",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "exclude"
+      }
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/availability",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 27472,
+      "sha256": "64f1adee11c141c3edf3275cdf107240777feecb51b628181aaf9839ad2edf5b"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/availability",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 27472,
+      "sha256": "64f1adee11c141c3edf3275cdf107240777feecb51b628181aaf9839ad2edf5b",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "include"
+      }
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/availability",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 27472,
+      "sha256": "64f1adee11c141c3edf3275cdf107240777feecb51b628181aaf9839ad2edf5b",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "exclude"
+      }
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6404,
+      "sha256": "93fce0b97b631b5e5e713f43883c6624e9b51f69e61198e81ab13f458d52dd80"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6404,
+      "sha256": "93fce0b97b631b5e5e713f43883c6624e9b51f69e61198e81ab13f458d52dd80",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "include"
+      }
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "identifiers": [
+          "ZemaCp092"
+        ],
+        "release_id": "2026-12-07-ten-plant-cleanup"
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 6404,
+      "sha256": "93fce0b97b631b5e5e713f43883c6624e9b51f69e61198e81ab13f458d52dd80",
+      "headers": {
+        "X-WIMP-Local-Diagnostic": "exclude"
+      }
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 8697,
+      "sha256": "cb286742aaf1fdf797f4290d64438e26a8809f7185669ec99df9dbacd1811e52"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10349,
+      "sha256": "6543ace27e239615f3934b86095e8ab137657f4fe757554a184deae0eeb0fdbb"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1733,
+      "sha256": "54bc3e643b7b6a8dc7ddc549aa56e37bd5e84c5728a4d7c497933b023c1edb64"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2379,
+      "sha256": "38fcc5707b84145a8c38d38b424976a04b90f76d994e94e8c15f20539fdd2c81"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2527,
+      "sha256": "e83a22d1003180fd8b0bd9db5ed7b4dcf13ca33b227674f9582102d594905319"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5328,
+      "sha256": "a608da4ad98e62356d8b427a897cfe340367418216da36007fa835617483b04d"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 3196,
+      "sha256": "b2b8d666e4532e9d09c16c18f6cf698d56a80a91bbdfef16a762b28e8a20e17d"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 8697,
+      "sha256": "3846da3e2a7447cd6914c4489b1ccb2cdaf8973b225cca44eca05743535cd059"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10349,
+      "sha256": "ff9e72c979aa65969bfe8f64742c0830f2ddadd4b1137165866868bdc60e1e0c"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1733,
+      "sha256": "384f45121190e741ff17d47241b62136723f3d81caa6ab982c03078dfa20f633"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2379,
+      "sha256": "0cf2d08dc3232aaed243ef4ff9771ea82d4cb85e2d25763903195a1a777c0e77"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2527,
+      "sha256": "9839f425876d9cec7d8540cda59226eb4cc25cf10cfe96772c526f4619f6f0e0"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5328,
+      "sha256": "74e4a483276d653c7a1e0c11a423949477b1a7b918b1531fe81fba90215dd343"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883",
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 3196,
+      "sha256": "f835e825f790c80592f0d82c552193039f8ec91f4625b9c9738697f331955e94"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4463,
+      "sha256": "df7794af8b2386d06ae2714cb39925e3f1770a8b720001896d6542b84aefa69e"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5326,
+      "sha256": "fe183126936f226cd3afdf4067d4de2d0ad8d1b2bfa0ba389e39a303d19c1a84"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1296,
+      "sha256": "f283f98cc0bd3f45b398214ac0a7cc345f87c5e5b257d5ad5b33b90fb73e7853"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1904,
+      "sha256": "e8cbf75ae470b5290aa2513861636b4d34d64bd26744740f75b639c86033c46d"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2052,
+      "sha256": "6aef1c41cf36b75756a5cdb905eb621364ebfc119717805ec84dcf852ac40242"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4546,
+      "sha256": "2bda63ca3992acf56349132d3a107b3bc572f426f60725dced8ce1d0a43e04a0"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 2322,
+      "sha256": "dde9530a85497f333706e23beca323be322299c6d004c5975f99b544f8c7eb9c"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4523,
+      "sha256": "d9d4852ad37977d5a3cc91fe8025ba2757e845559688a415fd851a230ad60d68"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5386,
+      "sha256": "a4cc7d0283e13aecc0f7ce2b07249aac0003fa0c51878d315c27580aab169a79"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1296,
+      "sha256": "fc52557e9e0c6af200c38f50c7919aa07d29b82f2c63d19dd46c9d2d8eb63091"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1904,
+      "sha256": "4e2b28f3b95b039887a09ddddb63f093c92a72611014e197b6cfa4fc9521fc77"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2052,
+      "sha256": "6d80b1c1331ce435a7147f9da9571b6d61e164f1c283f640898de58209cc5354"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4546,
+      "sha256": "a55064d2b6969cd7ae045cd505bc62c413a8d25e7e72fc1b61c795e3a723ee08"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 2322,
+      "sha256": "d4e7899f0ab1c4fde01b4b520dfe29c545a574dcc9c48328e4577c315969b5b2"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 9019,
+      "sha256": "3c25869ef380f71c2db5696c862662031b0a30e9f20a4cdc99d2afbaee4a3785"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10671,
+      "sha256": "5e59191d964d1c130fe273c1af70cc1d1e76337589221dddd1a563e3ca1b9102"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1733,
+      "sha256": "54bc3e643b7b6a8dc7ddc549aa56e37bd5e84c5728a4d7c497933b023c1edb64"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2379,
+      "sha256": "38fcc5707b84145a8c38d38b424976a04b90f76d994e94e8c15f20539fdd2c81"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2527,
+      "sha256": "e83a22d1003180fd8b0bd9db5ed7b4dcf13ca33b227674f9582102d594905319"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5328,
+      "sha256": "a608da4ad98e62356d8b427a897cfe340367418216da36007fa835617483b04d"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d031850",
+          "Zm00001d049883"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 3196,
+      "sha256": "b2b8d666e4532e9d09c16c18f6cf698d56a80a91bbdfef16a762b28e8a20e17d"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 8958,
+      "sha256": "37864fa4b80ff081db6a5dca782d52a4654ad45b939b0f20e48155c7b120ab15"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 10610,
+      "sha256": "bf4e215ddb689a688cdb2e078c948cda69df9f071ae887f6cf93e29a99c82544"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2057,
+      "sha256": "d597c32289c72e375bd4f3ee33e0ee8c7293166510cd223beff0d38ac33a5963"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2703,
+      "sha256": "93550d92d178ac582b79b6759f36d169f3372a6d12d84c1a47a298dd1d8be180"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2851,
+      "sha256": "489c3a4f533d4e52b9dcb6d862a970177e7b3a4ddba0bad7ebae44a0e79427b9"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5908,
+      "sha256": "b6912a61c7124f18f1e25ec50bf35ec087a630204b473a78bd5e540eb73a8023"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850",
+          "Zm00001d049883",
+          "Zm00001eb038530"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 3844,
+      "sha256": "5bbc65ff1dd6eaa8bd1d6c370dc51d85f81a28108a33028eae36dc2e69d4b022"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4122,
+      "sha256": "5ca6549b84c2d6bb843fb5b3c7724a2c875e5ec31aa3f2d917a2f526169f1921"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "SEVIR.1G338000"
+        ],
+        "related": true,
+        "include_context_markers": true,
+        "include_comparison_support": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 123081,
+      "sha256": "b542726b063187a6b05a974e613bf6b7c20f33cfd795fc9a4258f476a1d97919"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4463,
+      "sha256": "df7794af8b2386d06ae2714cb39925e3f1770a8b720001896d6542b84aefa69e"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?format=json",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4463,
+      "sha256": "df7794af8b2386d06ae2714cb39925e3f1770a8b720001896d6542b84aefa69e"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1904,
+      "sha256": "e8cbf75ae470b5290aa2513861636b4d34d64bd26744740f75b639c86033c46d"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 5326,
+      "sha256": "fe183126936f226cd3afdf4067d4de2d0ad8d1b2bfa0ba389e39a303d19c1a84"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4546,
+      "sha256": "2bda63ca3992acf56349132d3a107b3bc572f426f60725dced8ce1d0a43e04a0"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 7427,
+      "sha256": "bdc17dbe64d09f1549d78ca0832a16df94a398f1406aea7d8f603ac98f26dc8f"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/availability",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 11179,
+      "sha256": "c056a38f40adba4695923b38332ce4585c9883f869b23eb5b5b75ee726a3eb8c"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2052,
+      "sha256": "6aef1c41cf36b75756a5cdb905eb621364ebfc119717805ec84dcf852ac40242"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 2322,
+      "sha256": "dde9530a85497f333706e23beca323be322299c6d004c5975f99b544f8c7eb9c"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=translation",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": false
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-translation.csv\"",
+      "bytes": 410,
+      "sha256": "9ba1c7016e527c19b56c157639fb0a4ba0c507b811f697fe689b6bbeb588bbbe"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6047,
+      "sha256": "b4638507831aa7e759e01bd2d785fe9c3c9f8523f20450eda391c8475eccb114"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?format=json",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6047,
+      "sha256": "b4638507831aa7e759e01bd2d785fe9c3c9f8523f20450eda391c8475eccb114"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v1/export?columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 1904,
+      "sha256": "e8cbf75ae470b5290aa2513861636b4d34d64bd26744740f75b639c86033c46d"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/evidence",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 6944,
+      "sha256": "2534224074297a1bc65963cce38c5868899b43eaf9f6d26afac4393bbadb2648"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 4546,
+      "sha256": "2bda63ca3992acf56349132d3a107b3bc572f426f60725dced8ce1d0a43e04a0"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 9164,
+      "sha256": "56d13c04e50f82b1d7c51340713caf30d22dcca2d12fe851fb63997e648d3000"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/availability",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 12919,
+      "sha256": "fb23ba33fe26b414e2a87dab19a63aa8d79f7a56c6ef5f5e58b5febdd30fa659"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=observations&columns=full",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-evidence.csv\"",
+      "bytes": 2052,
+      "sha256": "6aef1c41cf36b75756a5cdb905eb621364ebfc119717805ec84dcf852ac40242"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=measurements",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-measurements.csv\"",
+      "bytes": 2322,
+      "sha256": "dde9530a85497f333706e23beca323be322299c6d004c5975f99b544f8c7eb9c"
+    },
+    {
+      "phase": "recovered",
+      "path": "/api/v2/export?kind=translation",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "Zm00001d031850"
+        ],
+        "datasets": [
+          "friso"
+        ],
+        "related": true
+      },
+      "status": 200,
+      "content_type": "text/csv",
+      "content_disposition": "attachment; filename=\"wimp-translation.csv\"",
+      "bytes": 410,
+      "sha256": "9ba1c7016e527c19b56c157639fb0a4ba0c507b811f697fe689b6bbeb588bbbe"
+    },
+    {
+      "phase": "comparison_support",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "SEVIR.1G338000"
+        ],
+        "related": true,
+        "include_context_markers": true,
+        "include_comparison_support": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 123081,
+      "sha256": "b542726b063187a6b05a974e613bf6b7c20f33cfd795fc9a4258f476a1d97919"
+    },
+    {
+      "phase": "comparison_support",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "SEVIR.1G338000"
+        ],
+        "related": true,
+        "include_context_markers": true,
+        "include_comparison_support": true
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 123081,
+      "sha256": "b542726b063187a6b05a974e613bf6b7c20f33cfd795fc9a4258f476a1d97919"
+    },
+    {
+      "phase": "comparison_support",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "SEVIR.1G338000"
+        ],
+        "related": true,
+        "include_context_markers": true,
+        "include_comparison_support": false
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 118794,
+      "sha256": "f6567f7417d3fd4dda73fe4e824d398f328f285f837d6c7e33748f543b76e00b"
+    },
+    {
+      "phase": "comparison_support",
+      "path": "/api/v2/query",
+      "body": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "identifiers": [
+          "SEVIR.1G338000"
+        ],
+        "related": true,
+        "include_context_markers": true,
+        "include_comparison_support": true
+      },
+      "status": 503,
+      "content_type": "application/json",
+      "content_disposition": null,
+      "bytes": 86,
+      "sha256": "71fb2a6acd5bf692c8348120ac07e2298fcf84e8533ab827cbbf4cbe6658cc9a"
+    }
+  ],
+  "started_utc": "2026-12-08T11:58:50.032256+00:00",
+  "python_optimization": 0,
+  "verifier_sha256": {
+    "qualify_observation_restore.py": "cb1c16f5a6595fb46e5a4c6b78d171717b7843ffe82b381426aa3494e742285f",
+    "observation_restore.py": "fc3769b3d27297a0bf5468ec96dfcfee11c15e7f9f3ebea1530fb6ab813f3013",
+    "package.py": "bb74e7c9d921ffd1d0f9648ff9b0ee8ed49d4682ffaa03c4c3cc14050fbc34db",
+    "release_archive.py": "c044095bdf8db1be38702fdaf7d59e95dfe15c3a668c3654f9b856927362b325",
+    "build.py": "d5638ee1f3f14309ae9b9dbb3ccede43943c6575c54a840b70351e9485ff82b0"
+  },
+  "artifacts": {
+    "science": {
+      "file": "science.tar.gz",
+      "sha256": "102b43b5fb1d7c82317e5f78126e8e30095b0f6220cda403099af69f046afff8"
+    },
+    "serving": {
+      "file": "serving.tar.gz",
+      "sha256": "24c315b063ec17526e1ca7c8b7664b335678b8f708d7f7298c9020607d225a8f"
+    },
+    "parent_sql": {
+      "file": "pre-8022-and-december.sql.gz",
+      "sha256": "0a173d9c3a977b42960d852e671a4cf2cc9aa6889713b4a62a255a0e5ac6adcb"
+    },
+    "annotation_sql": {
+      "file": "weissmann-07.sql.gz",
+      "sha256": "ad6534124bdba030ebbfacf7339260bdd325fe8f26814434bb28da888e59c4b6"
+    },
+    "support_sql": {
+      "file": "cleanup-support.sql.gz",
+      "sha256": "a10933a6e78836edee71c98588bec5dc3c5838d71359798fc90b0f43b0679b57"
+    }
+  },
+  "science_manifest_sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3",
+  "scientific_files": 56,
+  "runtime_sha256": {
+    "index.php": "ce2b808901db745b2e6e9059f51a2ff8b6524e9d2bcdb0f74c922fb32c286f1f",
+    "alias-index.php": "c889bff85f7b970a95863661234403e6b1c66b8d457ed1ecf6c040e2e49c8f38",
+    "annotation-search.php": "ee6d0455669a35405f7eb7600e8ae288af242a475f2bf0831db4fd7ef8f992ef",
+    "assembly.php": "c8f5e8984c6cb0849720afd425d87e044516132a78ccf9ab01fadcd0ca35bdad",
+    "backend.php": "4f20aea5dac0d8d991375874dc0d4bcb04057fc826307caad17932ecbda4203b",
+    "bezrutczyk.php": "a4be0454ddf80901500065a7a427cc33402744acc0b7796be89e504c1f92eb7b",
+    "config.example.php": "7aacf1586e56c50a03a5eaa632e2e58f28384ea7cf8c9fbaefc304221e7e2d75",
+    "december-evidence.php": "b04c1d9fcd2756baca20555449743477b3fe670499eb68e259613b7302a62c22",
+    "homology.php": "f06ca89c9a636c413175c0798ef10c7ed3bc14e3626835e3370c65462ab844c2",
+    "plot-labels.php": "014d06044c231d390868a0ac5b2251d37552321d0943249dca7508089cb3cda2",
+    "relationships.php": "c20c814afa188ecf56b1bd7b92696b4e8573593c9db9df471d606e3eecff9a5f",
+    "views.php": "f3defbb363b6f7cbdd0e133f84d4a5cffaa7ee417965e0d78279baf39c6fb94d"
+  },
+  "php_version": "8.5.4",
+  "database_version": "11.8.6-MariaDB-5ubuntu0.1 from Ubuntu",
+  "reconciliation": {
+    "observations": 344746,
+    "blocks": 1379,
+    "links": 329082,
+    "prepared_loci": 118932,
+    "prepared_locations": 918549
+  },
+  "readiness": {
+    "ok": true,
+    "release_id": "2026-12-07-ten-plant-cleanup"
+  },
+  "ndhh": {
+    "canonical": "ZemaCp092",
+    "source": {
+      "majeran08:113": [
+        "TC294644",
+        1.43
+      ],
+      "majeran08:114": [
+        "NP_043093",
+        1.46
+      ],
+      "denton:37673": [
+        "GRMZM5G853723",
+        -0.38
+      ],
+      "bez:ZemaCp092": [
+        "ZemaCp092",
+        0.7378587226556121
+      ]
+    },
+    "selected": {
+      "observation_ids": [
+        "bez:ZemaCp092",
+        "denton:37673",
+        "majeran08:114"
+      ],
+      "n": 3,
+      "mean": 0.6059529075518707,
+      "se": 0.535241178673576
+    },
+    "without_bez": {
+      "observation_ids": [
+        "denton:37673",
+        "majeran08:114"
+      ],
+      "n": 2,
+      "mean": 0.54,
+      "se": 0.9199999999999999
+    }
+  },
+  "healthy": {
+    "observation_id": "friso:456",
+    "source_row": 456,
+    "feature_id": "97.0",
+    "effect": -0.15115156720542186,
+    "m": 1.0349267064906462,
+    "bs": 0.9319839612342905,
+    "summary_by_locus": {
+      "Zm00001d049883": -0.15115156720542186,
+      "Zm00001d031850": -0.15115156720542186
+    }
+  },
+  "removed_block": 1050,
+  "recovery": {
+    "science_manifest_sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3",
+    "scientific_files": 56,
+    "runtime_sha256": {
+      "index.php": "ce2b808901db745b2e6e9059f51a2ff8b6524e9d2bcdb0f74c922fb32c286f1f",
+      "alias-index.php": "c889bff85f7b970a95863661234403e6b1c66b8d457ed1ecf6c040e2e49c8f38",
+      "annotation-search.php": "ee6d0455669a35405f7eb7600e8ae288af242a475f2bf0831db4fd7ef8f992ef",
+      "assembly.php": "c8f5e8984c6cb0849720afd425d87e044516132a78ccf9ab01fadcd0ca35bdad",
+      "backend.php": "4f20aea5dac0d8d991375874dc0d4bcb04057fc826307caad17932ecbda4203b",
+      "bezrutczyk.php": "a4be0454ddf80901500065a7a427cc33402744acc0b7796be89e504c1f92eb7b",
+      "config.example.php": "7aacf1586e56c50a03a5eaa632e2e58f28384ea7cf8c9fbaefc304221e7e2d75",
+      "december-evidence.php": "b04c1d9fcd2756baca20555449743477b3fe670499eb68e259613b7302a62c22",
+      "homology.php": "f06ca89c9a636c413175c0798ef10c7ed3bc14e3626835e3370c65462ab844c2",
+      "plot-labels.php": "014d06044c231d390868a0ac5b2251d37552321d0943249dca7508089cb3cda2",
+      "relationships.php": "c20c814afa188ecf56b1bd7b92696b4e8573593c9db9df471d606e3eecff9a5f",
+      "views.php": "f3defbb363b6f7cbdd0e133f84d4a5cffaa7ee417965e0d78279baf39c6fb94d"
+    },
+    "php_version": "8.5.4",
+    "database_version": "11.8.6-MariaDB-5ubuntu0.1 from Ubuntu",
+    "reconciliation": {
+      "observations": 344746,
+      "blocks": 1379,
+      "links": 329082,
+      "prepared_loci": 118932,
+      "prepared_locations": 918549
+    },
+    "readiness": {
+      "ok": true,
+      "release_id": "2026-12-07-ten-plant-cleanup"
+    },
+    "byte_identical_responses": 117,
+    "summaries": {
+      "Zm00001d031850": {
+        "n": 1,
+        "mean": -0.15115156720542186,
+        "se": null,
+        "observation_ids": [
+          "friso:456"
+        ]
+      },
+      "Zm00001d049883": {
+        "n": 1,
+        "mean": -0.15115156720542186,
+        "se": null,
+        "observation_ids": [
+          "friso:456"
+        ]
+      }
+    }
+  },
+  "comparison_fallback": {
+    "seed": "SEVIR.1G338000",
+    "peer_observation": "bez:Zm00001d013211",
+    "block": 53
+  },
+  "finished_utc": "2026-12-08T12:01:43.591844+00:00"
+}

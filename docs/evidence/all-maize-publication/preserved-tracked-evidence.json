@@ -1,0 +1,18 @@
+{
+  "docs/bezrutczyk-reanalysis/Bezrutczyk_2021_re-analysis.xlsx": {
+    "unchanged": true,
+    "sha256": "3e104f9ad60c9f2c2591785097b13e8cb44cf17396c50a0a2704e7abb5788a1d"
+  },
+  "orthofinder/orthofinder-files.sha256": {
+    "unchanged": true,
+    "sha256": "4420280aa9cd9699c9e80d5a77080bda7b68a04ebec57fa53de8e9939e3f8cab"
+  },
+  "orthofinder/current-10-plants/Results_cohort/Log.txt": {
+    "unchanged": true,
+    "sha256": "1f5814c08a00ef6a8ced73fb37c1b58a5e8de483b80e578759d183ba38ed9b37"
+  },
+  "config/ten_plant_reference.json": {
+    "unchanged": true,
+    "sha256": "4c10876121eb7566ee3639fabe78b8ed37a027cad224b1abb874cdeb2314e012"
+  }
+}

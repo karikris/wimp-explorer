@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use WIMP, please cite this software and record the scientific release you used. The manuscript was submitted on 8 December 2026."
+title: "WIMP: Where Is My Protein?"
+version: "0.1.0"
+license: MIT
+url: "https://wimp.plantenergy.com.au"
+repository-code: "https://github.com/karikris/wimp-explorer"
+authors:
+  - family-names: Nix
+    given-names: Samuel J.
+    orcid: "https://orcid.org/0009-0001-0240-1284"
+    affiliation: "School of Biological Sciences, Monash University"
+  - family-names: Kari
+    given-names: Kristoffer
+    orcid: "https://orcid.org/0009-0006-8252-8141"
+    affiliation: "School of Biological Sciences, Monash University"
+  - family-names: Woodford
+    given-names: Russell
+    orcid: "https://orcid.org/0000-0002-6766-2274"
+    affiliation: "School of Biological Sciences, Monash University"
+  - family-names: Ermakova
+    given-names: Maria
+    orcid: "https://orcid.org/0000-0001-8466-4186"
+    affiliation: "School of Biological Sciences, Monash University"

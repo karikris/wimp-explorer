@@ -1,0 +1,54 @@
+{
+  "science_archive": {
+    "sha256": "b524e28f20d0deab6ec54c513636cc8195d856bc37ae26ae2f7009941f4f0822",
+    "bytes": 138672941
+  },
+  "serving_archive": {
+    "sha256": "ff28ee9de9fa2fcf638f6fa692ce402732c79bce3e9ffdce82e18ca9e3fc4fc9",
+    "bytes": 26713668
+  },
+  "parent_sql": {
+    "sha256": "0a173d9c3a977b42960d852e671a4cf2cc9aa6889713b4a62a255a0e5ac6adcb",
+    "bytes": 352051899
+  },
+  "annotation_sql": {
+    "sha256": "ad6534124bdba030ebbfacf7339260bdd325fe8f26814434bb28da888e59c4b6",
+    "bytes": 27919711
+  },
+  "support_sql": {
+    "sha256": "a10933a6e78836edee71c98588bec5dc3c5838d71359798fc90b0f43b0679b57",
+    "bytes": 87617
+  },
+  "restore_receipt": {
+    "sha256": "dd662c0942899033adfd9ec65b6c3cc98e71f15558923054a638f609f453f62c",
+    "bytes": 138246
+  },
+  "router": {
+    "sha256": "22352465fa4d1550dd67e5e36cff3a0e77caa955c8769a99de2ae2fb7fe8ffd8",
+    "bytes": 5100
+  },
+  "frozen_manifest": {
+    "sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3",
+    "bytes": 29234
+  },
+  "wheel": {
+    "sha256": "6d11431fef6e759546d3e97d7bc57c0fc31ce8c435abcd42045de9ce3e28f67a",
+    "bytes": 186753
+  },
+  "frozen_wheel": {
+    "sha256": "c54b78fd01783e79880dc7d6864ed6fca5baf308b4da56c88d469f4aad5f9a76",
+    "bytes": 186693
+  },
+  "catalogue_index": {
+    "sha256": "7f86e824b71740913a4698c4b8e206a26308e5406922c3bc70b2b25a345210c8",
+    "bytes": 184455168
+  },
+  "plot_labels": {
+    "sha256": "4e13cafc16b41a74cb6e3755015bfb4e9c2bfcad0225fda2b3cfab5219356201",
+    "bytes": 2949092
+  },
+  "alias_index": {
+    "sha256": "1f6d4df4a714c4b5c770b2b00bd725fdf5434a40d0e0f76aa5a6dc65b92aaa14",
+    "bytes": 10453910
+  }
+}

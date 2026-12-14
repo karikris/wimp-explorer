@@ -1,0 +1,11 @@
+{
+  "native_bundle": "landing-332e1b1846561780.json.gz",
+  "php_bundle": "landing-0849e8d6713f3eef.json.gz",
+  "release_id": "2026-12-07-ten-plant-cleanup",
+  "same_metadata_and_query": true,
+  "passed": true,
+  "commit": "32fd1d575721d0468e4bfa4bb452fe4d83034987",
+  "science_manifest_sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3",
+  "native_receipt_sha256": "c142e2d04e4812d5b1bef42eee570d401b59a3d732b4d68453842950bbe010cc",
+  "php_receipt_sha256": "9393ad0f4d44790b084ae2af12debc5b0577f0f93cf1072c145970e460ce0ab7"
+}

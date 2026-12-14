@@ -1,0 +1,319 @@
+{
+  "catalogue": {
+    "all_species": 118932,
+    "maize": 46430,
+    "mapping_classes": {
+      "absent_from_forward_file": 8074,
+      "blank_target": 5116,
+      "many_v4_to_one_v5": 2064,
+      "multiple_v5_with_shared_target": 1776,
+      "one_v4_to_multiple_v5": 2251,
+      "reciprocal_1_to_1": 27149
+    },
+    "missing_maize_descriptions": 15815,
+    "no_forward_row_by_id_prefix": {
+      "ENSRNA": 1765,
+      "ZeamMp": 175,
+      "ZeamMr": 4,
+      "ZeamMt": 29,
+      "ZemaCp": 114,
+      "ZemaCr": 8,
+      "ZemaCt": 35,
+      "Zm00001d": 5790,
+      "zma-MIR": 154
+    },
+    "representative_mapping_classes": {
+      "absent_from_forward_file": 968,
+      "blank_target": 5116,
+      "many_v4_to_one_v5": 2064,
+      "multiple_v5_with_shared_target": 1776,
+      "one_v4_to_multiple_v5": 2251,
+      "reciprocal_1_to_1": 27149
+    },
+    "reviewed_name_holds_all_species": 19,
+    "v4_Zm00001d": 44146,
+    "v5_gene_ids_in_current_catalogue": 0
+  },
+  "crosswalk": {
+    "distinct_edges": 38564,
+    "forward_rows": 38356,
+    "reverse_rows": 37637,
+    "v5_with_any_v4": 34737,
+    "v5_without_listed_v4": 9566
+  },
+  "curated_aliases_maize": {
+    "absent_from_forward_file": 2,
+    "blank_target": 2,
+    "many_v4_to_one_v5": 6,
+    "multiple_v5_with_shared_target": 2,
+    "one_v4_to_multiple_v5": 8,
+    "reciprocal_1_to_1": 86
+  },
+  "external_inputs": {
+    "B73v3_to_B73v5.tsv": {
+      "sha256": "2fda51a441e5cf6bf97b124ec37121bf397d48f566847330023640b0d5a9ca08",
+      "url": "https://download.maizegdb.org/Pan-genes/B73_gene_xref/B73v3_to_B73v5.tsv"
+    },
+    "B73v4_to_B73v5.tsv": {
+      "sha256": "7bd5ed2692235b1eec100022c35fdab17075db58515393c6d32ee53824924cee",
+      "url": "https://download.maizegdb.org/Pan-genes/B73_gene_xref/B73v4_to_B73v5.tsv"
+    },
+    "B73v5_to_B73v4.tsv": {
+      "sha256": "53fba09a655cb25c4c686c10b3c84eb6c8b481f40149cb0d8e07e931fcd406a4",
+      "url": "https://download.maizegdb.org/Pan-genes/B73_gene_xref/B73v5_to_B73v4.tsv"
+    },
+    "maizemine-aliases.tsv": {
+      "sha256": "60436010f145dfeac2724c7122f7cf25dc24d18c89e4fe946000e84b66e51f63",
+      "url": "https://maizemine.rnet.missouri.edu/maizemine/service/query/results?query=%3Cquery+model%3D%22genomic%22+view%3D%22Gene.primaryIdentifier+Gene.aliases.identifier+Gene.aliases.source%22+sortOrder%3D%22Gene.primaryIdentifier+asc+Gene.aliases.identifier+asc%22%3E%3Cconstraint+path%3D%22Gene.aliases.source%22+op%3D%22%3D%22+value%3D%22AGPv4_Zm00001d.2%22+code%3D%22A%22+%2F%3E%3C%2Fquery%3E&format=tab"
+    },
+    "v4GO.gz": {
+      "sha256": "77520c9bdfa7cf324a54ff4fab228f6f676e72cfb0a692aa5edc99011a2106ce",
+      "url": "https://download.maizegdb.org/Zm-B73-REFERENCE-GRAMENE-4.0/Zm-B73-REFERNECE-GRAMENE-4.0-GMs-GOTerms.csv.gz"
+    },
+    "v4genes.fai": {
+      "sha256": "d30ff5671bda2afcf2ed2f37a0b513be33f52b7d1a7788909aba1e00789998fd",
+      "url": "https://download.maizegdb.org/Zm-B73-REFERENCE-GRAMENE-4.0/Zm-B73-REFERENCE-GRAMENE-4.0.fa.gz.fai"
+    },
+    "v4gff.gz": {
+      "sha256": "58d673ec50a9ba21c5aea155d11684fd25a6d0793b7dceb0fa243342d0878330",
+      "url": "https://download.maizegdb.org/Zm-B73-REFERENCE-GRAMENE-4.0/Zm-B73-REFERENCE-GRAMENE-4.0_Zm00001d.2.gff3.gz"
+    },
+    "v5GO.gz": {
+      "sha256": "8cb667c5113ede927655b2f24dd7c92e4ec031007b698191ae562b1aaee2fad9",
+      "url": "https://download.maizegdb.org/Zm-B73-REFERENCE-NAM-5.0/Zm-B73-REFERENCE-NAM-5.0-GMs-GOTerms.csv.gz"
+    },
+    "v5canonical.gz": {
+      "sha256": "7176d5f07b1b5f11733e27c9024e4e02826233bf8fe9306e1a5658fc985a915d",
+      "url": "https://download.maizegdb.org/Zm-B73-REFERENCE-NAM-5.0/Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1.canonical_transcripts.gz"
+    },
+    "v5genes.fai": {
+      "sha256": "42c539bc998bfa6d69d822257140b36dbb67db62885d20684677c67dd55d2b74",
+      "url": "https://download.maizegdb.org/Zm-B73-REFERENCE-NAM-5.0/Zm-B73-REFERENCE-NAM-5.0.fa.gz.fai"
+    },
+    "v5gff.gz": {
+      "sha256": "6f45edc72695ff8215e54ac559eafce8f8088987fd19f91ecec44970fbc16f8a",
+      "url": "https://download.maizegdb.org/Zm-B73-REFERENCE-NAM-5.0/Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1.gff3.gz"
+    },
+    "v5loci.gz": {
+      "sha256": "da37e3abadd6725c6f1a940207639dd54ae9324098558dfa60f3cf1ed01845ff",
+      "url": "https://download.maizegdb.org/Zm-B73-REFERENCE-NAM-5.0/Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1.genemodel_locus.txt.gz"
+    },
+    "v5ncgff.gz": {
+      "sha256": "b170c3f0f174849121c18c53ee7bb64588aa53dbcbc800104c7da86b6fa26c94",
+      "url": "https://download.maizegdb.org/Zm-B73-REFERENCE-NAM-5.0/Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1.nc.gff3.gz"
+    },
+    "v5protein.gz": {
+      "sha256": "0fc902a74b79af6c7f6d110b9843cf636a30392537852aad6ac31ce3457e82f2",
+      "url": "https://download.maizegdb.org/Zm-B73-REFERENCE-NAM-5.0/Zm-B73-REFERENCE-NAM-5.0_Zm00001eb.1.protein.fa.gz"
+    }
+  },
+  "locus_table_sha256": "cf7b3b6db21954c62158bbc65568d1d469a9d94a4e5b7e3a5fd5ac7e1af7e881",
+  "maize_input_sha256": "f0ca41203f49d896b8f696a811feba535786dce05a6752e4f5c578a140a66997",
+  "maizemine_comparison": {
+    "both_reciprocal_different_target": 55,
+    "both_reciprocal_same_target": 26308,
+    "distinct_alias_edges": 32927,
+    "edges_in_both_sources": 32647,
+    "maizemine_edges_only": 280,
+    "maizemine_reciprocal_1_to_1_wimp_genes": 29533,
+    "pan_genes_edges_only": 5917,
+    "wimp_loci_with_only_maizemine_candidates": 94
+  },
+  "manifest_sha256": "bd844309bc0473449cea080b59b7f905da0f9315fe9bddd84b63451037caa7ea",
+  "protein_comparison": {
+    "both_sources_agree_and_exact_to_any": 14622,
+    "comparable_reciprocal_representatives": 27149,
+    "exact_to_any": 14847,
+    "exact_to_canonical": 13778,
+    "exact_to_first_longest": 13533,
+    "no_target_with_exact_protein_at_multiple_v5_loci": 9,
+    "no_target_with_exact_protein_at_one_v5_locus": 28,
+    "reciprocal_without_v5_protein": 0,
+    "representatives_without_a_crosswalk_target": 6084,
+    "v5_isoforms": 72539,
+    "v5_protein_loci": 39756
+  },
+  "public_distinct_observation_gene_links": 329082,
+  "public_maize_observations_by_dataset": {
+    "bez": {
+      "all_current_maize_links_reciprocal": 27149,
+      "all_current_maize_links_reciprocal_in_both_sources": 26308,
+      "linked_but_no_v5_candidate": 13190,
+      "some_v5_candidate_needs_review": 6091,
+      "total": 46430
+    },
+    "borba_10h": {
+      "all_current_maize_links_reciprocal": 25558,
+      "all_current_maize_links_reciprocal_in_both_sources": 24896,
+      "linked_but_no_v5_candidate": 2394,
+      "multiple_current_maize_loci": 2333,
+      "no_current_maize_link": 6843,
+      "some_v5_candidate_needs_review": 4500,
+      "total": 39295,
+      "unlinked_with_direct_v3_candidate": 1298
+    },
+    "chote_ribo": {
+      "all_current_maize_links_reciprocal": 27149,
+      "all_current_maize_links_reciprocal_in_both_sources": 26308,
+      "linked_but_no_v5_candidate": 6084,
+      "some_v5_candidate_needs_review": 6091,
+      "total": 39324
+    },
+    "chote_rna": {
+      "all_current_maize_links_reciprocal": 27149,
+      "all_current_maize_links_reciprocal_in_both_sources": 26308,
+      "linked_but_no_v5_candidate": 6084,
+      "some_v5_candidate_needs_review": 6091,
+      "total": 39324
+    },
+    "denton": {
+      "all_current_maize_links_reciprocal": 25559,
+      "all_current_maize_links_reciprocal_in_both_sources": 24896,
+      "linked_but_no_v5_candidate": 2396,
+      "multiple_current_maize_loci": 2334,
+      "no_current_maize_link": 7020,
+      "some_v5_candidate_needs_review": 4500,
+      "total": 39475,
+      "unlinked_with_direct_v3_candidate": 1299
+    },
+    "friso": {
+      "all_current_maize_links_reciprocal": 694,
+      "all_current_maize_links_reciprocal_in_both_sources": 682,
+      "linked_but_no_v5_candidate": 11,
+      "multiple_current_maize_loci": 136,
+      "no_current_maize_link": 107,
+      "some_v5_candidate_needs_review": 111,
+      "total": 923
+    },
+    "majeran08": {
+      "all_current_maize_links_reciprocal": 25,
+      "all_current_maize_links_reciprocal_in_both_sources": 25,
+      "linked_but_no_v5_candidate": 3,
+      "multiple_current_maize_loci": 17,
+      "no_current_maize_link": 556,
+      "some_v5_candidate_needs_review": 6,
+      "total": 590
+    },
+    "tausta_p9cm": {
+      "all_current_maize_links_reciprocal": 25559,
+      "all_current_maize_links_reciprocal_in_both_sources": 24896,
+      "linked_but_no_v5_candidate": 2395,
+      "multiple_current_maize_loci": 2334,
+      "no_current_maize_link": 7021,
+      "some_v5_candidate_needs_review": 4500,
+      "total": 39475,
+      "unlinked_with_direct_v3_candidate": 1299
+    }
+  },
+  "public_rows_all_species": 344746,
+  "release": "2026-12-02-expression-deed24c3046dd8c8",
+  "run_id": "deed24c3046dd8c8",
+  "scientific_files": 58,
+  "structural_changes_on_reciprocal_pairs": {
+    "different_genomic_span_length": 26255,
+    "different_number_of_mRNAs": 14727,
+    "different_numbered_chromosome": 66,
+    "one_or_both_on_scaffold": 198,
+    "same_numbered_chromosome": 26885
+  },
+  "symbol_fields_on_reciprocal_pairs": {
+    "at_least_one_exact_shared_label": 16149,
+    "both_named_no_exact_shared_label": 10,
+    "neither_named": 10868,
+    "only_v4_named": 44,
+    "only_v5_named": 78
+  },
+  "translation_feature_classes": {
+    "absent_from_forward_file": 2,
+    "blank_target": 88,
+    "many_v4_to_one_v5": 273,
+    "multiple_v5_with_shared_target": 330,
+    "one_v4_to_multiple_v5": 499,
+    "reciprocal_1_to_1": 8284
+  },
+  "v4_GFF": {
+    "Zm_model_mRNAs": 131318,
+    "feature_rows": {
+      "CDS": 924772,
+      "chromosome": 12,
+      "contig": 255,
+      "exon": 1209198,
+      "five_prime_UTR": 249799,
+      "gene": 39498,
+      "lincRNA": 2532,
+      "lincRNA_gene": 2532,
+      "mRNA": 131496,
+      "miRNA": 154,
+      "miRNA_gene": 154,
+      "tRNA_gene": 2290,
+      "three_prime_UTR": 254098,
+      "transcript": 2290
+    },
+    "gene_classes": {
+      "Zm_model/lincRNA": 2532,
+      "Zm_model/protein_coding": 39324,
+      "Zm_model/tRNA": 2290,
+      "other_ID/miRNA": 154,
+      "other_ID/protein_coding": 174
+    }
+  },
+  "v4_annotation_fields": {
+    "GO": 62,
+    "gene_products": 8175,
+    "locus_name": 9855,
+    "locus_symbol": 19696,
+    "models": 44146
+  },
+  "v4_fasta": {
+    "all_bp": 2134513494,
+    "all_records": 266,
+    "chromosomes_1_to_10_bp": 2106338117
+  },
+  "v5_GFF": {
+    "Zm_model_mRNAs": 72539,
+    "feature_rows": {
+      "CDS": 403367,
+      "chromosome": 10,
+      "exon": 452083,
+      "five_prime_UTR": 93789,
+      "gene": 39756,
+      "mRNA": 72539,
+      "scaffold": 180,
+      "three_prime_UTR": 82079
+    },
+    "gene_classes": {
+      "Zm_model/protein_coding": 39756
+    }
+  },
+  "v5_annotation_fields": {
+    "GO": 30337,
+    "gene_products": 8221,
+    "locus_name": 9983,
+    "locus_symbol": 19979,
+    "models": 44303
+  },
+  "v5_fasta": {
+    "all_bp": 2182075994,
+    "all_records": 685,
+    "chromosomes_1_to_10_bp": 2131846805
+  },
+  "v5_locus_association_file": {
+    "distinct_labels": 19102,
+    "distinct_models": 19442,
+    "distinct_pairs": 19684,
+    "labels_shared_by_multiple_models": 503
+  },
+  "v5_noncoding_GFF": {
+    "Zm_model_mRNAs": 0,
+    "feature_rows": {
+      "chromosome": 10,
+      "exon": 8729,
+      "gene": 4547,
+      "noncoding_transcript": 4802,
+      "scaffold": 63
+    },
+    "gene_classes": {
+      "Zm_model/non_coding": 4547
+    }
+  }
+}

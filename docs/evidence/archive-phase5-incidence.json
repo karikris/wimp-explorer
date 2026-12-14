@@ -1,0 +1,2700 @@
+{
+  "schema_version": 1,
+  "purpose": "Step 1 read-only incidence audit of Tausta Section 14, Borba/Denton/Friso, AF/AY/EF link methods, and manifest policy fields across retained releases.",
+  "crosswalk_inputs_verified": true,
+  "crosswalk_inputs": {
+    "B73v3_to_B73v4.tsv_sha256": "c23305f0860e25f63c60bb4417507d6c9000f8a97c81fc0d3ca14d44607869ca",
+    "B73v4_to_B73v3.tsv_sha256": "348b4af20de19f97bb19e3d0291873a16112b742bee1530caa35ec0abc7b4d1e",
+    "total_af_ay_ef_keys": 19,
+    "unique_1to1_keys": 13,
+    "ambiguous_multi_keys": 6
+  },
+  "release_count": 11,
+  "releases": [
+    {
+      "release_id": "2026-10-30-v1",
+      "directory_name": "2026-10-30-v1",
+      "location_group": "workspace_releases",
+      "manifest_sha256": "afaafae4cbe35a4c4f34143bca9ae34d971d8926ff1d016d12855a7239953ac3",
+      "has_annotations_sqlite": false,
+      "has_plot_labels_pack": false,
+      "manifest_contract": {
+        "parent_release": null,
+        "parent_manifest_sha256": null,
+        "staging": false,
+        "annotation_index": null,
+        "evidence_policy": null,
+        "selection_revision": null,
+        "tausta_section14_unresolved": null,
+        "science_policy_id": null,
+        "science_policy_sha256": null,
+        "effect_orientation": null,
+        "dataset_count": 19,
+        "observation_count": 469995,
+        "public_datasets_count": null,
+        "default_datasets": null,
+        "datasets_parquet_default_selected": null,
+        "default_datasets_matches_parquet": null,
+        "retired_datasets": null,
+        "all_datasets_parquet_count": 19,
+        "software_versions": {
+          "wimp": "0.1.0",
+          "pandas": "2.3.3",
+          "pyarrow": "26.0.0",
+          "duckdb": "2.0.0",
+          "openpyxl": "3.1.5"
+        }
+      },
+      "links_method_counts": {
+        "curated_indirect": 89,
+        "direct_or_crosswalk": 436281
+      },
+      "tausta_section14": {
+        "partition_present": false,
+        "candidate_rows": 0,
+        "linked_candidate_rows": 0,
+        "states": {}
+      },
+      "borba_states": {
+        "borba_10h": {
+          "origin=means|flipped=False|sig=not_significant": 27120,
+          "origin=study_model|flipped=False|sig=significant": 12175
+        },
+        "borba_6h": {
+          "origin=means|flipped=False|sig=not_significant": 26723,
+          "origin=study_model|flipped=False|sig=significant": 12572
+        }
+      },
+      "denton_significance": {
+        "not_significant": 36801,
+        "significant": 2674
+      },
+      "friso_numeric": {
+        "observations": {
+          "dot_zero": 131,
+          "other": 792
+        },
+        "aliases": {
+          "bare_dot_zero_source_feature": 243,
+          "friso_dot_zero_namespaced": 243
+        }
+      },
+      "af_ay_ef_incidence": {
+        "totals": {
+          "all_datasets": {
+            "crosswalk_ambiguous_multi": 44,
+            "crosswalk_exact_1to1": 94,
+            "crosswalk_exact_unlinked": 94,
+            "crosswalk_unmapped": 78,
+            "total": 216,
+            "unlinked": 216
+          },
+          "public_datasets": {},
+          "materialize_six_datasets": {
+            "crosswalk_ambiguous_multi": 30,
+            "crosswalk_exact_1to1": 65,
+            "crosswalk_exact_unlinked": 65,
+            "crosswalk_unmapped": 55,
+            "total": 150,
+            "unlinked": 150
+          },
+          "other_datasets": {
+            "crosswalk_ambiguous_multi": 14,
+            "crosswalk_exact_1to1": 29,
+            "crosswalk_exact_unlinked": 29,
+            "crosswalk_unmapped": 23,
+            "total": 66,
+            "unlinked": 66
+          }
+        },
+        "unique_accessions": {
+          "all_datasets": 30,
+          "public_datasets": 0,
+          "materialize_six_datasets": 30,
+          "other_datasets": 30,
+          "crosswalk_exact_unique_accessions_in_public": 0,
+          "crosswalk_exact_unique_accessions_in_six": 13,
+          "crosswalk_exact_unique_accessions_in_other": 13
+        },
+        "by_dataset": {
+          "borba_10h": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "borba_6h": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_d": {
+            "in_materialize_six": false,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_j": {
+            "in_materialize_six": false,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 2,
+              "crosswalk_exact_1to1": 3,
+              "crosswalk_exact_unlinked": 3,
+              "crosswalk_unmapped": 1,
+              "total": 6,
+              "unlinked": 6
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "denton": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "li": {
+            "in_materialize_six": false,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_m1cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_p4cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          }
+        }
+      }
+    },
+    {
+      "release_id": "2026-10-30-v2",
+      "directory_name": "2026-10-30-v2",
+      "location_group": "workspace_releases",
+      "manifest_sha256": "cfc1ea4733b77d7c79a017d701dbb8555433f7f153d8d44c5a81df40c3964cde",
+      "has_annotations_sqlite": false,
+      "has_plot_labels_pack": false,
+      "manifest_contract": {
+        "parent_release": null,
+        "parent_manifest_sha256": null,
+        "staging": false,
+        "annotation_index": null,
+        "evidence_policy": null,
+        "selection_revision": null,
+        "tausta_section14_unresolved": null,
+        "science_policy_id": null,
+        "science_policy_sha256": null,
+        "effect_orientation": null,
+        "dataset_count": 19,
+        "observation_count": 469995,
+        "public_datasets_count": null,
+        "default_datasets": null,
+        "datasets_parquet_default_selected": null,
+        "default_datasets_matches_parquet": null,
+        "retired_datasets": null,
+        "all_datasets_parquet_count": 19,
+        "software_versions": {
+          "wimp": "0.1.0",
+          "pandas": "2.3.3",
+          "pyarrow": "26.0.0",
+          "duckdb": "2.0.0",
+          "openpyxl": "3.1.5"
+        }
+      },
+      "links_method_counts": {
+        "curated_indirect": 89,
+        "curated_plastid_reference": 3,
+        "direct_or_crosswalk": 436281
+      },
+      "tausta_section14": {
+        "partition_present": false,
+        "candidate_rows": 0,
+        "linked_candidate_rows": 0,
+        "states": {}
+      },
+      "borba_states": {
+        "borba_10h": {
+          "origin=means|flipped=False|sig=not_significant": 27120,
+          "origin=study_model|flipped=False|sig=significant": 12175
+        },
+        "borba_6h": {
+          "origin=means|flipped=False|sig=not_significant": 26723,
+          "origin=study_model|flipped=False|sig=significant": 12572
+        }
+      },
+      "denton_significance": {
+        "not_significant": 36801,
+        "significant": 2674
+      },
+      "friso_numeric": {
+        "observations": {
+          "dot_zero": 131,
+          "other": 792
+        },
+        "aliases": {
+          "bare_dot_zero_source_feature": 244,
+          "friso_dot_zero_namespaced": 244
+        }
+      },
+      "af_ay_ef_incidence": {
+        "totals": {
+          "all_datasets": {
+            "crosswalk_ambiguous_multi": 44,
+            "crosswalk_exact_1to1": 94,
+            "crosswalk_exact_unlinked": 94,
+            "crosswalk_unmapped": 78,
+            "total": 216,
+            "unlinked": 216
+          },
+          "public_datasets": {},
+          "materialize_six_datasets": {
+            "crosswalk_ambiguous_multi": 30,
+            "crosswalk_exact_1to1": 65,
+            "crosswalk_exact_unlinked": 65,
+            "crosswalk_unmapped": 55,
+            "total": 150,
+            "unlinked": 150
+          },
+          "other_datasets": {
+            "crosswalk_ambiguous_multi": 14,
+            "crosswalk_exact_1to1": 29,
+            "crosswalk_exact_unlinked": 29,
+            "crosswalk_unmapped": 23,
+            "total": 66,
+            "unlinked": 66
+          }
+        },
+        "unique_accessions": {
+          "all_datasets": 30,
+          "public_datasets": 0,
+          "materialize_six_datasets": 30,
+          "other_datasets": 30,
+          "crosswalk_exact_unique_accessions_in_public": 0,
+          "crosswalk_exact_unique_accessions_in_six": 13,
+          "crosswalk_exact_unique_accessions_in_other": 13
+        },
+        "by_dataset": {
+          "borba_10h": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "borba_6h": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_d": {
+            "in_materialize_six": false,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_j": {
+            "in_materialize_six": false,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 2,
+              "crosswalk_exact_1to1": 3,
+              "crosswalk_exact_unlinked": 3,
+              "crosswalk_unmapped": 1,
+              "total": 6,
+              "unlinked": 6
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "denton": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "li": {
+            "in_materialize_six": false,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_m1cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_p4cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          }
+        }
+      }
+    },
+    {
+      "release_id": "2026-11-01-nix-cl-v3",
+      "directory_name": "2026-11-01-nix-cl-v3",
+      "location_group": "workspace_releases",
+      "manifest_sha256": "c682fb37a6e32c4fd960331e866f45f9ab14607b5612f319dce3a0c531023c59",
+      "has_annotations_sqlite": false,
+      "has_plot_labels_pack": false,
+      "manifest_contract": {
+        "parent_release": "2026-10-30-v2",
+        "parent_manifest_sha256": "cfc1ea4733b77d7c79a017d701dbb8555433f7f153d8d44c5a81df40c3964cde",
+        "staging": false,
+        "annotation_index": null,
+        "evidence_policy": null,
+        "selection_revision": null,
+        "tausta_section14_unresolved": null,
+        "science_policy_id": null,
+        "science_policy_sha256": null,
+        "effect_orientation": null,
+        "dataset_count": 20,
+        "observation_count": 473322,
+        "public_datasets_count": null,
+        "default_datasets": null,
+        "datasets_parquet_default_selected": null,
+        "default_datasets_matches_parquet": null,
+        "retired_datasets": null,
+        "all_datasets_parquet_count": 20,
+        "software_versions": {
+          "wimp": "0.1.0",
+          "pandas": "2.3.3",
+          "pyarrow": "26.0.0",
+          "duckdb": "2.0.0",
+          "openpyxl": "3.1.5"
+        }
+      },
+      "links_method_counts": {
+        "curated_indirect": 89,
+        "curated_plastid_reference": 3,
+        "direct_or_crosswalk": 436281,
+        "exact_source_locus": 3282,
+        "versioned_chloroplast_reference": 50
+      },
+      "tausta_section14": {
+        "partition_present": false,
+        "candidate_rows": 0,
+        "linked_candidate_rows": 0,
+        "states": {}
+      },
+      "borba_states": {
+        "borba_10h": {
+          "origin=means|flipped=False|sig=not_significant": 27120,
+          "origin=study_model|flipped=False|sig=significant": 12175
+        },
+        "borba_6h": {
+          "origin=means|flipped=False|sig=not_significant": 26723,
+          "origin=study_model|flipped=False|sig=significant": 12572
+        }
+      },
+      "denton_significance": {
+        "not_significant": 36801,
+        "significant": 2674
+      },
+      "friso_numeric": {
+        "observations": {
+          "dot_zero": 131,
+          "other": 792
+        },
+        "aliases": {
+          "bare_dot_zero_source_feature": 244,
+          "friso_dot_zero_namespaced": 244
+        }
+      },
+      "af_ay_ef_incidence": {
+        "totals": {
+          "all_datasets": {
+            "crosswalk_ambiguous_multi": 44,
+            "crosswalk_exact_1to1": 94,
+            "crosswalk_exact_unlinked": 94,
+            "crosswalk_unmapped": 78,
+            "total": 216,
+            "unlinked": 216
+          },
+          "public_datasets": {},
+          "materialize_six_datasets": {
+            "crosswalk_ambiguous_multi": 30,
+            "crosswalk_exact_1to1": 65,
+            "crosswalk_exact_unlinked": 65,
+            "crosswalk_unmapped": 55,
+            "total": 150,
+            "unlinked": 150
+          },
+          "other_datasets": {
+            "crosswalk_ambiguous_multi": 14,
+            "crosswalk_exact_1to1": 29,
+            "crosswalk_exact_unlinked": 29,
+            "crosswalk_unmapped": 23,
+            "total": 66,
+            "unlinked": 66
+          }
+        },
+        "unique_accessions": {
+          "all_datasets": 30,
+          "public_datasets": 0,
+          "materialize_six_datasets": 30,
+          "other_datasets": 30,
+          "crosswalk_exact_unique_accessions_in_public": 0,
+          "crosswalk_exact_unique_accessions_in_six": 13,
+          "crosswalk_exact_unique_accessions_in_other": 13
+        },
+        "by_dataset": {
+          "borba_10h": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "borba_6h": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_d": {
+            "in_materialize_six": false,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_j": {
+            "in_materialize_six": false,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 2,
+              "crosswalk_exact_1to1": 3,
+              "crosswalk_exact_unlinked": 3,
+              "crosswalk_unmapped": 1,
+              "total": 6,
+              "unlinked": 6
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "denton": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "li": {
+            "in_materialize_six": false,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_m1cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_p4cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          }
+        }
+      }
+    },
+    {
+      "release_id": "2026-11-01-production-views-v1",
+      "directory_name": "2026-11-01-production-views-v1",
+      "location_group": "workspace_releases",
+      "manifest_sha256": "95bcf1204abf91ffccbc9f62203df66ed93f15e961781f0bb9ed4da6c7b24b65",
+      "has_annotations_sqlite": false,
+      "has_plot_labels_pack": false,
+      "manifest_contract": {
+        "parent_release": "2026-11-01-nix-cl-v3",
+        "parent_manifest_sha256": "c682fb37a6e32c4fd960331e866f45f9ab14607b5612f319dce3a0c531023c59",
+        "staging": false,
+        "annotation_index": null,
+        "evidence_policy": null,
+        "selection_revision": null,
+        "tausta_section14_unresolved": null,
+        "science_policy_id": null,
+        "science_policy_sha256": null,
+        "effect_orientation": null,
+        "dataset_count": 20,
+        "observation_count": 473322,
+        "public_datasets_count": null,
+        "default_datasets": null,
+        "datasets_parquet_default_selected": null,
+        "default_datasets_matches_parquet": null,
+        "retired_datasets": null,
+        "all_datasets_parquet_count": 20,
+        "software_versions": {
+          "wimp": "0.1.0",
+          "pandas": "2.3.3",
+          "pyarrow": "26.0.0",
+          "duckdb": "2.0.0",
+          "openpyxl": "3.1.5"
+        }
+      },
+      "links_method_counts": {
+        "curated_indirect": 89,
+        "curated_plastid_reference": 3,
+        "direct_or_crosswalk": 436281,
+        "exact_source_locus": 3282,
+        "versioned_chloroplast_reference": 50
+      },
+      "tausta_section14": {
+        "partition_present": false,
+        "candidate_rows": 0,
+        "linked_candidate_rows": 0,
+        "states": {}
+      },
+      "borba_states": {
+        "borba_10h": {
+          "origin=means|flipped=False|sig=not_significant": 27120,
+          "origin=study_model|flipped=False|sig=significant": 12175
+        },
+        "borba_6h": {
+          "origin=means|flipped=False|sig=not_significant": 26723,
+          "origin=study_model|flipped=False|sig=significant": 12572
+        }
+      },
+      "denton_significance": {
+        "not_significant": 36801,
+        "significant": 2674
+      },
+      "friso_numeric": {
+        "observations": {
+          "dot_zero": 131,
+          "other": 792
+        },
+        "aliases": {
+          "bare_dot_zero_source_feature": 244,
+          "friso_dot_zero_namespaced": 244
+        }
+      },
+      "af_ay_ef_incidence": {
+        "totals": {
+          "all_datasets": {
+            "crosswalk_ambiguous_multi": 44,
+            "crosswalk_exact_1to1": 94,
+            "crosswalk_exact_unlinked": 94,
+            "crosswalk_unmapped": 78,
+            "total": 216,
+            "unlinked": 216
+          },
+          "public_datasets": {},
+          "materialize_six_datasets": {
+            "crosswalk_ambiguous_multi": 30,
+            "crosswalk_exact_1to1": 65,
+            "crosswalk_exact_unlinked": 65,
+            "crosswalk_unmapped": 55,
+            "total": 150,
+            "unlinked": 150
+          },
+          "other_datasets": {
+            "crosswalk_ambiguous_multi": 14,
+            "crosswalk_exact_1to1": 29,
+            "crosswalk_exact_unlinked": 29,
+            "crosswalk_unmapped": 23,
+            "total": 66,
+            "unlinked": 66
+          }
+        },
+        "unique_accessions": {
+          "all_datasets": 30,
+          "public_datasets": 0,
+          "materialize_six_datasets": 30,
+          "other_datasets": 30,
+          "crosswalk_exact_unique_accessions_in_public": 0,
+          "crosswalk_exact_unique_accessions_in_six": 13,
+          "crosswalk_exact_unique_accessions_in_other": 13
+        },
+        "by_dataset": {
+          "borba_10h": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "borba_6h": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_d": {
+            "in_materialize_six": false,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_j": {
+            "in_materialize_six": false,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 2,
+              "crosswalk_exact_1to1": 3,
+              "crosswalk_exact_unlinked": 3,
+              "crosswalk_unmapped": 1,
+              "total": 6,
+              "unlinked": 6
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "denton": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "li": {
+            "in_materialize_six": false,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_m1cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_p4cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": null,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          }
+        }
+      }
+    },
+    {
+      "release_id": "2026-11-23-bezrutczyk-reanalysis-v1",
+      "directory_name": "2026-11-23-bezrutczyk-reanalysis-v1",
+      "location_group": "workspace_releases",
+      "manifest_sha256": "49103abc497880d3f0c0e3206fd5145505308f2f0c50b92111fca8c32e6e360e",
+      "has_annotations_sqlite": false,
+      "has_plot_labels_pack": false,
+      "manifest_contract": {
+        "parent_release": "2026-11-10-nix-ribaq-v2",
+        "parent_manifest_sha256": "5f9925ac6a1ff0243be4e7c580a52f78f8274bf640e29c17a657a6cc95eae648",
+        "staging": false,
+        "annotation_index": null,
+        "evidence_policy": null,
+        "selection_revision": null,
+        "tausta_section14_unresolved": null,
+        "science_policy_id": null,
+        "science_policy_sha256": null,
+        "effect_orientation": null,
+        "dataset_count": 22,
+        "observation_count": 520521,
+        "public_datasets_count": null,
+        "default_datasets": null,
+        "datasets_parquet_default_selected": [
+          "nix2026_ribaq_ml"
+        ],
+        "default_datasets_matches_parquet": null,
+        "retired_datasets": [
+          "chang_d",
+          "chang_j",
+          "nix2026_cl"
+        ],
+        "all_datasets_parquet_count": 22,
+        "software_versions": {
+          "wimp": "0.1.0",
+          "pandas": "2.3.3",
+          "pyarrow": "26.0.0",
+          "duckdb": "2.0.0",
+          "openpyxl": "3.1.5"
+        }
+      },
+      "links_method_counts": {
+        "curated_indirect": 89,
+        "curated_plastid_reference": 3,
+        "direct_or_crosswalk": 430534,
+        "exact_source_locus": 49712,
+        "exact_workbook_reference": 6648,
+        "versioned_chloroplast_reference": 50
+      },
+      "tausta_section14": {
+        "partition_present": false,
+        "candidate_rows": 0,
+        "linked_candidate_rows": 0,
+        "states": {}
+      },
+      "borba_states": {
+        "borba_10h": {
+          "origin=means|flipped=False|sig=not_significant": 27120,
+          "origin=study_model|flipped=False|sig=significant": 12175
+        },
+        "borba_6h": {
+          "origin=means|flipped=False|sig=not_significant": 26723,
+          "origin=study_model|flipped=False|sig=significant": 12572
+        }
+      },
+      "denton_significance": {
+        "not_significant": 36801,
+        "significant": 2674
+      },
+      "friso_numeric": {
+        "observations": {
+          "dot_zero": 131,
+          "other": 792
+        },
+        "aliases": {
+          "bare_dot_zero_source_feature": 244,
+          "friso_dot_zero_namespaced": 244
+        }
+      },
+      "af_ay_ef_incidence": {
+        "totals": {
+          "all_datasets": {
+            "crosswalk_ambiguous_multi": 44,
+            "crosswalk_exact_1to1": 94,
+            "crosswalk_exact_unlinked": 94,
+            "crosswalk_unmapped": 78,
+            "total": 216,
+            "unlinked": 216
+          },
+          "public_datasets": {},
+          "materialize_six_datasets": {
+            "crosswalk_ambiguous_multi": 30,
+            "crosswalk_exact_1to1": 65,
+            "crosswalk_exact_unlinked": 65,
+            "crosswalk_unmapped": 55,
+            "total": 150,
+            "unlinked": 150
+          },
+          "other_datasets": {
+            "crosswalk_ambiguous_multi": 14,
+            "crosswalk_exact_1to1": 29,
+            "crosswalk_exact_unlinked": 29,
+            "crosswalk_unmapped": 23,
+            "total": 66,
+            "unlinked": 66
+          }
+        },
+        "unique_accessions": {
+          "all_datasets": 30,
+          "public_datasets": 0,
+          "materialize_six_datasets": 30,
+          "other_datasets": 30,
+          "crosswalk_exact_unique_accessions_in_public": 0,
+          "crosswalk_exact_unique_accessions_in_six": 13,
+          "crosswalk_exact_unique_accessions_in_other": 13
+        },
+        "by_dataset": {
+          "borba_10h": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "borba_6h": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_d": {
+            "in_materialize_six": false,
+            "public_in_manifest": null,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_j": {
+            "in_materialize_six": false,
+            "public_in_manifest": null,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 2,
+              "crosswalk_exact_1to1": 3,
+              "crosswalk_exact_unlinked": 3,
+              "crosswalk_unmapped": 1,
+              "total": 6,
+              "unlinked": 6
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "denton": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "li": {
+            "in_materialize_six": false,
+            "public_in_manifest": null,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_m1cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_p4cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          }
+        }
+      }
+    },
+    {
+      "release_id": "2026-11-30-ten-plant-deed24c3046dd8c8",
+      "directory_name": "2026-11-30-ten-plant-deed24c3046dd8c8",
+      "location_group": "archive_homology_candidate",
+      "manifest_sha256": "6f3fe5c5abcd164e8749cb01b66edf3c57033f26c90a618dcb1cfc5ac472aa98",
+      "has_annotations_sqlite": false,
+      "has_plot_labels_pack": false,
+      "manifest_contract": {
+        "parent_release": "2026-11-23-bezrutczyk-reanalysis-v1",
+        "parent_manifest_sha256": "49103abc497880d3f0c0e3206fd5145505308f2f0c50b92111fca8c32e6e360e",
+        "staging": false,
+        "annotation_index": null,
+        "evidence_policy": null,
+        "selection_revision": null,
+        "tausta_section14_unresolved": null,
+        "science_policy_id": null,
+        "science_policy_sha256": null,
+        "effect_orientation": null,
+        "dataset_count": 22,
+        "observation_count": 520521,
+        "public_datasets_count": null,
+        "default_datasets": null,
+        "datasets_parquet_default_selected": [
+          "nix2026_ribaq_ml"
+        ],
+        "default_datasets_matches_parquet": null,
+        "retired_datasets": [
+          "chang_d",
+          "chang_j",
+          "nix2026_cl"
+        ],
+        "all_datasets_parquet_count": 22,
+        "software_versions": {
+          "wimp": "0.1.0",
+          "pandas": "2.3.3",
+          "pyarrow": "26.0.0",
+          "duckdb": "2.0.0",
+          "openpyxl": "3.1.5"
+        }
+      },
+      "links_method_counts": {
+        "curated_indirect": 89,
+        "curated_plastid_reference": 3,
+        "direct_or_crosswalk": 430534,
+        "exact_source_locus": 49712,
+        "exact_workbook_reference": 6648,
+        "versioned_chloroplast_reference": 50
+      },
+      "tausta_section14": {
+        "partition_present": false,
+        "candidate_rows": 0,
+        "linked_candidate_rows": 0,
+        "states": {}
+      },
+      "borba_states": {
+        "borba_10h": {
+          "origin=means|flipped=False|sig=not_significant": 27120,
+          "origin=study_model|flipped=False|sig=significant": 12175
+        },
+        "borba_6h": {
+          "origin=means|flipped=False|sig=not_significant": 26723,
+          "origin=study_model|flipped=False|sig=significant": 12572
+        }
+      },
+      "denton_significance": {
+        "not_significant": 36801,
+        "significant": 2674
+      },
+      "friso_numeric": {
+        "observations": {
+          "dot_zero": 131,
+          "other": 792
+        },
+        "aliases": {
+          "bare_dot_zero_source_feature": 244,
+          "friso_dot_zero_namespaced": 244
+        }
+      },
+      "af_ay_ef_incidence": {
+        "totals": {
+          "all_datasets": {
+            "crosswalk_ambiguous_multi": 44,
+            "crosswalk_exact_1to1": 94,
+            "crosswalk_exact_unlinked": 94,
+            "crosswalk_unmapped": 78,
+            "total": 216,
+            "unlinked": 216
+          },
+          "public_datasets": {},
+          "materialize_six_datasets": {
+            "crosswalk_ambiguous_multi": 30,
+            "crosswalk_exact_1to1": 65,
+            "crosswalk_exact_unlinked": 65,
+            "crosswalk_unmapped": 55,
+            "total": 150,
+            "unlinked": 150
+          },
+          "other_datasets": {
+            "crosswalk_ambiguous_multi": 14,
+            "crosswalk_exact_1to1": 29,
+            "crosswalk_exact_unlinked": 29,
+            "crosswalk_unmapped": 23,
+            "total": 66,
+            "unlinked": 66
+          }
+        },
+        "unique_accessions": {
+          "all_datasets": 30,
+          "public_datasets": 0,
+          "materialize_six_datasets": 30,
+          "other_datasets": 30,
+          "crosswalk_exact_unique_accessions_in_public": 0,
+          "crosswalk_exact_unique_accessions_in_six": 13,
+          "crosswalk_exact_unique_accessions_in_other": 13
+        },
+        "by_dataset": {
+          "borba_10h": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "borba_6h": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_d": {
+            "in_materialize_six": false,
+            "public_in_manifest": null,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_j": {
+            "in_materialize_six": false,
+            "public_in_manifest": null,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 2,
+              "crosswalk_exact_1to1": 3,
+              "crosswalk_exact_unlinked": 3,
+              "crosswalk_unmapped": 1,
+              "total": 6,
+              "unlinked": 6
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "denton": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "li": {
+            "in_materialize_six": false,
+            "public_in_manifest": null,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_m1cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_p4cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": null,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          }
+        }
+      }
+    },
+    {
+      "release_id": "2026-12-02-expression-deed24c3046dd8c8",
+      "directory_name": "2026-12-02-expression-deed24c3046dd8c8",
+      "location_group": "archive_releases",
+      "manifest_sha256": "bd844309bc0473449cea080b59b7f905da0f9315fe9bddd84b63451037caa7ea",
+      "has_annotations_sqlite": false,
+      "has_plot_labels_pack": false,
+      "manifest_contract": {
+        "parent_release": "2026-11-30-ten-plant-deed24c3046dd8c8",
+        "parent_manifest_sha256": "6f3fe5c5abcd164e8749cb01b66edf3c57033f26c90a618dcb1cfc5ac472aa98",
+        "staging": false,
+        "annotation_index": null,
+        "evidence_policy": null,
+        "selection_revision": null,
+        "tausta_section14_unresolved": null,
+        "science_policy_id": null,
+        "science_policy_sha256": null,
+        "effect_orientation": "log2(BS/M)",
+        "dataset_count": 14,
+        "observation_count": 344746,
+        "public_datasets_count": 14,
+        "default_datasets": [
+          "bez",
+          "borba_10h",
+          "calace",
+          "chote_ribo",
+          "chote_rna",
+          "denton",
+          "doring",
+          "emms",
+          "friso",
+          "john",
+          "majeran08",
+          "nix2026_ribaq_ml",
+          "tausta_p9cm"
+        ],
+        "datasets_parquet_default_selected": [
+          "bez",
+          "borba_10h",
+          "calace",
+          "chote_ribo",
+          "chote_rna",
+          "denton",
+          "doring",
+          "emms",
+          "friso",
+          "john",
+          "majeran08",
+          "nix2026_ribaq_ml",
+          "tausta_p9cm"
+        ],
+        "default_datasets_matches_parquet": true,
+        "retired_datasets": [
+          "borba_6h",
+          "chang_d",
+          "chang_j",
+          "li",
+          "majeran05",
+          "manandhar",
+          "nix2026_cl",
+          "tausta_m1cm",
+          "tausta_p4cm"
+        ],
+        "all_datasets_parquet_count": 23,
+        "software_versions": {
+          "wimp": "0.1.0",
+          "pandas": "2.3.3",
+          "pyarrow": "26.0.0",
+          "duckdb": "2.0.0",
+          "openpyxl": "3.1.5"
+        }
+      },
+      "links_method_counts": {
+        "curated_indirect": 89,
+        "curated_plastid_reference": 3,
+        "direct_or_crosswalk": 465916,
+        "exact_source_locus": 49712,
+        "exact_workbook_reference": 6648,
+        "versioned_chloroplast_reference": 50
+      },
+      "tausta_section14": {
+        "partition_present": true,
+        "candidate_rows": 23,
+        "linked_candidate_rows": 6,
+        "states": {
+          "effect=0.0|status=observed|summary_eligible=True": 23
+        }
+      },
+      "borba_states": {
+        "borba_10h": {
+          "origin=means|flipped=False|sig=not_significant": 27120,
+          "origin=study_model|flipped=False|sig=significant": 12175
+        },
+        "borba_6h": {
+          "origin=means|flipped=False|sig=not_significant": 26723,
+          "origin=study_model|flipped=False|sig=significant": 12572
+        }
+      },
+      "denton_significance": {
+        "not_significant": 36801,
+        "significant": 2674
+      },
+      "friso_numeric": {
+        "observations": {
+          "dot_zero": 131,
+          "other": 792
+        },
+        "aliases": {
+          "bare_dot_zero_source_feature": 244,
+          "friso_dot_zero_namespaced": 244
+        }
+      },
+      "af_ay_ef_incidence": {
+        "totals": {
+          "all_datasets": {
+            "crosswalk_ambiguous_multi": 50,
+            "crosswalk_exact_1to1": 107,
+            "crosswalk_exact_unlinked": 107,
+            "crosswalk_unmapped": 89,
+            "total": 246,
+            "unlinked": 246
+          },
+          "public_datasets": {
+            "crosswalk_ambiguous_multi": 18,
+            "crosswalk_exact_1to1": 39,
+            "crosswalk_exact_unlinked": 39,
+            "crosswalk_unmapped": 33,
+            "total": 90,
+            "unlinked": 90
+          },
+          "materialize_six_datasets": {
+            "crosswalk_ambiguous_multi": 36,
+            "crosswalk_exact_1to1": 78,
+            "crosswalk_exact_unlinked": 78,
+            "crosswalk_unmapped": 66,
+            "total": 180,
+            "unlinked": 180
+          },
+          "other_datasets": {
+            "crosswalk_ambiguous_multi": 14,
+            "crosswalk_exact_1to1": 29,
+            "crosswalk_exact_unlinked": 29,
+            "crosswalk_unmapped": 23,
+            "total": 66,
+            "unlinked": 66
+          }
+        },
+        "unique_accessions": {
+          "all_datasets": 30,
+          "public_datasets": 30,
+          "materialize_six_datasets": 30,
+          "other_datasets": 30,
+          "crosswalk_exact_unique_accessions_in_public": 13,
+          "crosswalk_exact_unique_accessions_in_six": 13,
+          "crosswalk_exact_unique_accessions_in_other": 13
+        },
+        "by_dataset": {
+          "borba_10h": {
+            "in_materialize_six": true,
+            "public_in_manifest": true,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "borba_6h": {
+            "in_materialize_six": true,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_d": {
+            "in_materialize_six": false,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_j": {
+            "in_materialize_six": false,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 2,
+              "crosswalk_exact_1to1": 3,
+              "crosswalk_exact_unlinked": 3,
+              "crosswalk_unmapped": 1,
+              "total": 6,
+              "unlinked": 6
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "denton": {
+            "in_materialize_six": true,
+            "public_in_manifest": true,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "li": {
+            "in_materialize_six": false,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_m1cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_p4cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_p9cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": true,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          }
+        }
+      }
+    },
+    {
+      "release_id": "2026-12-03-annotation-search-06",
+      "directory_name": "2026-12-03-annotation-search-06",
+      "location_group": "archive_registry_releases",
+      "manifest_sha256": "14104abcfca7c2e4a3a27aadec5e160136f0f04e88285bbd5b77323c6fd893fc",
+      "has_annotations_sqlite": false,
+      "has_plot_labels_pack": false,
+      "manifest_contract": {
+        "parent_release": "2026-12-02-expression-deed24c3046dd8c8",
+        "parent_manifest_sha256": "bd844309bc0473449cea080b59b7f905da0f9315fe9bddd84b63451037caa7ea",
+        "staging": false,
+        "annotation_index": 3,
+        "evidence_policy": "december-8020",
+        "selection_revision": "2026-12-03-nix-600-opt-in",
+        "tausta_section14_unresolved": null,
+        "science_policy_id": null,
+        "science_policy_sha256": null,
+        "effect_orientation": "log2(BS/M)",
+        "dataset_count": 14,
+        "observation_count": 344746,
+        "public_datasets_count": 14,
+        "default_datasets": [
+          "bez",
+          "borba_10h",
+          "calace",
+          "chote_ribo",
+          "chote_rna",
+          "denton",
+          "doring",
+          "emms",
+          "friso",
+          "john",
+          "majeran08",
+          "nix2026_ribaq_ml",
+          "tausta_p9cm"
+        ],
+        "datasets_parquet_default_selected": [
+          "bez",
+          "borba_10h",
+          "calace",
+          "chote_ribo",
+          "chote_rna",
+          "denton",
+          "doring",
+          "emms",
+          "friso",
+          "john",
+          "majeran08",
+          "nix2026_ribaq_ml",
+          "tausta_p9cm"
+        ],
+        "default_datasets_matches_parquet": true,
+        "retired_datasets": [
+          "borba_6h",
+          "chang_d",
+          "chang_j",
+          "li",
+          "majeran05",
+          "manandhar",
+          "nix2026_cl",
+          "tausta_m1cm",
+          "tausta_p4cm"
+        ],
+        "all_datasets_parquet_count": 23,
+        "software_versions": {
+          "wimp": "0.1.0",
+          "pandas": "2.3.3",
+          "pyarrow": "26.0.0",
+          "duckdb": "2.0.0",
+          "openpyxl": "3.1.5"
+        }
+      },
+      "links_method_counts": {},
+      "tausta_section14": {
+        "partition_present": false,
+        "candidate_rows": 0,
+        "linked_candidate_rows": 0,
+        "states": {}
+      },
+      "borba_states": {},
+      "denton_significance": {},
+      "friso_numeric": {
+        "observations": {},
+        "aliases": {}
+      },
+      "af_ay_ef_incidence": {
+        "totals": {
+          "all_datasets": {},
+          "public_datasets": {},
+          "materialize_six_datasets": {},
+          "other_datasets": {}
+        },
+        "unique_accessions": {
+          "all_datasets": 0,
+          "public_datasets": 0,
+          "materialize_six_datasets": 0,
+          "other_datasets": 0,
+          "crosswalk_exact_unique_accessions_in_public": 0,
+          "crosswalk_exact_unique_accessions_in_six": 0,
+          "crosswalk_exact_unique_accessions_in_other": 0
+        },
+        "by_dataset": {}
+      }
+    },
+    {
+      "release_id": "2026-12-04-annotation-weissmann-07",
+      "directory_name": "2026-12-04-annotation-weissmann-07",
+      "location_group": "archive_releases",
+      "manifest_sha256": "d9a40f412f6ce4152d426a3d9850bf9bf5b8cc18d7161dad1e1d7d0608712df4",
+      "has_annotations_sqlite": true,
+      "has_plot_labels_pack": false,
+      "manifest_contract": {
+        "parent_release": "2026-12-02-expression-deed24c3046dd8c8",
+        "parent_manifest_sha256": "bd844309bc0473449cea080b59b7f905da0f9315fe9bddd84b63451037caa7ea",
+        "staging": false,
+        "annotation_index": 3,
+        "evidence_policy": "december-8020",
+        "selection_revision": "2026-12-03-nix-600-opt-in",
+        "tausta_section14_unresolved": null,
+        "science_policy_id": null,
+        "science_policy_sha256": null,
+        "effect_orientation": "log2(BS/M)",
+        "dataset_count": 14,
+        "observation_count": 344746,
+        "public_datasets_count": 14,
+        "default_datasets": [
+          "bez",
+          "borba_10h",
+          "calace",
+          "chote_ribo",
+          "chote_rna",
+          "denton",
+          "doring",
+          "emms",
+          "friso",
+          "john",
+          "majeran08",
+          "nix2026_ribaq_ml",
+          "tausta_p9cm"
+        ],
+        "datasets_parquet_default_selected": [
+          "bez",
+          "borba_10h",
+          "calace",
+          "chote_ribo",
+          "chote_rna",
+          "denton",
+          "doring",
+          "emms",
+          "friso",
+          "john",
+          "majeran08",
+          "nix2026_ribaq_ml",
+          "tausta_p9cm"
+        ],
+        "default_datasets_matches_parquet": true,
+        "retired_datasets": [
+          "borba_6h",
+          "chang_d",
+          "chang_j",
+          "li",
+          "majeran05",
+          "manandhar",
+          "nix2026_cl",
+          "tausta_m1cm",
+          "tausta_p4cm"
+        ],
+        "all_datasets_parquet_count": 23,
+        "software_versions": {
+          "wimp": "0.1.0",
+          "pandas": "2.3.3",
+          "pyarrow": "26.0.0",
+          "duckdb": "2.0.0",
+          "openpyxl": "3.1.5"
+        }
+      },
+      "links_method_counts": {
+        "curated_indirect": 89,
+        "curated_plastid_reference": 3,
+        "direct_or_crosswalk": 465916,
+        "exact_source_locus": 49712,
+        "exact_workbook_reference": 6648,
+        "versioned_chloroplast_reference": 50
+      },
+      "tausta_section14": {
+        "partition_present": true,
+        "candidate_rows": 23,
+        "linked_candidate_rows": 6,
+        "states": {
+          "effect=0.0|status=observed|summary_eligible=True": 23
+        }
+      },
+      "borba_states": {
+        "borba_10h": {
+          "origin=means|flipped=False|sig=not_significant": 27120,
+          "origin=study_model|flipped=False|sig=significant": 12175
+        },
+        "borba_6h": {
+          "origin=means|flipped=False|sig=not_significant": 26723,
+          "origin=study_model|flipped=False|sig=significant": 12572
+        }
+      },
+      "denton_significance": {
+        "not_significant": 36801,
+        "significant": 2674
+      },
+      "friso_numeric": {
+        "observations": {
+          "dot_zero": 131,
+          "other": 792
+        },
+        "aliases": {
+          "bare_dot_zero_source_feature": 244,
+          "friso_dot_zero_namespaced": 244
+        }
+      },
+      "af_ay_ef_incidence": {
+        "totals": {
+          "all_datasets": {
+            "crosswalk_ambiguous_multi": 50,
+            "crosswalk_exact_1to1": 107,
+            "crosswalk_exact_unlinked": 107,
+            "crosswalk_unmapped": 89,
+            "total": 246,
+            "unlinked": 246
+          },
+          "public_datasets": {
+            "crosswalk_ambiguous_multi": 18,
+            "crosswalk_exact_1to1": 39,
+            "crosswalk_exact_unlinked": 39,
+            "crosswalk_unmapped": 33,
+            "total": 90,
+            "unlinked": 90
+          },
+          "materialize_six_datasets": {
+            "crosswalk_ambiguous_multi": 36,
+            "crosswalk_exact_1to1": 78,
+            "crosswalk_exact_unlinked": 78,
+            "crosswalk_unmapped": 66,
+            "total": 180,
+            "unlinked": 180
+          },
+          "other_datasets": {
+            "crosswalk_ambiguous_multi": 14,
+            "crosswalk_exact_1to1": 29,
+            "crosswalk_exact_unlinked": 29,
+            "crosswalk_unmapped": 23,
+            "total": 66,
+            "unlinked": 66
+          }
+        },
+        "unique_accessions": {
+          "all_datasets": 30,
+          "public_datasets": 30,
+          "materialize_six_datasets": 30,
+          "other_datasets": 30,
+          "crosswalk_exact_unique_accessions_in_public": 13,
+          "crosswalk_exact_unique_accessions_in_six": 13,
+          "crosswalk_exact_unique_accessions_in_other": 13
+        },
+        "by_dataset": {
+          "borba_10h": {
+            "in_materialize_six": true,
+            "public_in_manifest": true,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "borba_6h": {
+            "in_materialize_six": true,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_d": {
+            "in_materialize_six": false,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_j": {
+            "in_materialize_six": false,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 2,
+              "crosswalk_exact_1to1": 3,
+              "crosswalk_exact_unlinked": 3,
+              "crosswalk_unmapped": 1,
+              "total": 6,
+              "unlinked": 6
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "denton": {
+            "in_materialize_six": true,
+            "public_in_manifest": true,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "li": {
+            "in_materialize_six": false,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_m1cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_p4cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_p9cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": true,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          }
+        }
+      }
+    },
+    {
+      "release_id": "2026-12-07-weissmann-07-sprint1",
+      "directory_name": "2026-12-07-weissmann-07-sprint1",
+      "location_group": "archive_maintenance_sprint1",
+      "manifest_sha256": "315757e06386db65e5b0fb20726b02da805d041456f71c04e301edbf0bfb1e7a",
+      "has_annotations_sqlite": true,
+      "has_plot_labels_pack": false,
+      "manifest_contract": {
+        "parent_release": "2026-12-04-annotation-weissmann-07",
+        "parent_manifest_sha256": "d9a40f412f6ce4152d426a3d9850bf9bf5b8cc18d7161dad1e1d7d0608712df4",
+        "staging": false,
+        "annotation_index": 3,
+        "evidence_policy": "december-8020",
+        "selection_revision": "2026-12-03-nix-600-opt-in",
+        "tausta_section14_unresolved": "exclude",
+        "science_policy_id": null,
+        "science_policy_sha256": null,
+        "effect_orientation": "log2(BS/M)",
+        "dataset_count": 14,
+        "observation_count": 344746,
+        "public_datasets_count": 14,
+        "default_datasets": [
+          "bez",
+          "borba_10h",
+          "calace",
+          "chote_ribo",
+          "chote_rna",
+          "denton",
+          "doring",
+          "emms",
+          "friso",
+          "john",
+          "majeran08",
+          "nix2026_ribaq_ml",
+          "tausta_p9cm"
+        ],
+        "datasets_parquet_default_selected": [
+          "bez",
+          "borba_10h",
+          "calace",
+          "chote_ribo",
+          "chote_rna",
+          "denton",
+          "doring",
+          "emms",
+          "friso",
+          "john",
+          "majeran08",
+          "nix2026_ribaq_ml",
+          "tausta_p9cm"
+        ],
+        "default_datasets_matches_parquet": true,
+        "retired_datasets": [
+          "borba_6h",
+          "chang_d",
+          "chang_j",
+          "li",
+          "majeran05",
+          "manandhar",
+          "nix2026_cl",
+          "tausta_m1cm",
+          "tausta_p4cm"
+        ],
+        "all_datasets_parquet_count": 23,
+        "software_versions": {
+          "wimp": "0.1.0",
+          "pandas": "2.3.3",
+          "pyarrow": "26.0.0",
+          "duckdb": "2.0.0",
+          "openpyxl": "3.1.5"
+        }
+      },
+      "links_method_counts": {
+        "curated_indirect": 89,
+        "curated_plastid_reference": 3,
+        "direct_or_crosswalk": 465916,
+        "exact_source_locus": 49712,
+        "exact_workbook_reference": 6648,
+        "versioned_chloroplast_reference": 50
+      },
+      "tausta_section14": {
+        "partition_present": true,
+        "candidate_rows": 23,
+        "linked_candidate_rows": 6,
+        "states": {
+          "effect=None|status=unavailable|summary_eligible=False": 23
+        }
+      },
+      "borba_states": {
+        "borba_10h": {
+          "origin=means|flipped=False|sig=not_significant": 27120,
+          "origin=study_model|flipped=True|sig=significant": 12175
+        },
+        "borba_6h": {
+          "origin=means|flipped=False|sig=not_significant": 26723,
+          "origin=study_model|flipped=False|sig=significant": 12572
+        }
+      },
+      "denton_significance": {
+        "not_significant": 36801,
+        "significant": 2674
+      },
+      "friso_numeric": {
+        "observations": {
+          "dot_zero": 131,
+          "other": 792
+        },
+        "aliases": {
+          "bare_dot_zero_source_feature": 244,
+          "friso_dot_zero_namespaced": 244
+        }
+      },
+      "af_ay_ef_incidence": {
+        "totals": {
+          "all_datasets": {
+            "crosswalk_ambiguous_multi": 50,
+            "crosswalk_exact_1to1": 107,
+            "crosswalk_exact_unlinked": 107,
+            "crosswalk_unmapped": 89,
+            "total": 246,
+            "unlinked": 246
+          },
+          "public_datasets": {
+            "crosswalk_ambiguous_multi": 18,
+            "crosswalk_exact_1to1": 39,
+            "crosswalk_exact_unlinked": 39,
+            "crosswalk_unmapped": 33,
+            "total": 90,
+            "unlinked": 90
+          },
+          "materialize_six_datasets": {
+            "crosswalk_ambiguous_multi": 36,
+            "crosswalk_exact_1to1": 78,
+            "crosswalk_exact_unlinked": 78,
+            "crosswalk_unmapped": 66,
+            "total": 180,
+            "unlinked": 180
+          },
+          "other_datasets": {
+            "crosswalk_ambiguous_multi": 14,
+            "crosswalk_exact_1to1": 29,
+            "crosswalk_exact_unlinked": 29,
+            "crosswalk_unmapped": 23,
+            "total": 66,
+            "unlinked": 66
+          }
+        },
+        "unique_accessions": {
+          "all_datasets": 30,
+          "public_datasets": 30,
+          "materialize_six_datasets": 30,
+          "other_datasets": 30,
+          "crosswalk_exact_unique_accessions_in_public": 13,
+          "crosswalk_exact_unique_accessions_in_six": 13,
+          "crosswalk_exact_unique_accessions_in_other": 13
+        },
+        "by_dataset": {
+          "borba_10h": {
+            "in_materialize_six": true,
+            "public_in_manifest": true,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "borba_6h": {
+            "in_materialize_six": true,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_d": {
+            "in_materialize_six": false,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_j": {
+            "in_materialize_six": false,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 2,
+              "crosswalk_exact_1to1": 3,
+              "crosswalk_exact_unlinked": 3,
+              "crosswalk_unmapped": 1,
+              "total": 6,
+              "unlinked": 6
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "denton": {
+            "in_materialize_six": true,
+            "public_in_manifest": true,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "li": {
+            "in_materialize_six": false,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_m1cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_p4cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_p9cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": true,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          }
+        }
+      }
+    },
+    {
+      "release_id": "2026-12-07-weissmann-07-sprint1-r2",
+      "directory_name": "2026-12-07-weissmann-07-sprint1-r2",
+      "location_group": "archive_maintenance_post_sprint1",
+      "manifest_sha256": "c20f74bd803c805e9dfeac8fb17cedcf4601960abf7ab7987fa3c11137ea51d9",
+      "has_annotations_sqlite": true,
+      "has_plot_labels_pack": false,
+      "manifest_contract": {
+        "parent_release": "2026-12-04-annotation-weissmann-07",
+        "parent_manifest_sha256": "d9a40f412f6ce4152d426a3d9850bf9bf5b8cc18d7161dad1e1d7d0608712df4",
+        "staging": false,
+        "annotation_index": 3,
+        "evidence_policy": "december-8020",
+        "selection_revision": "2026-12-03-nix-600-opt-in",
+        "tausta_section14_unresolved": "exclude",
+        "science_policy_id": null,
+        "science_policy_sha256": null,
+        "effect_orientation": "log2(BS/M)",
+        "dataset_count": 14,
+        "observation_count": 344746,
+        "public_datasets_count": 14,
+        "default_datasets": [
+          "bez",
+          "borba_10h",
+          "calace",
+          "chote_ribo",
+          "chote_rna",
+          "denton",
+          "doring",
+          "emms",
+          "friso",
+          "john",
+          "majeran08",
+          "nix2026_ribaq_ml",
+          "tausta_p9cm"
+        ],
+        "datasets_parquet_default_selected": [
+          "bez",
+          "borba_10h",
+          "calace",
+          "chote_ribo",
+          "chote_rna",
+          "denton",
+          "doring",
+          "emms",
+          "friso",
+          "john",
+          "majeran08",
+          "nix2026_ribaq_ml",
+          "tausta_p9cm"
+        ],
+        "default_datasets_matches_parquet": true,
+        "retired_datasets": [
+          "borba_6h",
+          "chang_d",
+          "chang_j",
+          "li",
+          "majeran05",
+          "manandhar",
+          "nix2026_cl",
+          "tausta_m1cm",
+          "tausta_p4cm"
+        ],
+        "all_datasets_parquet_count": 23,
+        "software_versions": {
+          "wimp": "0.1.0",
+          "pandas": "2.3.3",
+          "pyarrow": "26.0.0",
+          "duckdb": "2.0.0",
+          "openpyxl": "3.1.5"
+        }
+      },
+      "links_method_counts": {
+        "curated_indirect": 89,
+        "curated_plastid_reference": 3,
+        "direct_or_crosswalk": 465916,
+        "exact_source_locus": 49712,
+        "exact_workbook_reference": 6648,
+        "versioned_chloroplast_reference": 50
+      },
+      "tausta_section14": {
+        "partition_present": true,
+        "candidate_rows": 23,
+        "linked_candidate_rows": 6,
+        "states": {
+          "effect=None|status=unavailable|summary_eligible=False": 23
+        }
+      },
+      "borba_states": {
+        "borba_10h": {
+          "origin=means|flipped=False|sig=not_significant": 27120,
+          "origin=study_model|flipped=True|sig=significant": 12175
+        },
+        "borba_6h": {
+          "origin=means|flipped=False|sig=not_significant": 26723,
+          "origin=study_model|flipped=False|sig=significant": 12572
+        }
+      },
+      "denton_significance": {
+        "not_significant": 36801,
+        "significant": 2674
+      },
+      "friso_numeric": {
+        "observations": {
+          "integer": 131,
+          "other": 792
+        },
+        "aliases": {
+          "bare_dot_zero_source_feature": 244,
+          "friso_dot_zero_namespaced": 244
+        }
+      },
+      "af_ay_ef_incidence": {
+        "totals": {
+          "all_datasets": {
+            "crosswalk_ambiguous_multi": 50,
+            "crosswalk_exact_1to1": 107,
+            "crosswalk_exact_unlinked": 107,
+            "crosswalk_unmapped": 89,
+            "total": 246,
+            "unlinked": 246
+          },
+          "public_datasets": {
+            "crosswalk_ambiguous_multi": 18,
+            "crosswalk_exact_1to1": 39,
+            "crosswalk_exact_unlinked": 39,
+            "crosswalk_unmapped": 33,
+            "total": 90,
+            "unlinked": 90
+          },
+          "materialize_six_datasets": {
+            "crosswalk_ambiguous_multi": 36,
+            "crosswalk_exact_1to1": 78,
+            "crosswalk_exact_unlinked": 78,
+            "crosswalk_unmapped": 66,
+            "total": 180,
+            "unlinked": 180
+          },
+          "other_datasets": {
+            "crosswalk_ambiguous_multi": 14,
+            "crosswalk_exact_1to1": 29,
+            "crosswalk_exact_unlinked": 29,
+            "crosswalk_unmapped": 23,
+            "total": 66,
+            "unlinked": 66
+          }
+        },
+        "unique_accessions": {
+          "all_datasets": 30,
+          "public_datasets": 30,
+          "materialize_six_datasets": 30,
+          "other_datasets": 30,
+          "crosswalk_exact_unique_accessions_in_public": 13,
+          "crosswalk_exact_unique_accessions_in_six": 13,
+          "crosswalk_exact_unique_accessions_in_other": 13
+        },
+        "by_dataset": {
+          "borba_10h": {
+            "in_materialize_six": true,
+            "public_in_manifest": true,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "borba_6h": {
+            "in_materialize_six": true,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_d": {
+            "in_materialize_six": false,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "chang_j": {
+            "in_materialize_six": false,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 2,
+              "crosswalk_exact_1to1": 3,
+              "crosswalk_exact_unlinked": 3,
+              "crosswalk_unmapped": 1,
+              "total": 6,
+              "unlinked": 6
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "denton": {
+            "in_materialize_six": true,
+            "public_in_manifest": true,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "li": {
+            "in_materialize_six": false,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_m1cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_p4cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": false,
+            "retired_in_manifest": true,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          },
+          "tausta_p9cm": {
+            "in_materialize_six": true,
+            "public_in_manifest": true,
+            "retired_in_manifest": false,
+            "counts": {
+              "crosswalk_ambiguous_multi": 6,
+              "crosswalk_exact_1to1": 13,
+              "crosswalk_exact_unlinked": 13,
+              "crosswalk_unmapped": 11,
+              "total": 30,
+              "unlinked": 30
+            },
+            "link_methods": {},
+            "crosswalk_exact_link_methods": {}
+          }
+        }
+      }
+    }
+  ]
+}

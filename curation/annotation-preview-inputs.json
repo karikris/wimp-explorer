@@ -1,0 +1,52 @@
+{
+  "joined_sha256": {
+    "Sb-joined.tsv.gz": "626e0a31071c1ee8c6df416626adcad93a8e57e7633b69d7d4462d4df4037ff9",
+    "Sv-joined.tsv.gz": "e83d4ac5836b1933422238963178991fa95f6d82e72c65cb2ef80a74695b100f",
+    "Zm-joined.tsv.gz": "683e813f1fc43187dd1f7ec6a1ddb68aa1ff20d77b74f77c9796d67247f1818f"
+  },
+  "mapping_audit_sha256": "8f3dba80a0fcbc4edecf25e587a8d3a92f8502fec5c7b50f94bf1f5d9e274b27",
+  "phytozome": {
+    "reference_sha256": "084775e9ad341b0a133ff2d51c68f19a697f2d4a325cd8751ef548c418a3643d",
+    "species": {
+      "Sb": {
+        "api": "https://files.jgi.doe.gov/phytozome_file_list/?genome_id=454",
+        "download_sha256": "e7024e1a33ed6895dd9299ed4c3bbb8f50a44d9952b9d67ad31293257a35bf07",
+        "loci_with_hit": 25863,
+        "loci_with_joined_symbol": 12710,
+        "matched_loci": 34027,
+        "name": "Sbicolor_454_v3.1.1.P14.annotation_info.txt.gz",
+        "provider_md5": "5e0ae36c5f5355b2c0d97783eb8a256c",
+        "rows": 47121,
+        "unmatched_rows": 116,
+        "url": "https://portal.nersc.gov/cfs/plant/phytozome_bundle/Sbicolor/Sbicolor_454_v3.1.1.P14.annotation_info.txt.gz"
+      },
+      "Sv": {
+        "api": "https://files.jgi.doe.gov/phytozome_file_list/?genome_id=500",
+        "download_sha256": "abed8fd0ca6f70cb987d14d15cb82c41d13139ecf550fb22f69ca7ff13cc4c3f",
+        "loci_with_hit": 27516,
+        "loci_with_joined_symbol": 13246,
+        "matched_loci": 38330,
+        "name": "Sviridis_500_v2.1.P14.annotation_info.txt.gz",
+        "provider_md5": null,
+        "rows": 52459,
+        "unmatched_rows": 4,
+        "url": "https://portal.nersc.gov/cfs/plant/phytozome_bundle/Sviridis/Sviridis_500_v2.1.P14.annotation_info.txt.gz"
+      },
+      "Zm": {
+        "api": "https://files.jgi.doe.gov/phytozome_file_list/?genome_id=493",
+        "download_sha256": "260bafc2d46b78c8cd262add5efa9e602e9100af48fbf1bef32f6a5377ff072b",
+        "loci_with_hit": 34070,
+        "loci_with_joined_symbol": 17038,
+        "matched_loci": 39324,
+        "name": "Zmays_493_RefGen_V4.P14.annotation_info.txt.gz",
+        "provider_md5": "d4605cf3205155b67f9b2fe9ad1f14d6",
+        "rows": 131496,
+        "unmatched_rows": 178,
+        "url": "https://portal.nersc.gov/cfs/plant/phytozome_bundle/Zmays/Zmays_493_RefGen_V4.P14.annotation_info.txt.gz"
+      }
+    },
+    "status": "complete"
+  },
+  "protein_report_sha256": "645285dd31a174c2adce3d420b37e71e54453d1792e613fb5532deaf98144c35",
+  "weissmann_doi": "10.1093/gbe/evaa251"
+}

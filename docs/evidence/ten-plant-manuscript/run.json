@@ -1,0 +1,460 @@
+{
+  "schema_version": 1,
+  "candidate_commit": "36dfc2c15a301a877c1549a87ed31480c4220812",
+  "source_archive": {
+    "bytes": 17408000,
+    "sha256": "aa6aafdd4b75f9d02ee218bfd12aca136ebdc9ea91b0f90f95dd2c41474bf739"
+  },
+  "orchestration_environment": {
+    "python": "3.14.5",
+    "implementation": "CPython",
+    "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "machine": "x86_64",
+    "sqlite": "3.53.1",
+    "unicode": "16.0.0",
+    "distributions": [
+      {
+        "name": "Pygments",
+        "version": "2.21.0"
+      },
+      {
+        "name": "annotated-doc",
+        "version": "0.0.7"
+      },
+      {
+        "name": "annotated-types",
+        "version": "0.8.0"
+      },
+      {
+        "name": "anyio",
+        "version": "4.16.0"
+      },
+      {
+        "name": "click",
+        "version": "8.5.1"
+      },
+      {
+        "name": "duckdb",
+        "version": "2.0.1"
+      },
+      {
+        "name": "et_xmlfile",
+        "version": "2.0.0"
+      },
+      {
+        "name": "fastapi",
+        "version": "0.165.2"
+      },
+      {
+        "name": "h11",
+        "version": "0.16.0"
+      },
+      {
+        "name": "httpcore2",
+        "version": "2.18.1"
+      },
+      {
+        "name": "httpx2",
+        "version": "2.18.1"
+      },
+      {
+        "name": "idna",
+        "version": "3.21"
+      },
+      {
+        "name": "iniconfig",
+        "version": "2.3.1"
+      },
+      {
+        "name": "numpy",
+        "version": "2.5.5"
+      },
+      {
+        "name": "openpyxl",
+        "version": "3.1.5"
+      },
+      {
+        "name": "opentelemetry-api",
+        "version": "1.46.1"
+      },
+      {
+        "name": "packaging",
+        "version": "26.4"
+      },
+      {
+        "name": "pandas",
+        "version": "3.1.2"
+      },
+      {
+        "name": "pluggy",
+        "version": "1.7.0"
+      },
+      {
+        "name": "pyarrow",
+        "version": "26.0.1"
+      },
+      {
+        "name": "pydantic",
+        "version": "2.14.4"
+      },
+      {
+        "name": "pydantic_core",
+        "version": "2.50.5"
+      },
+      {
+        "name": "pytest",
+        "version": "9.2.0"
+      },
+      {
+        "name": "python-dateutil",
+        "version": "4.0.0"
+      },
+      {
+        "name": "ruff",
+        "version": "0.17.6"
+      },
+      {
+        "name": "scipy",
+        "version": "1.18.1"
+      },
+      {
+        "name": "starlette",
+        "version": "1.10.0"
+      },
+      {
+        "name": "truststore",
+        "version": "0.10.5"
+      },
+      {
+        "name": "typing-inspection",
+        "version": "0.4.5"
+      },
+      {
+        "name": "typing_extensions",
+        "version": "4.16.0"
+      },
+      {
+        "name": "tzdata",
+        "version": "2026.6"
+      },
+      {
+        "name": "uvicorn",
+        "version": "0.55.0"
+      },
+      {
+        "name": "wimp",
+        "version": "0.1.0"
+      },
+      {
+        "name": "xlrd",
+        "version": "2.0.2"
+      }
+    ]
+  },
+  "evidence_files": {
+    "PANEL-REPRODUCTION.md": {
+      "bytes": 9964,
+      "sha256": "61abe9dfd62e5aed20a729af2ee982b970661ec0e5b01bd06c3a5e225bc4f5a0"
+    },
+    "identity/manifest.json": {
+      "bytes": 29234,
+      "sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3"
+    },
+    "identity/prepared-manifest.json": {
+      "bytes": 31853,
+      "sha256": "2d4a0cebbf4f666d2308877a7497bf9196a7c8d04df7c8b4ff33938df3e2bc66"
+    },
+    "panel-captures/abundance-evidence.json": {
+      "bytes": 12595,
+      "sha256": "e63197f66903d29fb11e49f670230a9343c062839f9ccc5530e4b52cf8e3247c"
+    },
+    "panel-captures/capture.json": {
+      "bytes": 1250,
+      "sha256": "e5465db18e479e8442a8fc6dcfe16b3cf6ee3b0a1c1d9498386cce181166916b"
+    },
+    "panel-captures/orthology-gene.json": {
+      "bytes": 2001,
+      "sha256": "603606798377107c66196fd043566dd7fe422173484ba788f855efcaf83a3b14"
+    },
+    "panel-captures/petc-evidence.json": {
+      "bytes": 29800,
+      "sha256": "1ae7ca77f2d36ed9f20035004a9a804002ca7faebb8af7d9e14aa05cdb6cd0d1"
+    },
+    "panel-captures/release.json": {
+      "bytes": 47417,
+      "sha256": "2f6b445a5a66b6d4aaf3176018b4bdded76535ddc23f511cabd0c58aeb89af1f"
+    },
+    "qualification/capture-panels.py": {
+      "bytes": 4075,
+      "sha256": "283828d94ed921ffc8ec73e68da3f476b438059cd2cbbd11ebb1852e6bff21f5"
+    },
+    "qualification/compare-science.py": {
+      "bytes": 4475,
+      "sha256": "0d4c8986e8ca1fc04f8b6c64380e59d40994616d1c550768d469301c7f1bfef8"
+    },
+    "qualification/native/browser/identity.json": {
+      "bytes": 66,
+      "sha256": "23a965336e0119530335d3d45951c3bf51729e011879c97d551460cd729cd91d"
+    },
+    "qualification/native/browser/inventory.json": {
+      "bytes": 87326,
+      "sha256": "e0a905c9e40a8bf9f1f2fb3b14cc75424babe0b4705cadce1c05a2668ad27762"
+    },
+    "qualification/native/browser/playwright.json": {
+      "bytes": 244646,
+      "sha256": "767662aa83e00523685341cb569943f5feb9f651cbd6985e1cc5ddba4847baf5"
+    },
+    "qualification/native/receipt.json": {
+      "bytes": 42869,
+      "sha256": "5fbee98976640a0b709da4317f3cd798cc2dd0c250f86acc398bb30bcb2e0c7b"
+    },
+    "qualification/native.log": {
+      "bytes": 897,
+      "sha256": "f4d7950cd4dd8698108ca7c9caf810522b9df0404f5f198f77ed54da041a2646"
+    },
+    "qualification/paired-science.json": {
+      "bytes": 4927,
+      "sha256": "608e527c18b8b7f3e04d5ce5e34d3312d44b243b2f955a436e051e0a3b59b0f2"
+    },
+    "qualification/paired.log": {
+      "bytes": 1261,
+      "sha256": "8b11dc0f4fddf8e09feeba205a6bd0605cadf90ce240968d1d4e331d8a472cab"
+    },
+    "qualification/phase5-retained-archive.json": {
+      "bytes": 36319,
+      "sha256": "bb4a9d0f4de30547e012bb507ab497771d1c03626aba00047e3f8b533e8a6990"
+    },
+    "qualification/php/browser/identity.json": {
+      "bytes": 66,
+      "sha256": "23a965336e0119530335d3d45951c3bf51729e011879c97d551460cd729cd91d"
+    },
+    "qualification/php/browser/inventory.json": {
+      "bytes": 87326,
+      "sha256": "e0a905c9e40a8bf9f1f2fb3b14cc75424babe0b4705cadce1c05a2668ad27762"
+    },
+    "qualification/php/browser/playwright.json": {
+      "bytes": 244531,
+      "sha256": "ee300339e5878b19f40c72dfd24e190c68df012912ffbeef4b29a07f788ddaa3"
+    },
+    "qualification/php/receipt.json": {
+      "bytes": 9295,
+      "sha256": "86fb818989263fa23b68af8da2dbe84cbcf392d789f07063123d9653616aac81"
+    },
+    "qualification/prepare-php.py": {
+      "bytes": 3549,
+      "sha256": "74b644559a7e334c39087c36f63cccd914fca7dedb8d990780b1d90e078a1b34"
+    },
+    "qualification/qualify-php.py": {
+      "bytes": 1515,
+      "sha256": "4893533026db965754380beec60091dada6a1391b1f2fb7bacfd2bf6da421b20"
+    },
+    "qualification/render-panels.cjs": {
+      "bytes": 2764,
+      "sha256": "603960d6edb884699f1ed921e5dcccf57625c683501344bc5a3cb66b1ef4066c"
+    },
+    "qualification/restore.json": {
+      "bytes": 138246,
+      "sha256": "dd662c0942899033adfd9ec65b6c3cc98e71f15558923054a638f609f453f62c"
+    },
+    "qualification/ten-plant.json": {
+      "bytes": 11809,
+      "sha256": "e340e9600d0c2845c0d33ca013ace10e26041ff4672984803fa200e2a67c9714"
+    },
+    "rendered-panels/john-abundances.svg": {
+      "bytes": 7087,
+      "sha256": "e29a79d1783293b8b0440a94ab44057c8cf67bb6598d1159970878289a90fa0c"
+    },
+    "rendered-panels/majeran-ndhh.svg": {
+      "bytes": 5650,
+      "sha256": "94115b18d6fa202cabb7341589ca52cad5e414c136bc2675fb8f82d8ce656068"
+    },
+    "rendered-panels/og0017354.png": {
+      "bytes": 80618,
+      "sha256": "1e005e63019e07bd91909fc491028fae9a26cb1657af1eef114fb5774eebcd0a"
+    },
+    "rendered-panels/petc.svg": {
+      "bytes": 15806,
+      "sha256": "9aabf227d1b2faced340a23dfea87f4b5f6757b59e98c85db07af11c6d0110b9"
+    },
+    "resolved-environments/native-wheelhouse/offline-install.json": {
+      "bytes": 4967,
+      "sha256": "8d6b3b9e09d94d34aaeef6787f9bc22a6619a9aa21deaef3cca28ebe103e6b41"
+    },
+    "resolved-environments/native-wheelhouse/wheels/annotated_doc-0.0.7-py3-none-any.whl": {
+      "bytes": 5286,
+      "sha256": "6bc31bbbec6dfaaedc1676dbc11dbda96fe22a2b5c400e9ebad113fec44a9dc6"
+    },
+    "resolved-environments/native-wheelhouse/wheels/annotated_types-0.8.0-py3-none-any.whl": {
+      "bytes": 13427,
+      "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0"
+    },
+    "resolved-environments/native-wheelhouse/wheels/anyio-4.16.0-py3-none-any.whl": {
+      "bytes": 134521,
+      "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026"
+    },
+    "resolved-environments/native-wheelhouse/wheels/click-8.5.1-py3-none-any.whl": {
+      "bytes": 126163,
+      "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37"
+    },
+    "resolved-environments/native-wheelhouse/wheels/duckdb-2.0.1-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+      "bytes": 24944619,
+      "sha256": "39ffeb136abed770a496e5592a464f18a07b1543e7ddb1ff6453215e179f1647"
+    },
+    "resolved-environments/native-wheelhouse/wheels/et_xmlfile-2.0.0-py3-none-any.whl": {
+      "bytes": 18059,
+      "sha256": "7a91720bc756843502c3b7504c77b8fe44217c85c537d85037f0f536151b2caa"
+    },
+    "resolved-environments/native-wheelhouse/wheels/fastapi-0.165.2-py3-none-any.whl": {
+      "bytes": 160295,
+      "sha256": "152bb705f68001b485d84082cd542b33629515ec6c17038e4bc868581de8a8c1"
+    },
+    "resolved-environments/native-wheelhouse/wheels/h11-0.16.0-py3-none-any.whl": {
+      "bytes": 37515,
+      "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"
+    },
+    "resolved-environments/native-wheelhouse/wheels/idna-3.21-py3-none-any.whl": {
+      "bytes": 69750,
+      "sha256": "387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7"
+    },
+    "resolved-environments/native-wheelhouse/wheels/numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+      "bytes": 15718051,
+      "sha256": "c48960d420e90cf305cb1fde0d4e6082cc90512cda87a9acf0b6e04e91cf4abe"
+    },
+    "resolved-environments/native-wheelhouse/wheels/openpyxl-3.1.5-py2.py3-none-any.whl": {
+      "bytes": 250910,
+      "sha256": "5282c12b107bffeef825f4617dc029afaf41d0ea60823bbb665ef3079dc79de2"
+    },
+    "resolved-environments/native-wheelhouse/wheels/opentelemetry_api-1.46.1-py3-none-any.whl": {
+      "bytes": 65371,
+      "sha256": "d1250d198381c8e55dc42239e073a9c413cd4149281419971ab766f9e8e2e4b5"
+    },
+    "resolved-environments/native-wheelhouse/wheels/pandas-3.1.2-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": {
+      "bytes": 12043034,
+      "sha256": "e197a15ffe7a712afedbbf28cd3d4149bbf1f08a2bfad48c86141fcf22ec5d01"
+    },
+    "resolved-environments/native-wheelhouse/wheels/pyarrow-26.0.1-cp314-cp314-manylinux_2_28_x86_64.whl": {
+      "bytes": 55063542,
+      "sha256": "7ae48ab53610b85e004b03bccff593fbdf22186d0ab48ed42c90797915dac814"
+    },
+    "resolved-environments/native-wheelhouse/wheels/pydantic-2.14.4-py3-none-any.whl": {
+      "bytes": 494865,
+      "sha256": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc"
+    },
+    "resolved-environments/native-wheelhouse/wheels/pydantic_core-2.50.5-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+      "bytes": 2269323,
+      "sha256": "88b543705849d0c59343f97c38296dbf59eb7b3c9565bd4fe1ed638ba38da5ed"
+    },
+    "resolved-environments/native-wheelhouse/wheels/python_dateutil-4.0.0-py3-none-any.whl": {
+      "bytes": 92853,
+      "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c"
+    },
+    "resolved-environments/native-wheelhouse/wheels/starlette-1.10.0-py3-none-any.whl": {
+      "bytes": 80571,
+      "sha256": "478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4"
+    },
+    "resolved-environments/native-wheelhouse/wheels/typing_extensions-4.16.0-py3-none-any.whl": {
+      "bytes": 45571,
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+    },
+    "resolved-environments/native-wheelhouse/wheels/typing_inspection-0.4.5-py3-none-any.whl": {
+      "bytes": 14874,
+      "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39"
+    },
+    "resolved-environments/native-wheelhouse/wheels/tzdata-2026.6-py2.py3-none-any.whl": {
+      "bytes": 348210,
+      "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec"
+    },
+    "resolved-environments/native-wheelhouse/wheels/uvicorn-0.56.0-py3-none-any.whl": {
+      "bytes": 88595,
+      "sha256": "978b4f27e7959078085df9213cc290aa1e3eb03de47dbee9dc3522dbd861827d"
+    },
+    "resolved-environments/native-wheelhouse/wheels/wimp-0.1.0-py3-none-any.whl": {
+      "bytes": 186753,
+      "sha256": "6d11431fef6e759546d3e97d7bc57c0fc31ce8c435abcd42045de9ce3e28f67a"
+    },
+    "resolved-environments/native-wheelhouse/wheels/xlrd-2.0.2-py2.py3-none-any.whl": {
+      "bytes": 96555,
+      "sha256": "ea762c3d29f4cca48d82df517b6d89fbce4db3107f9d78713e48cd321d5c9aa9"
+    },
+    "resolved-environments/records/native/browser/identity.json": {
+      "bytes": 66,
+      "sha256": "23a965336e0119530335d3d45951c3bf51729e011879c97d551460cd729cd91d"
+    },
+    "resolved-environments/records/native/browser/inventory.json": {
+      "bytes": 87326,
+      "sha256": "e0a905c9e40a8bf9f1f2fb3b14cc75424babe0b4705cadce1c05a2668ad27762"
+    },
+    "resolved-environments/records/native/dependencies.json": {
+      "bytes": 1377,
+      "sha256": "957423c72fe13b3609884ff25ae26c24ad6c756dcb1383d8e47e882d45a7141b"
+    },
+    "resolved-environments/records/native/npm/package-lock.json": {
+      "bytes": 109589,
+      "sha256": "f1d02579dcb2e23514f073324b7bc1bf0fce4929b47ffa1f1b6f5fcd33151f1d"
+    },
+    "resolved-environments/records/native/npm/package.json": {
+      "bytes": 691,
+      "sha256": "c03af42be8abe6681fcc43a49f5541f7cb7ebaa9c18969caea6403df6d638da7"
+    },
+    "resolved-environments/records/native/npm/receipt.json": {
+      "bytes": 5139,
+      "sha256": "70386b01554e3172828b8fb2f5111de68638128943d0c5b17ce61249ed376937"
+    },
+    "resolved-environments/records/native/offline-install.json": {
+      "bytes": 4967,
+      "sha256": "8d6b3b9e09d94d34aaeef6787f9bc22a6619a9aa21deaef3cca28ebe103e6b41"
+    },
+    "resolved-environments/records/php/browser/identity.json": {
+      "bytes": 66,
+      "sha256": "23a965336e0119530335d3d45951c3bf51729e011879c97d551460cd729cd91d"
+    },
+    "resolved-environments/records/php/browser/inventory.json": {
+      "bytes": 87326,
+      "sha256": "e0a905c9e40a8bf9f1f2fb3b14cc75424babe0b4705cadce1c05a2668ad27762"
+    },
+    "resolved-environments/records/php/npm/package-lock.json": {
+      "bytes": 109589,
+      "sha256": "f1d02579dcb2e23514f073324b7bc1bf0fce4929b47ffa1f1b6f5fcd33151f1d"
+    },
+    "resolved-environments/records/php/npm/package.json": {
+      "bytes": 691,
+      "sha256": "c03af42be8abe6681fcc43a49f5541f7cb7ebaa9c18969caea6403df6d638da7"
+    },
+    "resolved-environments/records/php/npm/receipt.json": {
+      "bytes": 5139,
+      "sha256": "70386b01554e3172828b8fb2f5111de68638128943d0c5b17ce61249ed376937"
+    },
+    "resolved-environments/resolved-node-modules.tar.gz": {
+      "bytes": 103526969,
+      "sha256": "db817730a9e1a475845909f63d6a34d3e10f4df5bf3be9b45921429602110a8a"
+    },
+    "summaries/delivery-inputs.json": {
+      "bytes": 1665,
+      "sha256": "16fea62342e3b6aab367a33e320eac6d00f1ad775ab0259795e0238e948c8451"
+    },
+    "summaries/donor-verification.json": {
+      "bytes": 82746,
+      "sha256": "1f3e38204de2f7191d9b6ece1b8d2bb854564f94a791869d5ec80696abb3a762"
+    },
+    "summaries/native-ortholog-input.json": {
+      "bytes": 176,
+      "sha256": "fd002fa03bfc764a2c409453d9d79b73a8d69689b3af04e4d4f49dbcea40f491"
+    },
+    "summaries/panel-values.json": {
+      "bytes": 18985,
+      "sha256": "2ef0d61e53f10bdfdf90d93b6d8ea6e1d4df9f51e61175758578e7e1db9e4aab"
+    },
+    "summaries/proteomes.json": {
+      "bytes": 2534,
+      "sha256": "a6a20b347417320350729a333f4d59eaa1639de8254b16f128443e012ddc5642"
+    },
+    "summaries/qualification-receipts.json": {
+      "bytes": 14178,
+      "sha256": "2d411f478b11c83f0ffe2525417400778c7d3dbced29500c468d0e2ba6f2a14a"
+    },
+    "summaries/reported-failures.json": {
+      "bytes": 781,
+      "sha256": "96cc377bd26a8bde7bce9012bf4e721e5a8a38d8a9359a4db56e89828b612ba5"
+    }
+  }
+}

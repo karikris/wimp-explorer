@@ -1,0 +1,237 @@
+{
+  "baked_landing": {
+    "native_bundle": "landing-332e1b1846561780.json.gz",
+    "php_bundle": "landing-0849e8d6713f3eef.json.gz",
+    "release_id": "2026-12-07-ten-plant-cleanup",
+    "same_metadata_and_query": true
+  },
+  "commit": "561e92a900da7097d17c230cbc1af536e846ca18",
+  "contributor_ids": {
+    "contributors": [
+      "bez:Zm00001d046170",
+      "borba_10h:13872",
+      "chote_ribo:37117",
+      "chote_rna:37117",
+      "denton:13873",
+      "tausta_p9cm:13873"
+    ],
+    "identifier": "PEPC1",
+    "mean": -3.197922622659378
+  },
+  "csv_explicit_selection_replay": {
+    "data_rows": 1,
+    "header_columns": 40,
+    "replayed": true,
+    "selection": {
+      "datasets": [
+        "bez"
+      ],
+      "release_id": "2026-12-07-ten-plant-cleanup",
+      "selection_mode": "explicit",
+      "selection_revision": "2026-12-05-all-public"
+    },
+    "source_datasets": [
+      "bez"
+    ]
+  },
+  "csv_selection_replay": {
+    "data_rows": 6,
+    "header_columns": 40,
+    "replayed": true,
+    "selection": {
+      "datasets": [
+        "bez",
+        "borba_10h",
+        "calace",
+        "chote_ribo",
+        "chote_rna",
+        "denton",
+        "doring",
+        "emms",
+        "friso",
+        "john",
+        "majeran08",
+        "nix2026_ribaq_hl",
+        "nix2026_ribaq_ml",
+        "tausta_p9cm"
+      ],
+      "release_id": "2026-12-07-ten-plant-cleanup",
+      "selection_mode": "default",
+      "selection_revision": "2026-12-05-all-public"
+    },
+    "source_datasets": [
+      "bez",
+      "borba_10h",
+      "chote_ribo",
+      "chote_rna",
+      "denton",
+      "tausta_p9cm"
+    ]
+  },
+  "database_version": "11.8.6-MariaDB-5ubuntu0.1 from Ubuntu",
+  "dependencies": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0"
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0"
+    },
+    {
+      "name": "click",
+      "version": "8.5.1"
+    },
+    {
+      "name": "duckdb",
+      "version": "2.0.1"
+    },
+    {
+      "name": "et-xmlfile",
+      "version": "2.0.0"
+    },
+    {
+      "name": "fastapi",
+      "version": "0.165.2"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0"
+    },
+    {
+      "name": "idna",
+      "version": "3.21"
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5"
+    },
+    {
+      "name": "openpyxl",
+      "version": "3.1.5"
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.46.1"
+    },
+    {
+      "name": "pandas",
+      "version": "3.1.2"
+    },
+    {
+      "name": "pyarrow",
+      "version": "26.0.1"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4"
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.50.5"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "4.0.0"
+    },
+    {
+      "name": "starlette",
+      "version": "1.10.0"
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.56.0"
+    },
+    {
+      "name": "wimp",
+      "version": "0.1.0"
+    },
+    {
+      "name": "xlrd",
+      "version": "2.0.2"
+    }
+  ],
+  "five_documented_wimp_q_value_rescalings": {
+    "checked_count": 5,
+    "rows": [
+      {
+        "accession": "A0A4U6W5Q6",
+        "feature_id": "Sevir.1G068400",
+        "observation_id": "calace:763",
+        "raw_q": 2,
+        "rescaled_q": 0.002
+      },
+      {
+        "accession": "A0A4U6WDF7",
+        "feature_id": "Sevir.1G202400",
+        "observation_id": "calace:934",
+        "raw_q": 8,
+        "rescaled_q": 0.008
+      },
+      {
+        "accession": "A0A4V6DAU8",
+        "feature_id": "Sevir.2G059700",
+        "observation_id": "calace:782",
+        "raw_q": 952,
+        "rescaled_q": 0.952
+      },
+      {
+        "accession": "A0A4U6W1W4",
+        "feature_id": "Sevir.2G375800",
+        "observation_id": "calace:1159",
+        "raw_q": 105,
+        "rescaled_q": 0.105
+      },
+      {
+        "accession": "A0A4U6U0I2",
+        "feature_id": "Sevir.7G312801",
+        "observation_id": "calace:340",
+        "raw_q": 76,
+        "rescaled_q": 0.076
+      }
+    ]
+  },
+  "native_receipt_sha256": "7f82b84c6fa92c2086407fc28484922a31f55f635dd79a56dbfa2470b6a4ac3b",
+  "nix_exclusions": {
+    "dataset_id": "nix2026_ribaq_ml",
+    "gene_id": "SEVIR.2G003900",
+    "observations_checked": 1
+  },
+  "one_sided_abundance": {
+    "bs": 0.04010386,
+    "m": 0.0,
+    "observation_id": "borba_10h:10001",
+    "status": "BS_only"
+  },
+  "passed": true,
+  "php_version": "8.5.4",
+  "prepared_receipt_sha256": "13efb67f47b6dab581884c0deb1d25ff1b93b8039b144bb8e539b82073d23b99",
+  "release_id": "2026-12-07-ten-plant-cleanup",
+  "restore_receipt_sha256": "4402a05e9191287e7719b1c7747076cebd7211be435d0a8d6bc1f53a962bf8df",
+  "reversed_friso_locus_order": {
+    "feature_id": "97.0",
+    "gene_ids": [
+      "Zm00001d031850",
+      "Zm00001d049883"
+    ],
+    "observation_id": "friso:456"
+  },
+  "science_manifest_sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3",
+  "wheel_sha256": "83b8dd8765f0376e88ea928df73b12fe36680435ccacc8678399350021b4c8a6"
+}

@@ -1,0 +1,22 @@
+{
+  "frozen_revision": {
+    "commit": "f7e880123a1949d026027a195eff98fa31119abb",
+    "native_error": "ValueError: Release '2026-12-07-ten-plant-cleanup' has neither a stamped science_policy_id nor a matching frozen manifest SHA-256 in config/historical-policies.json",
+    "original_log": {
+      "sha256": "f4d7950cd4dd8698108ca7c9caf810522b9df0404f5f198f77ed54da041a2646",
+      "bytes": 897
+    }
+  },
+  "strict_paired": {
+    "outcome": "failed",
+    "original_log": {
+      "sha256": "8b11dc0f4fddf8e09feeba205a6bd0605cadf90ce240968d1d4e331d8a472cab",
+      "bytes": 1261
+    },
+    "error": "ValueError: The two baked landing pages advertise different metadata or identifiers",
+    "diagnostic_files": [
+      "configuration-diff.json",
+      "query-diff.json"
+    ]
+  }
+}

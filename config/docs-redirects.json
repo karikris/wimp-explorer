@@ -1,0 +1,20 @@
+{
+  "roots": {
+    "docs": "/docs/data-sources/",
+    "data-sources": "/docs/data-sources/",
+    "data-contract": "/docs/data-sources/",
+    "materials-and-methods": "/docs/materials-and-methods/"
+  },
+  "prefixes": [
+    "docs/",
+    "materials-and-methods/",
+    "docs/materials-and-methods/"
+  ],
+  "topics": {
+    "maize-assembly": "/docs/gene-identifiers-and-orthology/#maize-locus-identification",
+    "orthofinder": "/docs/gene-identifiers-and-orthology/#orthofinder-analysis",
+    "proteomes-and-isoforms": "/docs/gene-identifiers-and-orthology/#reference-assemblies",
+    "data-quality": "/docs/data-sources/#calace-et-al-2021-protein-q-values",
+    "bezrutczyk": "/docs/materials-and-methods/#single-cell-rna-seq-reanalysis-of-maize-leaf-cells"
+  }
+}

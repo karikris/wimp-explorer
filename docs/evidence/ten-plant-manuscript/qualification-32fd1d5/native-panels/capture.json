@@ -1,0 +1,426 @@
+{
+  "release_id": "2026-12-07-ten-plant-cleanup",
+  "manifest_sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3",
+  "mode": "fresh-api",
+  "origin": "http://127.0.0.1:41941",
+  "queries": {
+    "release.json": {
+      "response_bytes": 47417,
+      "response_sha256": "48c031d648177f429a71fef775d12c2a371569d86d400556661c615248fabc05",
+      "path": "/api/v2/release",
+      "method": "GET",
+      "request": null,
+      "matches_original_bytes": false
+    },
+    "abundance-evidence.json": {
+      "response_bytes": 21518,
+      "response_sha256": "dbb50a47b6d18e0cff24ad281a4257011e6b9136e781c0f40e8c71c16caba87f",
+      "path": "/api/v1/evidence",
+      "method": "POST",
+      "request": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "species": [
+          "Zm",
+          "Sb",
+          "Sv"
+        ],
+        "identifiers": [
+          "SEVIR.4G143500",
+          "SEVIR.3G276100",
+          "ZemaCp092"
+        ],
+        "datasets": [
+          "john",
+          "majeran08"
+        ],
+        "related": false
+      },
+      "matches_original_bytes": false
+    },
+    "orthology-gene.json": {
+      "response_bytes": 3626,
+      "response_sha256": "ba4713ce0e7ddea6aedf1bb012b977cb420f4c5eeaf0dceac8dc9164e74faf0a",
+      "path": "/api/v1/genes/SEVIR.1G000100",
+      "method": "GET",
+      "request": null,
+      "matches_original_bytes": false
+    },
+    "petc-evidence.json": {
+      "response_bytes": 35232,
+      "response_sha256": "1c1a9455d5e178e1087859cf6467d6bdae11fc86678984bf6f87d1e70b679d5c",
+      "path": "/api/v1/evidence",
+      "method": "POST",
+      "request": {
+        "release_id": "2026-12-07-ten-plant-cleanup",
+        "species": [
+          "Zm",
+          "Sb",
+          "Sv"
+        ],
+        "identifiers": [
+          "SEVIR.1G016600"
+        ],
+        "datasets": [
+          "bez",
+          "borba_10h",
+          "calace",
+          "chote_ribo",
+          "chote_rna",
+          "denton",
+          "doring",
+          "emms",
+          "friso",
+          "john",
+          "majeran08",
+          "nix2026_ribaq_hl",
+          "nix2026_ribaq_ml",
+          "tausta_p9cm"
+        ],
+        "related": true
+      },
+      "matches_original_bytes": false
+    }
+  },
+  "petc": {
+    "contributors": [
+      {
+        "dataset_id": "bez",
+        "observation_id": "bez:Zm00001d016134",
+        "feature_id": "Zm00001d016134",
+        "gene_ids": [
+          "Zm00001d016134"
+        ],
+        "effect": -0.0304620193741894
+      },
+      {
+        "dataset_id": "bez",
+        "observation_id": "bez:Zm00001d053432",
+        "feature_id": "Zm00001d053432",
+        "gene_ids": [
+          "Zm00001d053432"
+        ],
+        "effect": -1.015694153610048
+      },
+      {
+        "dataset_id": "borba_10h",
+        "observation_id": "borba_10h:7919",
+        "feature_id": "GRMZM2G038365",
+        "gene_ids": [
+          "Zm00001d053432"
+        ],
+        "effect": -2.53011993674075
+      },
+      {
+        "dataset_id": "borba_10h",
+        "observation_id": "borba_10h:23999",
+        "feature_id": "GRMZM2G162748",
+        "gene_ids": [
+          "Zm00001d016134"
+        ],
+        "effect": -2.40701182057441
+      },
+      {
+        "dataset_id": "calace",
+        "observation_id": "calace:80",
+        "feature_id": "Sevir.1G016600",
+        "gene_ids": [
+          "SEVIR.1G016600"
+        ],
+        "effect": 0.46778678894043
+      },
+      {
+        "dataset_id": "chote_ribo",
+        "observation_id": "chote_ribo:24157",
+        "feature_id": "Zm00001d016134",
+        "gene_ids": [
+          "Zm00001d016134"
+        ],
+        "effect": -0.14
+      },
+      {
+        "dataset_id": "chote_ribo",
+        "observation_id": "chote_ribo:21102",
+        "feature_id": "Zm00001d053432",
+        "gene_ids": [
+          "Zm00001d053432"
+        ],
+        "effect": 0.02
+      },
+      {
+        "dataset_id": "chote_rna",
+        "observation_id": "chote_rna:24157",
+        "feature_id": "Zm00001d016134",
+        "gene_ids": [
+          "Zm00001d016134"
+        ],
+        "effect": -2.57
+      },
+      {
+        "dataset_id": "chote_rna",
+        "observation_id": "chote_rna:21102",
+        "feature_id": "Zm00001d053432",
+        "gene_ids": [
+          "Zm00001d053432"
+        ],
+        "effect": -2.52
+      },
+      {
+        "dataset_id": "denton",
+        "observation_id": "denton:7920",
+        "feature_id": "GRMZM2G038365",
+        "gene_ids": [
+          "Zm00001d053432"
+        ],
+        "effect": -0.28
+      },
+      {
+        "dataset_id": "denton",
+        "observation_id": "denton:24000",
+        "feature_id": "GRMZM2G162748",
+        "gene_ids": [
+          "Zm00001d016134"
+        ],
+        "effect": -0.12
+      },
+      {
+        "dataset_id": "doring",
+        "observation_id": "doring:29862",
+        "feature_id": "Sobic.009G143100",
+        "gene_ids": [
+          "Sobic.009G143100"
+        ],
+        "effect": 0.96
+      },
+      {
+        "dataset_id": "emms",
+        "observation_id": "emms:19719",
+        "feature_id": "Sobic.009G143100",
+        "gene_ids": [
+          "Sobic.009G143100"
+        ],
+        "effect": -1.22
+      },
+      {
+        "dataset_id": "friso",
+        "observation_id": "friso:441",
+        "feature_id": "182.0",
+        "gene_ids": [
+          "Zm00001d016134",
+          "Zm00001d053432"
+        ],
+        "effect": 0.07024927463400871
+      },
+      {
+        "dataset_id": "john",
+        "observation_id": "john:8022",
+        "feature_id": "SEVIR.1G016600",
+        "gene_ids": [
+          "SEVIR.1G016600"
+        ],
+        "effect": -0.593627307179015
+      },
+      {
+        "dataset_id": "nix2026_ribaq_hl",
+        "observation_id": "nix2026_ribaq_hl:573fb11ce9243b9ae0a694cd",
+        "feature_id": "nix_ribaq_workbook_v1:573fb11ce9243b9ae0a694cd",
+        "gene_ids": [
+          "SEVIR.1G016600"
+        ],
+        "effect": 0.3549614215780992
+      },
+      {
+        "dataset_id": "nix2026_ribaq_ml",
+        "observation_id": "nix2026_ribaq_ml:573fb11ce9243b9ae0a694cd",
+        "feature_id": "nix_ribaq_workbook_v1:573fb11ce9243b9ae0a694cd",
+        "gene_ids": [
+          "SEVIR.1G016600"
+        ],
+        "effect": 0.3711069059597278
+      },
+      {
+        "dataset_id": "tausta_p9cm",
+        "observation_id": "tausta_p9cm:7920",
+        "feature_id": "GRMZM2G038365",
+        "gene_ids": [
+          "Zm00001d053432"
+        ],
+        "effect": -0.399926889794939
+      },
+      {
+        "dataset_id": "tausta_p9cm",
+        "observation_id": "tausta_p9cm:24000",
+        "feature_id": "GRMZM2G162748",
+        "gene_ids": [
+          "Zm00001d016134"
+        ],
+        "effect": -0.23644906261786602
+      }
+    ],
+    "datasets": {
+      "n": 13,
+      "mean": -0.4387965274940654,
+      "se": 0.29673562041277995,
+      "p": 0.16497244565636396,
+      "means": {
+        "bez": -0.5230780864921186,
+        "borba_10h": -2.46856587865758,
+        "calace": 0.46778678894043,
+        "chote_ribo": -0.060000000000000005,
+        "chote_rna": -2.545,
+        "denton": -0.2,
+        "doring": 0.96,
+        "emms": -1.22,
+        "friso": 0.07024927463400871,
+        "john": -0.593627307179015,
+        "nix2026_ribaq_hl": 0.3549614215780992,
+        "nix2026_ribaq_ml": 0.3711069059597278,
+        "tausta_p9cm": -0.3181879762064025
+      }
+    },
+    "study_groups": {
+      "n": 11,
+      "mean": -0.43317172919925123,
+      "se": 0.290127079173572,
+      "p": 0.16628934111400054,
+      "means": {
+        "bez": -0.5230780864921186,
+        "borba_10h": -2.46856587865758,
+        "calace": 0.46778678894043,
+        "Chotewutmontri and Barkan": -1.3025,
+        "denton": -0.2,
+        "doring": 0.96,
+        "emms": -1.22,
+        "friso": 0.07024927463400871,
+        "john": -0.593627307179015,
+        "Nix": 0.3630341637689135,
+        "tausta_p9cm": -0.3181879762064025
+      }
+    },
+    "visible_points": 19,
+    "excluded_points": [],
+    "datasets_without_contributors": [
+      "majeran08"
+    ],
+    "matches_printed_methods": true
+  },
+  "abundance": [
+    {
+      "locus": "SEVIR.4G143500",
+      "points": [
+        {
+          "observation_id": "john:292",
+          "dataset_id": "john",
+          "feature_id": "SEVIR.4G143500",
+          "gene_ids": [
+            "SEVIR.4G143500"
+          ],
+          "species": "Sv",
+          "m": 52132.296678134706,
+          "bs": 1819.169644514043,
+          "effect": -4.84082545231851,
+          "metric": "CPM",
+          "source_file": "john.csv",
+          "source_row": 292,
+          "summary_eligible": true,
+          "contributes_to_summary": true,
+          "effect_semantics": "direct"
+        }
+      ],
+      "summary": {
+        "n": 1,
+        "mean": -4.84082545231851,
+        "se": null,
+        "observation_ids": [
+          "john:292"
+        ]
+      }
+    },
+    {
+      "locus": "SEVIR.3G276100",
+      "points": [
+        {
+          "observation_id": "john:34493",
+          "dataset_id": "john",
+          "feature_id": "SEVIR.3G276100",
+          "gene_ids": [
+            "SEVIR.3G276100"
+          ],
+          "species": "Sv",
+          "m": 96.67509923719689,
+          "bs": 3986.676092724601,
+          "effect": 5.3653529983339,
+          "metric": "CPM",
+          "source_file": "john.csv",
+          "source_row": 34493,
+          "summary_eligible": true,
+          "contributes_to_summary": true,
+          "effect_semantics": "direct"
+        }
+      ],
+      "summary": {
+        "n": 1,
+        "mean": 5.3653529983339,
+        "se": null,
+        "observation_ids": [
+          "john:34493"
+        ]
+      }
+    },
+    {
+      "locus": "ZemaCp092",
+      "points": [
+        {
+          "observation_id": "majeran08:114",
+          "dataset_id": "majeran08",
+          "feature_id": "NP_043093",
+          "gene_ids": [
+            "ZemaCp092"
+          ],
+          "species": "Zm",
+          "m": 156.0,
+          "bs": 403.0,
+          "effect": 1.46,
+          "metric": "spectral counts",
+          "source_file": "majeran08.csv",
+          "source_row": 114,
+          "summary_eligible": true,
+          "contributes_to_summary": true,
+          "effect_semantics": "direct"
+        },
+        {
+          "observation_id": "majeran08:113",
+          "dataset_id": "majeran08",
+          "feature_id": "TC294644",
+          "gene_ids": [
+            "ZemaCp092"
+          ],
+          "species": "Zm",
+          "m": 310.0,
+          "bs": 784.0,
+          "effect": 1.43,
+          "metric": "spectral counts",
+          "source_file": "majeran08.csv",
+          "source_row": 113,
+          "summary_eligible": true,
+          "contributes_to_summary": false,
+          "effect_semantics": "direct"
+        }
+      ],
+      "summary": {
+        "n": 1,
+        "mean": 1.46,
+        "se": null,
+        "observation_ids": [
+          "majeran08:114"
+        ]
+      }
+    }
+  ],
+  "ortholog": {
+    "gene_id": "SEVIR.1G000100",
+    "related_gene_id": "Sobic.003G328100",
+    "relation": "1:1",
+    "group_id": "deed24c3046dd8c8:OG0017354"
+  },
+  "passed": true
+}

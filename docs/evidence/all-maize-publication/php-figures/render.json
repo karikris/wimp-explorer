@@ -1,0 +1,185 @@
+{
+  "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+  "origin": "http://127.0.0.1:47351",
+  "browser": "159.0.8154.6",
+  "files": {
+    "petc.svg": {
+      "checked": {
+        "selection": {
+          "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+          "selection_revision": "2026-12-05-all-public",
+          "selection_mode": "default",
+          "datasets": [
+            "bez",
+            "borba_10h",
+            "calace",
+            "chote_ribo",
+            "chote_rna",
+            "denton",
+            "doring",
+            "emms",
+            "friso",
+            "john",
+            "majeran08",
+            "nix2026_ribaq_hl",
+            "nix2026_ribaq_ml",
+            "tausta_p9cm"
+          ]
+        },
+        "measurements": [],
+        "observations": [
+          [
+            "bez:Zm00001d016134",
+            "true"
+          ],
+          [
+            "bez:Zm00001d053432",
+            "true"
+          ],
+          [
+            "borba_10h:23999",
+            "true"
+          ],
+          [
+            "borba_10h:7919",
+            "true"
+          ],
+          [
+            "calace:80",
+            "true"
+          ],
+          [
+            "chote_ribo:21102",
+            "true"
+          ],
+          [
+            "chote_ribo:24157",
+            "true"
+          ],
+          [
+            "chote_rna:21102",
+            "true"
+          ],
+          [
+            "chote_rna:24157",
+            "true"
+          ],
+          [
+            "denton:24000",
+            "true"
+          ],
+          [
+            "denton:7920",
+            "true"
+          ],
+          [
+            "doring:29862",
+            "true"
+          ],
+          [
+            "emms:19719",
+            "true"
+          ],
+          [
+            "friso:441",
+            "true"
+          ],
+          [
+            "john:8022",
+            "true"
+          ],
+          [
+            "nix2026_ribaq_hl:573fb11ce9243b9ae0a694cd",
+            "true"
+          ],
+          [
+            "nix2026_ribaq_ml:573fb11ce9243b9ae0a694cd",
+            "true"
+          ],
+          [
+            "tausta_p9cm:24000",
+            "true"
+          ],
+          [
+            "tausta_p9cm:7920",
+            "true"
+          ]
+        ]
+      },
+      "bytes": 15818,
+      "sha256": "efab1f276e7c7a36de0611a4bdae8cb2e737516f143f1842bd59c49ad23bd8d6",
+      "matches_original_bytes": false
+    },
+    "john-abundances.svg": {
+      "checked": {
+        "selection": {
+          "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+          "selection_revision": "2026-12-05-all-public",
+          "selection_mode": "explicit",
+          "datasets": [
+            "john"
+          ]
+        },
+        "measurements": [
+          "john:292:BS",
+          "john:292:M",
+          "john:34493:BS",
+          "john:34493:M"
+        ],
+        "observations": []
+      },
+      "bytes": 7100,
+      "sha256": "356fb99d89cb89080e4870b9b95f86d664b174ca1b29b4adea509ab931492f1d",
+      "matches_original_bytes": false
+    },
+    "majeran-ndhh.svg": {
+      "checked": {
+        "selection": {
+          "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+          "selection_revision": "2026-12-05-all-public",
+          "selection_mode": "explicit",
+          "datasets": [
+            "majeran08"
+          ]
+        },
+        "measurements": [],
+        "observations": [
+          [
+            "majeran08:113",
+            "false"
+          ],
+          [
+            "majeran08:114",
+            "true"
+          ]
+        ]
+      },
+      "bytes": 5661,
+      "sha256": "700e5fef425ea345395c690a18aa67646db10dec11347982a11d49db3f615485",
+      "matches_original_bytes": false
+    },
+    "og0017354.png": {
+      "checked": {
+        "gene_id": "SEVIR.1G000100",
+        "related_gene_id": "Sobic.003G328100",
+        "orthogroup": "OG0017354",
+        "anchors": [
+          "SEVIR.1G000100",
+          "Zm00001d043168",
+          "Sobic.003G328100"
+        ],
+        "columns": "Columns 65–143",
+        "clip": {
+          "x": 60,
+          "y": 677,
+          "width": 1320,
+          "height": 361
+        }
+      },
+      "bytes": 80530,
+      "sha256": "e492a5ed05d098f5470b9b8b937dca6bf36fd7ba6d806b1c03503677c9b8f994",
+      "matches_original_bytes": false
+    }
+  },
+  "passed": true
+}

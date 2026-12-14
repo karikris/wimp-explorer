@@ -1,0 +1,3030 @@
+{
+  "schema_version": 2,
+  "cases": {
+    "annotation-search.spec.ts › source-ranked fixtures, separators and curated branch names": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "annotation-search.spec.ts › SAL1 shows the anchor orthogroup in suggestions and locus choices": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "annotation-search.spec.ts › nir1 separates the maize Arabidopsis matches from the Setaria, sorghum and maize family": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "annotation-search.spec.ts › AL1 groups same-species family members in both suggestions and locus choices": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "annotation-search.spec.ts › AHT groups same-species family members in both suggestions and locus choices": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "annotation-search.spec.ts › matches without an OrthoFinder record have a separate heading": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "annotation-search.spec.ts › verified v5 symbols and aliases retrieve canonical loci before limiting suggestions": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "annotation-search.spec.ts › direct annotation review and explorer locus selection": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "annotation-search.spec.ts › manual search preserves its choices when an upload contains a gene name": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "annotation-search.spec.ts › a suggestion typed while release metadata loads uses the resolved release": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "assembly-preview.spec.ts › equivalent IDs in an uploaded list share a plot and a canonical query in the CSV": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "assembly-preview.spec.ts › merged NiR1 requires an explicit locus and the review filter identifies both historical genes": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "assembly-preview.spec.ts › a pasted v5 ID shows the same v4 observations, diamond, labels and figure as its canonical ID": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "assembly-preview.spec.ts › reference-only model is distinguishable from an unknown model": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "baked-data.spec.ts › served baked metadata preserves literal replacement characters": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dataset-statistics.spec.ts › two-sided t probabilities agree with the independent SciPy fixtures": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dataset-statistics.spec.ts › RNA-seq and single-cell RNA-seq have independent tests and retain each dataset once in all data": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dataset-statistics.spec.ts › Majeran contributor selection preserves other loci, shared observations and the abundance fallback": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dataset-statistics.spec.ts › source p formatting retains threshold distinctions, zero, missing values and original statistic types": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dataset-statistics.spec.ts › John FDR and statistics cutoffs retain precision in scientific notation": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "documentation.spec.ts › Data Sources retains citations without documentation navigation": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "documentation.spec.ts › retired documentation URLs return 404 for GET and HEAD": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "documentation.spec.ts › the documented CSV columns match the Explorer exporter in file order": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › published transporter symbols retain the copy suffix in plots and measured-locus cards": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › a name search uses Setaria and an ID search uses that locus’s own name": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › the full gene name precedes the catalogue description for a locus without a symbol": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › an abundance lane uses the measured locus’s symbol and keeps an unnamed locus as an ID": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › reviewed absence and older catalogues retain distinct label behaviour": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › Sorghum and Setaria use their reviewed names on plots and in plant controls": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › shared protein labels use distinct source loci and recorded symbols in stable order": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › short symbols prefer all direct Setaria loci, while full names and specific IDs keep their maize locus": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › rows identify resolved loci and cards identify each measured locus": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › autocomplete, an uploaded locus and equivalent v5 selections show the chosen WIMP ID": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › only clipped names open a selectable description by pointer, keyboard or touch": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › row text stays inside its band on desktop, mobile and in the SVG and PNG": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › each heatmap uses the dot plot’s resolved loci, symbols and clipped annotations": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › heatmap and abundance downloads preserve the PGR5 label and its line layout": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › each Friso Group 182 cell measurement has one dot and two close-set gene labels in both figure formats": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › a shared maize protein label needs one supported query for every distinct verified copy": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › only opposite cells from the same sample and replicate share an abundance tooltip or CSV row": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › each Friso Group 182 point shows both source genes and one centered PetC name": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › maize copy names follow the selected query and retain verified spelling": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › choosing an exact maize alias keeps its name on the measured locus and in Plants/Genes": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › larger Friso groups and shared Nix loci each keep one point per cell measurement": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › one-sided Nix groups and multi-locus RNA observations keep every mapped source ID per measured cell": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › abundance figure downloads show the two measured maize IDs for a sorghum query": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › both figure formats show only the p-value on desktop and compact dot plots": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › the comparison dot figure exports its orthofamily title, representative and source marks": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › both abundance figure formats retain the relationship and orthofamily sections in their dataset": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › the heatmap SVG and PNG include the orthofamily heading and representative under the assay legend": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › wide heatmap and abundance files reopen at native panel scale": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › reviewed plastid entries keep the maize name and the unnamed Setaria source locus": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › opens a saved plot with centered Friso and Nix lanes": {
+      "target": "prepared",
+      "tags": [
+        "cross-browser",
+        "prepared"
+      ],
+      "cross_browser": true,
+      "projects": {
+        "prepared": [
+          "prepared",
+          "prepared-firefox"
+        ]
+      }
+    },
+    "dot-row-labels.spec.ts › Homologs and source-locus labels include maize copy and plastid evidence": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › search suggests actual loci": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › the values table and expanded CSV share the same log₂ (BS/M) observations": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › visible Friso CSV keeps the locus of each plotted query in either order": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › figure exports and accessible source details remain available": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › scientific notation uses subscripts on screen and in figure downloads": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › an expression plant with no gene choices shows only its heading": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › empty selections, excluded plants and request failures remain recoverable": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › median ordering and sign colours: -100,1,2": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › median ordering and sign colours: -2,-1,100": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › median ordering and sign colours: -2,0,2": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › equal effects retain one reachable point per observation beside the diamond": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › accessible plots at 320px": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › accessible plots at 390px": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › accessible plots at 768px": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › accessible plots at 1440px": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › arrow keys preview plot tabs and activation preserves expression filters": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › individual overview restores average and hollow single-cell markers": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › Nix conditions retain their loci, test rules and separate average contributions": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › retired 2012 entries are removed and the intro uses gene transcripts": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › abundance panels show intervals by default, with assay titles and one legend note": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › uncertainty uses only valid reported SE or SD and retains missing intervals": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › cards describe evidence and follow mouse and keyboard focus": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › the values table retains loci and the context section includes data sources": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › gene symbols and taxa retain their scientific formatting in plots, cards and downloaded SVG": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › PGR5 retains the source observations in plots and CSV": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › SEVIR.5G251700 retains the source observations in plots and CSV": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › Sobic.003G237400 retains the source observations in plots and CSV": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › Zm00001d011471 retains the source observations in plots and CSV": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › Zm00001d044060 retains the source observations in plots and CSV": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › a shared Friso measurement keeps both gene labels and its study provenance when one maize copy is queried": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › prepared qualification rejects a synthetic server before rendering": {
+      "target": "synthetic",
+      "tags": [
+        "synthetic"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ]
+      }
+    },
+    "explorer.spec.ts › the synthetic expression query filters, draws and exports its measured values": {
+      "target": "synthetic",
+      "tags": [
+        "synthetic"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ]
+      }
+    },
+    "explorer.spec.ts › the 100-locus upload preserves shared proteins, measured zeros and one-sided abundances": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "explorer.spec.ts › the Python profile keeps family records without offering a family viewer": {
+      "target": "synthetic",
+      "tags": [
+        "synthetic"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ]
+      }
+    },
+    "explorer.spec.ts › touch cards › tap switches between marks and tap-away dismisses the card": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "firefox-replay.spec.ts › loads the abundance tab directly": {
+      "target": "synthetic",
+      "tags": [
+        "synthetic"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ]
+      }
+    },
+    "gene-id-upload.spec.ts › single-column files retain physical line numbers and the 100-ID limit": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "gene-id-upload.spec.ts › one invalid entry rejects the whole file and a corrected file accepts loci in all three species": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "gene-id-upload.spec.ts › a catalogue outage leaves the current result available and the same file can be retried": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "gene-id-upload.spec.ts › a late upload response cannot replace a newer manual query": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › identical histone proteins retain every locus across pages": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › compatibility gene details use native assertions and expose copies separately": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › Show all homologs restores individual exclusions and yields to manual edits and presets": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › similar families use the active query and their native trees even with all expression datasets cleared": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › a mismatched comparison clears exports, Retry recovers, and a late family cannot replace the current one": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › comparison families retain their singleton and unavailable-alignment displays": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › PGR5 exports every locus in native tip order and reaches the final column": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › histone exports every locus in native tip order and reaches the final column": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › OG0000003 exports every locus in native tip order and reaches the final column": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › Plants/Genes filters copies, figures and downloads and restores the last hidden gene": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › the frame fits the selected proteins and scrolls rows at its landscape height limit": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › queries share one workspace, cache revisits and discard failed refreshes": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › a late shared column fills the window back from the final residue": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › labels-only alignment retains gap-only columns, duplicate loci and ambiguity": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › the top selector represents residues between pixels across the full family": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › immutable release identity is required for a full family": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › the alignment toolbar finds and exports the loaded family on a phone": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › the tree and residues share row baselines during vertical scroll and zoom": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › the compact tree draws and picks italic taxa at the shortened leader ends": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › the mobile workspace fits the viewport and a hidden plant can remain the anchor": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › the shared plant menu remains accessible below the alignment at 390px": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › the shared plant menu remains accessible below the alignment at 1280px": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › the same Plants/Genes control shows gene relationships on expression and Homologs views": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "homologs.spec.ts › relationship details retry and follow the query locus across copies in one family": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "mark-availability.spec.ts › coverage counts new physical marks across queries and honours the other expansion and filters": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "mark-availability.spec.ts › the plot offers only extensions with visible evidence and retains one-sided abundances": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "mark-availability.spec.ts › PHP and the prepared worker select the same source cells for a plastid query": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "mark-availability.spec.ts › filter choices follow supported observations and remain recoverable when deselected": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "mark-availability.spec.ts › all public datasets stay visible with unsupported choices unchecked and disabled": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "prepared.spec.ts › prepared scientific examples in the repository agree with both maize identifier searches": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "prepared.spec.ts › plant bulk controls count available loci, including unchecked loci, as the query changes": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "prepared.spec.ts › the default plot is in the document before scripts run": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "prepared.spec.ts › landing selections survive Explore and release only the edited gene": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "prepared.spec.ts › one locus exposes its core family and filters locally and averages each visible observation": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "prepared.spec.ts › a landing bundle with a stale contributor policy is replaced by a fresh query": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "recovery.spec.ts › worker startup and message decoding failures allow same-tab retries": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "recovery.spec.ts › late worker replies after blank and invalid submissions leave downloads cleared": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "selection-replay.spec.ts › C15 replays default, explicit all, empty and subset worker CSV selections on warm and cold caches": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "selection-replay.spec.ts › historical dataset policies, unrelated and mixed loci retain source-identified worker populations": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "selection-replay.spec.ts › the prepared landing rejects a stale selection snapshot and stale embedded defaults": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "selection-replay.spec.ts › diamond and primary dataset test use the identical contributor population": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "selection-replay.spec.ts › supported alpha and beta spellings coalesce while the unqualified family stays ambiguous": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "selection-statistics.spec.ts › the plot shows only the all-data p-value and the card summarises the selected assay layers": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "selection-statistics.spec.ts › assay counters follow individual, group and global selections and use the statistics card labels": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "selection-statistics.spec.ts › a single Ribo-seq dataset shows the filtered mean and an unavailable p-value": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "selection-statistics.spec.ts › a similar orthofamily gets its own five-row statistics card on desktop and touch layouts": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "selection-statistics.spec.ts › Show all homologs recalculates the query test from eligible visible observations and restores it when cleared": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "selection-statistics.spec.ts › NdhH aliases render the same contributing observations, diamond and dataset test": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "selection-statistics.spec.ts › Borba and Calace dot cards display source p-values on hover, keyboard and touch and preserve export precision": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "similar-genes.spec.ts › only other known orthogroups with a shared reference enter the comparison": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "similar-genes.spec.ts › the representative follows the active reference match within the preferred species": {
+      "target": "both",
+      "tags": [
+        "both"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "synthetic": [
+          "synthetic"
+        ],
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "similar-genes.spec.ts › OG0006971 keeps its full-family representative and actual sorghum measurement": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "similar-genes.spec.ts › OG0001910 keeps its full-family representative and actual sorghum measurement": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "similar-genes.spec.ts › NiR1 comparison keeps both maize matches, the native family and the source measurements": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "similar-genes.spec.ts › OG0004500 compares all three measured species together and responds to species filters": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "similar-genes.spec.ts › a dataset shows query genes, homolog relationships and similar orthofamilies on one abundance axis": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "similar-genes.spec.ts › each assay shows its query rows and species headings once, followed by one stable orthofamily representative": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "similar-genes.spec.ts › a comparison-only assay uses the family representative and preserves both measured Friso loci": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    },
+    "similar-genes.spec.ts › the heatmap keeps more than eight submitted queries under a single assay heading": {
+      "target": "prepared",
+      "tags": [
+        "prepared"
+      ],
+      "cross_browser": false,
+      "projects": {
+        "prepared": [
+          "prepared"
+        ]
+      }
+    }
+  },
+  "matrix": [
+    {
+      "test": "annotation-search.spec.ts › source-ranked fixtures, separators and curated branch names",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "annotation-search.spec.ts › SAL1 shows the anchor orthogroup in suggestions and locus choices",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "annotation-search.spec.ts › nir1 separates the maize Arabidopsis matches from the Setaria, sorghum and maize family",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "annotation-search.spec.ts › AL1 groups same-species family members in both suggestions and locus choices",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "annotation-search.spec.ts › AHT groups same-species family members in both suggestions and locus choices",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "annotation-search.spec.ts › matches without an OrthoFinder record have a separate heading",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "annotation-search.spec.ts › verified v5 symbols and aliases retrieve canonical loci before limiting suggestions",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "annotation-search.spec.ts › direct annotation review and explorer locus selection",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "annotation-search.spec.ts › manual search preserves its choices when an upload contains a gene name",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "annotation-search.spec.ts › a suggestion typed while release metadata loads uses the resolved release",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "annotation-search.spec.ts › a suggestion typed while release metadata loads uses the resolved release",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "assembly-preview.spec.ts › equivalent IDs in an uploaded list share a plot and a canonical query in the CSV",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "assembly-preview.spec.ts › merged NiR1 requires an explicit locus and the review filter identifies both historical genes",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "assembly-preview.spec.ts › a pasted v5 ID shows the same v4 observations, diamond, labels and figure as its canonical ID",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "assembly-preview.spec.ts › reference-only model is distinguishable from an unknown model",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "baked-data.spec.ts › served baked metadata preserves literal replacement characters",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dataset-statistics.spec.ts › two-sided t probabilities agree with the independent SciPy fixtures",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "dataset-statistics.spec.ts › two-sided t probabilities agree with the independent SciPy fixtures",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dataset-statistics.spec.ts › RNA-seq and single-cell RNA-seq have independent tests and retain each dataset once in all data",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "dataset-statistics.spec.ts › RNA-seq and single-cell RNA-seq have independent tests and retain each dataset once in all data",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dataset-statistics.spec.ts › Majeran contributor selection preserves other loci, shared observations and the abundance fallback",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "dataset-statistics.spec.ts › Majeran contributor selection preserves other loci, shared observations and the abundance fallback",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dataset-statistics.spec.ts › source p formatting retains threshold distinctions, zero, missing values and original statistic types",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "dataset-statistics.spec.ts › source p formatting retains threshold distinctions, zero, missing values and original statistic types",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dataset-statistics.spec.ts › John FDR and statistics cutoffs retain precision in scientific notation",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "dataset-statistics.spec.ts › John FDR and statistics cutoffs retain precision in scientific notation",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "documentation.spec.ts › Data Sources retains citations without documentation navigation",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "documentation.spec.ts › Data Sources retains citations without documentation navigation",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "documentation.spec.ts › retired documentation URLs return 404 for GET and HEAD",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "documentation.spec.ts › retired documentation URLs return 404 for GET and HEAD",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "documentation.spec.ts › the documented CSV columns match the Explorer exporter in file order",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "documentation.spec.ts › the documented CSV columns match the Explorer exporter in file order",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › published transporter symbols retain the copy suffix in plots and measured-locus cards",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › a name search uses Setaria and an ID search uses that locus’s own name",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › the full gene name precedes the catalogue description for a locus without a symbol",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › the full gene name precedes the catalogue description for a locus without a symbol",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › an abundance lane uses the measured locus’s symbol and keeps an unnamed locus as an ID",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › an abundance lane uses the measured locus’s symbol and keeps an unnamed locus as an ID",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › reviewed absence and older catalogues retain distinct label behaviour",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › reviewed absence and older catalogues retain distinct label behaviour",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › Sorghum and Setaria use their reviewed names on plots and in plant controls",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › shared protein labels use distinct source loci and recorded symbols in stable order",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › shared protein labels use distinct source loci and recorded symbols in stable order",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › short symbols prefer all direct Setaria loci, while full names and specific IDs keep their maize locus",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › rows identify resolved loci and cards identify each measured locus",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › autocomplete, an uploaded locus and equivalent v5 selections show the chosen WIMP ID",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › only clipped names open a selectable description by pointer, keyboard or touch",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › row text stays inside its band on desktop, mobile and in the SVG and PNG",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › each heatmap uses the dot plot’s resolved loci, symbols and clipped annotations",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › heatmap and abundance downloads preserve the PGR5 label and its line layout",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › each Friso Group 182 cell measurement has one dot and two close-set gene labels in both figure formats",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › a shared maize protein label needs one supported query for every distinct verified copy",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › a shared maize protein label needs one supported query for every distinct verified copy",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › only opposite cells from the same sample and replicate share an abundance tooltip or CSV row",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › only opposite cells from the same sample and replicate share an abundance tooltip or CSV row",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › each Friso Group 182 point shows both source genes and one centered PetC name",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › maize copy names follow the selected query and retain verified spelling",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › choosing an exact maize alias keeps its name on the measured locus and in Plants/Genes",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › larger Friso groups and shared Nix loci each keep one point per cell measurement",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › one-sided Nix groups and multi-locus RNA observations keep every mapped source ID per measured cell",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › abundance figure downloads show the two measured maize IDs for a sorghum query",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › both figure formats show only the p-value on desktop and compact dot plots",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › the comparison dot figure exports its orthofamily title, representative and source marks",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › both abundance figure formats retain the relationship and orthofamily sections in their dataset",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › the heatmap SVG and PNG include the orthofamily heading and representative under the assay legend",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › wide heatmap and abundance files reopen at native panel scale",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › reviewed plastid entries keep the maize name and the unnamed Setaria source locus",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › opens a saved plot with centered Friso and Nix lanes",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › opens a saved plot with centered Friso and Nix lanes",
+      "backend": "prepared",
+      "project": "prepared-firefox",
+      "browser": "firefox"
+    },
+    {
+      "test": "dot-row-labels.spec.ts › Homologs and source-locus labels include maize copy and plastid evidence",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › search suggests actual loci",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › search suggests actual loci",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › the values table and expanded CSV share the same log₂ (BS/M) observations",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › visible Friso CSV keeps the locus of each plotted query in either order",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › figure exports and accessible source details remain available",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › scientific notation uses subscripts on screen and in figure downloads",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › scientific notation uses subscripts on screen and in figure downloads",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › an expression plant with no gene choices shows only its heading",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › an expression plant with no gene choices shows only its heading",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › empty selections, excluded plants and request failures remain recoverable",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › median ordering and sign colours: -100,1,2",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › median ordering and sign colours: -100,1,2",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › median ordering and sign colours: -2,-1,100",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › median ordering and sign colours: -2,-1,100",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › median ordering and sign colours: -2,0,2",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › median ordering and sign colours: -2,0,2",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › equal effects retain one reachable point per observation beside the diamond",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › equal effects retain one reachable point per observation beside the diamond",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › accessible plots at 320px",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › accessible plots at 390px",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › accessible plots at 768px",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › accessible plots at 1440px",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › arrow keys preview plot tabs and activation preserves expression filters",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › individual overview restores average and hollow single-cell markers",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › Nix conditions retain their loci, test rules and separate average contributions",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › retired 2012 entries are removed and the intro uses gene transcripts",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › retired 2012 entries are removed and the intro uses gene transcripts",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › abundance panels show intervals by default, with assay titles and one legend note",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › uncertainty uses only valid reported SE or SD and retains missing intervals",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › uncertainty uses only valid reported SE or SD and retains missing intervals",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › cards describe evidence and follow mouse and keyboard focus",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › the values table retains loci and the context section includes data sources",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › gene symbols and taxa retain their scientific formatting in plots, cards and downloaded SVG",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › PGR5 retains the source observations in plots and CSV",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › SEVIR.5G251700 retains the source observations in plots and CSV",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › Sobic.003G237400 retains the source observations in plots and CSV",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › Zm00001d011471 retains the source observations in plots and CSV",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › Zm00001d044060 retains the source observations in plots and CSV",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › a shared Friso measurement keeps both gene labels and its study provenance when one maize copy is queried",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › prepared qualification rejects a synthetic server before rendering",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › the synthetic expression query filters, draws and exports its measured values",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › the 100-locus upload preserves shared proteins, measured zeros and one-sided abundances",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › the Python profile keeps family records without offering a family viewer",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › touch cards › tap switches between marks and tap-away dismisses the card",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "explorer.spec.ts › touch cards › tap switches between marks and tap-away dismisses the card",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "firefox-replay.spec.ts › loads the abundance tab directly",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "gene-id-upload.spec.ts › single-column files retain physical line numbers and the 100-ID limit",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "gene-id-upload.spec.ts › single-column files retain physical line numbers and the 100-ID limit",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "gene-id-upload.spec.ts › one invalid entry rejects the whole file and a corrected file accepts loci in all three species",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "gene-id-upload.spec.ts › a catalogue outage leaves the current result available and the same file can be retried",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "gene-id-upload.spec.ts › a late upload response cannot replace a newer manual query",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › identical histone proteins retain every locus across pages",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › compatibility gene details use native assertions and expose copies separately",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › Show all homologs restores individual exclusions and yields to manual edits and presets",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › similar families use the active query and their native trees even with all expression datasets cleared",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › a mismatched comparison clears exports, Retry recovers, and a late family cannot replace the current one",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › comparison families retain their singleton and unavailable-alignment displays",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › PGR5 exports every locus in native tip order and reaches the final column",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › histone exports every locus in native tip order and reaches the final column",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › OG0000003 exports every locus in native tip order and reaches the final column",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › Plants/Genes filters copies, figures and downloads and restores the last hidden gene",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › the frame fits the selected proteins and scrolls rows at its landscape height limit",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › queries share one workspace, cache revisits and discard failed refreshes",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › a late shared column fills the window back from the final residue",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › labels-only alignment retains gap-only columns, duplicate loci and ambiguity",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › the top selector represents residues between pixels across the full family",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › immutable release identity is required for a full family",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › the alignment toolbar finds and exports the loaded family on a phone",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › the tree and residues share row baselines during vertical scroll and zoom",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › the compact tree draws and picks italic taxa at the shortened leader ends",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › the mobile workspace fits the viewport and a hidden plant can remain the anchor",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › the shared plant menu remains accessible below the alignment at 390px",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › the shared plant menu remains accessible below the alignment at 1280px",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › the same Plants/Genes control shows gene relationships on expression and Homologs views",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "homologs.spec.ts › relationship details retry and follow the query locus across copies in one family",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "mark-availability.spec.ts › coverage counts new physical marks across queries and honours the other expansion and filters",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "mark-availability.spec.ts › coverage counts new physical marks across queries and honours the other expansion and filters",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "mark-availability.spec.ts › the plot offers only extensions with visible evidence and retains one-sided abundances",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "mark-availability.spec.ts › PHP and the prepared worker select the same source cells for a plastid query",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "mark-availability.spec.ts › filter choices follow supported observations and remain recoverable when deselected",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "mark-availability.spec.ts › all public datasets stay visible with unsupported choices unchecked and disabled",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "prepared.spec.ts › prepared scientific examples in the repository agree with both maize identifier searches",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "prepared.spec.ts › plant bulk controls count available loci, including unchecked loci, as the query changes",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "prepared.spec.ts › the default plot is in the document before scripts run",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "prepared.spec.ts › landing selections survive Explore and release only the edited gene",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "prepared.spec.ts › one locus exposes its core family and filters locally and averages each visible observation",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "prepared.spec.ts › a landing bundle with a stale contributor policy is replaced by a fresh query",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "recovery.spec.ts › worker startup and message decoding failures allow same-tab retries",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "recovery.spec.ts › late worker replies after blank and invalid submissions leave downloads cleared",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "selection-replay.spec.ts › C15 replays default, explicit all, empty and subset worker CSV selections on warm and cold caches",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "selection-replay.spec.ts › historical dataset policies, unrelated and mixed loci retain source-identified worker populations",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "selection-replay.spec.ts › the prepared landing rejects a stale selection snapshot and stale embedded defaults",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "selection-replay.spec.ts › diamond and primary dataset test use the identical contributor population",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "selection-replay.spec.ts › supported alpha and beta spellings coalesce while the unqualified family stays ambiguous",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "selection-statistics.spec.ts › the plot shows only the all-data p-value and the card summarises the selected assay layers",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "selection-statistics.spec.ts › assay counters follow individual, group and global selections and use the statistics card labels",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "selection-statistics.spec.ts › a single Ribo-seq dataset shows the filtered mean and an unavailable p-value",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "selection-statistics.spec.ts › a similar orthofamily gets its own five-row statistics card on desktop and touch layouts",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "selection-statistics.spec.ts › Show all homologs recalculates the query test from eligible visible observations and restores it when cleared",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "selection-statistics.spec.ts › NdhH aliases render the same contributing observations, diamond and dataset test",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "selection-statistics.spec.ts › Borba and Calace dot cards display source p-values on hover, keyboard and touch and preserve export precision",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "similar-genes.spec.ts › only other known orthogroups with a shared reference enter the comparison",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "similar-genes.spec.ts › only other known orthogroups with a shared reference enter the comparison",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "similar-genes.spec.ts › the representative follows the active reference match within the preferred species",
+      "backend": "synthetic",
+      "project": "synthetic",
+      "browser": "chromium"
+    },
+    {
+      "test": "similar-genes.spec.ts › the representative follows the active reference match within the preferred species",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "similar-genes.spec.ts › OG0006971 keeps its full-family representative and actual sorghum measurement",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "similar-genes.spec.ts › OG0001910 keeps its full-family representative and actual sorghum measurement",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "similar-genes.spec.ts › NiR1 comparison keeps both maize matches, the native family and the source measurements",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "similar-genes.spec.ts › OG0004500 compares all three measured species together and responds to species filters",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "similar-genes.spec.ts › a dataset shows query genes, homolog relationships and similar orthofamilies on one abundance axis",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "similar-genes.spec.ts › each assay shows its query rows and species headings once, followed by one stable orthofamily representative",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "similar-genes.spec.ts › a comparison-only assay uses the family representative and preserves both measured Friso loci",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    },
+    {
+      "test": "similar-genes.spec.ts › the heatmap keeps more than eight submitted queries under a single assay heading",
+      "backend": "prepared",
+      "project": "prepared",
+      "browser": "chromium"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "release_id": "2026-12-09-all-maize-pub-v1-reconstructed",
+  "retained_pack_sha256": "492dec436ce5cb0adbd5fdabfd71a878f42f8ddd82badb9a9ff7ba85cbb6648c",
+  "generated_pack_sha256": "38468eeb244e01063d2fdc4ecb1d4466044e7e72a3788a40538534acd796f5bd",
+  "all_pages_and_gram_bitmaps_equal": true
+}

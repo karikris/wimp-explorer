@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "genes": 111776,
+  "families": 39353,
+  "native_index_parity": true,
+  "php_python_parity": true,
+  "preserved_source_artifacts": 49,
+  "release_id": "2026-12-07-ten-plant-cleanup",
+  "manifest_sha256": "608e7fde32b48e26bb7fe2c7337be7f0c219ae8ab0a42c3a7cb640349b1810a3"
+}

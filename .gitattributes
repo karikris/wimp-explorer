@@ -1,0 +1,12 @@
+# Keep generated audit CSVs readable in Git while Python can emit RFC CSV endings.
+docs/evidence/validation/**/*.csv text eol=lf
+
+# Preserve byte-for-byte published bundles and collapse the generated code in reviews.
+hosting/live-public/_astro/** linguist-generated -whitespace
+hosting/live-public/annotation-data/** linguist-generated -text -whitespace
+
+# Retain the original OrthoFinder text, including its whitespace and line endings.
+james/**/Log.txt -text -whitespace
+james/**/Citation.txt -text -whitespace
+james/**/WorkingDirectory/SpeciesIDs.txt -text
+james/**/WorkingDirectory/SequenceIDs*.txt -text linguist-generated

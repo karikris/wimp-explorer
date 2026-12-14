@@ -1,0 +1,89 @@
+---
+import registry from '../../../config/visualisations.json';
+type Tab = {id:string,label:string,tab_title?:string,tab_hint?:string};
+const initial = registry[0]?.id;
+const plots:Tab[] = [...registry,{id:'',label:'Expression plots',tab_hint:'Dataset filters'}];
+---
+<div id="plot-tabs" role="tablist" aria-label="Plot">
+  {plots.map(({id,label,tab_title,tab_hint}) => {
+    const key = id || 'expression';
+    const title = tab_title ?? label, description = tab_hint ?? '';
+    return <button type="button" role="tab" id={'plot-tab-' + key} value={id}
+      aria-controls={'plot-panel-' + key} aria-labelledby={`plot-title-${key} plot-hint-${key}`}
+      aria-selected={id === initial ? 'true' : 'false'} tabindex={id === initial ? 0 : -1} hidden={!id} disabled>
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+        {id === 'dots' && <><path d="M2 14h20"/><circle cx="5" cy="10" r="1.7"/><circle cx="12" cy="15" r="1.7"/><circle cx="18" cy="8" r="1.7"/></>}
+        {id === 'heatmap' && <><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="14" y="3" width="7" height="8" rx="1" fill="currentColor"/><rect x="3" y="14" width="8" height="7" rx="1" fill="currentColor"/><rect x="14" y="14" width="7" height="7" rx="1"/></>}
+        {id === 'abundance_dots' && <><path d="M2 7h11M2 5v4M13 5v4M9 17h13m-13-2v4m13-4v4"/><circle cx="7.5" cy="7" r="2" fill="currentColor"/><circle cx="15.5" cy="17" r="2" fill="currentColor"/></>}
+        {id === 'homologs' && <path d="M2 12h5m0-5v11m0-11h6m0-3v6m0-6h7m-7 6h7m-13 8h13"/>}
+        {id && !['dots','heatmap','abundance_dots','homologs'].includes(id) && <path d="M3 3v18h18M7 17v-5m5 5V7m5 10v-8"/>}
+        {!id && <path d="M3 5h18l-7 8v6l-4 2v-8z"/>}
+      </svg>
+      <span class="text"><span class="title" id={'plot-title-' + key}>{title}</span>{' '}<small id={'plot-hint-' + key}>{description}</small></span>
+    </button>;
+  })}
+</div>
+{plots.map(({id}) => <div id={'plot-panel-' + (id || 'expression')} role="tabpanel"
+  aria-labelledby={'plot-tab-' + (id || 'expression')} tabindex="0" hidden={id !== initial}>
+  {id === initial && <div id="plot-content"><slot /></div>}
+</div>)}
+<div id="plot-unavailable" hidden></div>
+
+<style>
+  [role="tablist"] {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    width: 100%;
+    gap: 16px;
+    margin: 16px 0;
+  }
+  [role="tab"] {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    min-height: 63px;
+    padding: 7px 20px;
+    border: 1px solid #c5d3c8;
+    border-radius: 6px;
+    color: #294137;
+    background: white;
+    text-align: left;
+    font-family: inherit;
+    cursor: pointer;
+  }
+  [role="tab"]:enabled:hover { background: #f3f6f1; }
+  [role="tab"][aria-selected="true"] { background: #edf4ed; border: 2px solid var(--green); padding: 6px 19px; }
+  [role="tab"]:focus-visible { outline: 2px solid #152e26; outline-offset: -5px; }
+  [role="tab"]:disabled { cursor: default; }
+  svg { flex: none; width: 23px; height: 23px; }
+  .text { display: flex; flex-direction: column; min-width: 0; gap: 3px; overflow-wrap: anywhere; }
+  .title { font-size: .9375rem; font-weight: 650; line-height: 1.15; }
+  [aria-selected="true"] .title { font-weight: 750; }
+  small { color: #42594c; font-size: .75rem; font-weight: 400; line-height: 1.1; }
+  @media (min-width: 681px) and (max-width: 880px) {
+    [role="tab"] { padding-inline: 8px; gap: 8px; }
+    [role="tab"][aria-selected="true"] { padding-inline: 7px; }
+    svg { width: 20px; height: 20px; }
+  }
+  @media (max-width: 680px) {
+    [role="tablist"] { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    [role="tab"] { min-height: 55px; padding: 6px 9px; gap: 7px; }
+    [role="tab"][aria-selected="true"] { padding: 5px 8px; }
+    svg { width: 19px; height: 19px; }
+    .title { font-size: .875rem; }
+    small { font-size: .72rem; }
+  }
+  @media (forced-colors: active) {
+    [role="tab"][aria-selected="true"] { border-color: Highlight; }
+    [role="tab"]:focus-visible { outline-color: ButtonText; }
+  }
+  @media (max-width: 360px) {
+    [role="tab"] { padding-inline: 6px; gap: 5px; }
+    [role="tab"][aria-selected="true"] { padding-inline: 5px; }
+  }
+  @media (max-width: 19em) {
+    [role="tablist"] { grid-template-columns: 1fr; }
+  }
+</style>

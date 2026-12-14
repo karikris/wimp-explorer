@@ -1,0 +1,51 @@
+Options -Indexes
+DirectoryIndex index.html
+RewriteEngine On
+RewriteRule ^\.well-known/acme-challenge/ - [L]
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} !^wimp\.plantenergy\.com\.au$ [NC]
+RewriteRule ^ https://wimp.plantenergy.com.au%{REQUEST_URI} [R=308,L]
+# Annotation release 2026-12-04-annotation-weissmann-07
+RewriteRule ^(?:api/v[12](?:/.*)?|api/index\.php|healthz|readyz)/?$ release-annotation-a07/api/index.php [END]
+RewriteRule ^(?:index\.html)?$ release-annotation-a07/index.html [END]
+RewriteRule ^annotations(?:/index\.html|/)?$ release-annotation-a07/annotations/index.html [END]
+# BEGIN generated documentation redirects
+RewriteRule ^docs(?:/index\.html|/)?$ /docs/data-sources/ [R=301,QSA,L]
+RewriteRule ^data\-sources(?:/index\.html|/)?$ /docs/data-sources/ [R=301,QSA,L]
+RewriteRule ^data\-contract(?:/index\.html|/)?$ /docs/data-sources/ [R=301,QSA,L]
+RewriteRule ^materials\-and\-methods(?:/index\.html|/)?$ /docs/materials-and-methods/ [R=301,QSA,L]
+RewriteRule ^docs/maize\-assembly(?:/index\.html|/)?$ /docs/gene-identifiers-and-orthology/?wimp-topic=maize-assembly [R=301,QSA,L]
+RewriteRule ^docs/orthofinder(?:/index\.html|/)?$ /docs/gene-identifiers-and-orthology/?wimp-topic=orthofinder [R=301,QSA,L]
+RewriteRule ^docs/proteomes\-and\-isoforms(?:/index\.html|/)?$ /docs/gene-identifiers-and-orthology/?wimp-topic=proteomes-and-isoforms [R=301,QSA,L]
+RewriteRule ^docs/data\-quality(?:/index\.html|/)?$ /docs/data-sources/?wimp-topic=data-quality [R=301,QSA,L]
+RewriteRule ^docs/bezrutczyk(?:/index\.html|/)?$ /docs/materials-and-methods/?wimp-topic=bezrutczyk [R=301,QSA,L]
+RewriteRule ^materials\-and\-methods/maize\-assembly(?:/index\.html|/)?$ /docs/gene-identifiers-and-orthology/?wimp-topic=maize-assembly [R=301,QSA,L]
+RewriteRule ^materials\-and\-methods/orthofinder(?:/index\.html|/)?$ /docs/gene-identifiers-and-orthology/?wimp-topic=orthofinder [R=301,QSA,L]
+RewriteRule ^materials\-and\-methods/proteomes\-and\-isoforms(?:/index\.html|/)?$ /docs/gene-identifiers-and-orthology/?wimp-topic=proteomes-and-isoforms [R=301,QSA,L]
+RewriteRule ^materials\-and\-methods/data\-quality(?:/index\.html|/)?$ /docs/data-sources/?wimp-topic=data-quality [R=301,QSA,L]
+RewriteRule ^materials\-and\-methods/bezrutczyk(?:/index\.html|/)?$ /docs/materials-and-methods/?wimp-topic=bezrutczyk [R=301,QSA,L]
+RewriteRule ^docs/materials\-and\-methods/maize\-assembly(?:/index\.html|/)?$ /docs/gene-identifiers-and-orthology/?wimp-topic=maize-assembly [R=301,QSA,L]
+RewriteRule ^docs/materials\-and\-methods/orthofinder(?:/index\.html|/)?$ /docs/gene-identifiers-and-orthology/?wimp-topic=orthofinder [R=301,QSA,L]
+RewriteRule ^docs/materials\-and\-methods/proteomes\-and\-isoforms(?:/index\.html|/)?$ /docs/gene-identifiers-and-orthology/?wimp-topic=proteomes-and-isoforms [R=301,QSA,L]
+RewriteRule ^docs/materials\-and\-methods/data\-quality(?:/index\.html|/)?$ /docs/data-sources/?wimp-topic=data-quality [R=301,QSA,L]
+RewriteRule ^docs/materials\-and\-methods/bezrutczyk(?:/index\.html|/)?$ /docs/materials-and-methods/?wimp-topic=bezrutczyk [R=301,QSA,L]
+# END generated documentation redirects
+RewriteRule ^docs/evidence/(dataset-transformations|statistical-analysis|gene-identification)\.txt$ release-annotation-a07/docs/evidence/$1.txt [END]
+RewriteRule ^docs/(data-sources|materials-and-methods|gene-identifiers-and-orthology)(?:/index\.html|/)?$ release-annotation-a07/docs/$1/index.html [END]
+RewriteCond %{DOCUMENT_ROOT}/release-annotation-a07/$1 -f
+RewriteRule ^((?:_astro|images|annotation-data)/[A-Za-z0-9_.-]+|landing-[a-f0-9]+\.json\.gz)$ release-annotation-a07/$1 [END]
+# Allow an already-open page to finish loading its immutable assets.
+RewriteCond %{DOCUMENT_ROOT}/release-annotation-a06/$1 -f
+RewriteRule ^(_astro/[A-Za-z0-9_.-]+|landing-[a-f0-9]+\.json\.gz)$ release-annotation-a06/$1 [END]
+RewriteRule ^(?:api/v[12](?:/.*)?|healthz|readyz)/?$ api/index.php [L]
+<IfModule mod_headers.c>
+Header always unset X-Powered-By
+<If "%{REQUEST_URI} !~ m#^/(?:release-[^/]+/)?(?:api(?:/|$)|healthz/?$|readyz/?$)#">
+Header always set Strict-Transport-Security "max-age=31536000" "expr=%{HTTPS} == 'on'"
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; worker-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'"
+</If>
+</IfModule>

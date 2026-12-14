@@ -1,0 +1,10 @@
+{
+  "chromium": {
+    "version": "159.0.8154.6",
+    "executable": "/home/toffe/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome"
+  },
+  "firefox": {
+    "version": "159.0",
+    "executable": "/home/toffe/.cache/ms-playwright/firefox-1572/firefox/firefox"
+  }
+}
