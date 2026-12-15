@@ -25,10 +25,25 @@ def check_file(path, expected):
         raise ValueError(f"Unexpected file: {path} (observed SHA-256 {observed})")
 
 
+def check_panel_report(path, expected):
+    # Restore just the two historical link targets in memory before checking the archived digest.
+    archived = path.read_bytes()
+    for current, original in (
+        ("orthofinder/proteome-checksums.tsv", "james/proteome-checksums.tsv"),
+        ("MATERIALSMETHODS.md", "MaterialsMethods.md"),
+    ):
+        link = f"](../../../{current})".encode()
+        if archived.count(link) != 1 or not (path.parents[3] / current).is_file():
+            raise ValueError(f"Missing report link or target: {current}")
+        archived = archived.replace(link, f"](../../../{original})".encode(), 1)
+    if len(archived) != expected["bytes"] or hashlib.sha256(archived).hexdigest() != expected["sha256"]:
+        raise ValueError(f"Unexpected panel report: {path}")
+
+
 def verify(original_scripts=None, input_roots=(), bez=None):
     inventory = json.loads((EVIDENCE / "run.json").read_text())["evidence_files"]
-    files = {"PANEL-REPRODUCTION.md": EVIDENCE / "PANEL-REPRODUCTION.md"}
-    files.update({f"summaries/{name}": EVIDENCE / name for name in SUMMARIES})
+    check_panel_report(EVIDENCE / "PANEL-REPRODUCTION.md", inventory["PANEL-REPRODUCTION.md"])
+    files = {f"summaries/{name}": EVIDENCE / name for name in SUMMARIES}
     files.update({f"rendered-panels/{name}": EVIDENCE / "panels" / name for name in PANELS})
     for name in ("paired-science.json", "phase5-retained-archive.json"):
         files[f"qualification/{name}"] = EVIDENCE / name
@@ -39,7 +54,7 @@ def verify(original_scripts=None, input_roots=(), bez=None):
         files.update({f"qualification/{name}": original_scripts / name for name in ORIGINAL_SCRIPTS})
     for name, path in files.items():
         check_file(path, inventory[name])
-    print(f"Verified {len(files)} files against the archived run inventory.")
+    print(f"Verified {len(files) + 1} files against the archived run inventory.")
 
     inputs = {row["filename"]: row["expected_sha256"] for row in
               json.loads((EVIDENCE / "panel-values.json").read_text())["inputs"]}

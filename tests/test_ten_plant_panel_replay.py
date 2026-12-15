@@ -187,3 +187,32 @@ def test_distinct_candidate_keeps_historical_numerical_targets(replay_modules, w
     args.output = tmp_path / "unbound-candidate"
     with pytest.raises(ValueError, match="Scientific manifest SHA-256"):
         panels.replay(args)
+
+
+def test_panel_report_only_allows_the_two_updated_links(tmp_path, monkeypatch):
+    monkeypatch.syspath_prepend(str(ROOT / "scripts"))
+    from verify_ten_plant_panel_files import check_panel_report
+
+    folder = EVIDENCE / "ten-plant-manuscript"
+    name = "PANEL-REPRODUCTION.md"
+    expected = json.loads((folder / "run.json").read_bytes())["evidence_files"][name]
+    report = tmp_path / folder.relative_to(ROOT) / name
+    report.parent.mkdir(parents=True)
+    content = (folder / name).read_bytes()
+    report.write_bytes(content)
+    with pytest.raises(ValueError, match="Missing report link or target"):
+        check_panel_report(report, expected)
+
+    register = tmp_path / "orthofinder/proteome-checksums.tsv"
+    register.parent.mkdir()
+    register.write_bytes((ROOT / "orthofinder/proteome-checksums.tsv").read_bytes())
+    with pytest.raises(ValueError, match="MATERIALSMETHODS"):
+        check_panel_report(report, expected)
+    (tmp_path / "MATERIALSMETHODS.md").touch()
+    check_panel_report(report, expected)
+    report.write_bytes(content.replace(b"orthofinder/", b"elsewhere/"))
+    with pytest.raises(ValueError, match="Missing report link or target"):
+        check_panel_report(report, expected)
+    report.write_bytes(b"!" + content[1:])
+    with pytest.raises(ValueError, match="Unexpected panel report"):
+        check_panel_report(report, expected)
